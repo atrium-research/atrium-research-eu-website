@@ -35,6 +35,12 @@
     "items": [
       {
         "item": {
+          "discriminant": "news",
+          "value": "atrium-presented-at-lnec-s-digital-transformation-in-cultural-heritage-seminar"
+        }
+      },
+      {
+        "item": {
           "discriminant": "events",
           "value": "atrium-at-d-hd-2027-mind-the-gap-knowledge-uncertainty-and-responsibility"
         }
@@ -43,12 +49,6 @@
         "item": {
           "discriminant": "news",
           "value": "ads-transnational-access-training-school-concludes"
-        }
-      },
-      {
-        "item": {
-          "discriminant": "news",
-          "value": "transcription-portal-presented-at-clarin-cafe-speech-to-text-made-accessible-for-researchers"
         }
       }
     ]
