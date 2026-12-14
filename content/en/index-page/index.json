@@ -35,20 +35,20 @@
     "items": [
       {
         "item": {
+          "discriminant": "events",
+          "value": "dariah-annual-event-2027-open-call-for-papers"
+        }
+      },
+      {
+        "item": {
+          "discriminant": "news",
+          "value": "12th-linked-pasts-symposium-concludes-after-three-days-of-collaboration-and-innovation"
+        }
+      },
+      {
+        "item": {
           "discriminant": "news",
           "value": "atrium-presented-at-lnec-s-digital-transformation-in-cultural-heritage-seminar"
-        }
-      },
-      {
-        "item": {
-          "discriminant": "events",
-          "value": "atrium-at-d-hd-2027-mind-the-gap-knowledge-uncertainty-and-responsibility"
-        }
-      },
-      {
-        "item": {
-          "discriminant": "news",
-          "value": "ads-transnational-access-training-school-concludes"
         }
       }
     ]
