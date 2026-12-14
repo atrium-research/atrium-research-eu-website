@@ -1,0 +1,76 @@
+---
+title: >-
+  Do elections shape institutional communication? My ATRIUM research visit to
+  the University of Sheffield
+publicationDate: 2026-12-14
+image: >-
+  /assets/content/assets/en/blog/do-elections-shape-institutional-communication-my-atrium-research-visit-to-the-university-of-sheffield/image.png
+authors:
+  - '*Nicola Caravaggio - Department of Economics, University of Molise, Italy'
+summary: >-
+  Thanks to the Transnational Access (TNA) scheme of the ATRIUM programme, I had
+  the opportunity to spend two weeks, from 29 November to 12 December 2026, at
+  the University of Sheffield, hosted by the GATE research group within the
+  School of Computer Science.
+---
+Thanks to the Transnational Access (TNA) scheme of the ATRIUM programme, I had the opportunity to spend two weeks, from 29 November to 12 December 2026, at the University of Sheffield, hosted by the GATE research group within the School of Computer Science.
+
+I am a researcher fellow in public economics at the Department of Economics of the University of Molise. Much of my research focuses on Italian municipalities, combining administrative data with quantitative methods to investigate economic, social and political phenomena at the local level. In recent years, I have become increasingly interested in the potential of textual data and, in particular, in how Natural Language Processing (NLP) tools can help economists address research questions that would be difficult to investigate using traditional data sources.
+
+My research visit to Sheffield was an opportunity to bring these two fields together.
+
+**From political budget cycles to institutional communication**
+
+The research project started with a relatively simple question: do local policymakers change the way they communicate with citizens as elections approach?
+
+In economics, a large body of literature investigates what are known as political budget cycles. Previous studies have shown that politicians may strategically adjust public expenditure and taxation before elections to improve their chances of being re-elected. For instance, a mayor might increase expenditure on visible public infrastructure or reduce certain local taxes in the months preceding an election.
+
+However, making citizens aware of these decisions is also important. Social media offer local administrations a relatively inexpensive and direct way of communicating their activities, achievements and decisions to citizens. Could institutional communication itself be subject to a similar electoral cycle?
+
+An important aspect of my research is that I focus exclusively on the official social media accounts of municipalities, rather than the personal accounts of mayors or political parties. These channels are intended to inform citizens and remain associated with the municipality even when the political administration changes. Understanding whether their use is influenced by electoral incentives is therefore particularly relevant.
+
+**Working with more than five million social media posts**
+
+The starting point of the research was a dataset provided by the Instant Analytic, a university spin-off of the University of Molise of which I am one the founders. The dataset contains more than 5.6 million posts published on the official Facebook and Instagram accounts of Italian municipalities between 2019 and 2025.
+
+For this first stage of the research, I decided to concentrate on the 739 Italian municipalities with more than 15,000 inhabitants. This choice reflects both the greater availability of social media data in larger municipalities and the relatively homogeneous electoral framework that characterises them. The resulting corpus consists of approximately 1.76 million posts, which were combined with electoral, administrative, socioeconomic and geographical data.
+
+A large part of my time in Sheffield was devoted to preparing and processing these texts, then I concentrated on three main aspects of institutional communication: sentiment, readability and thematic content.
+
+**Combining Natural Language Processing and economics**
+
+For the sentiment analysis, I used different language models to classify posts as positive, negative or neutral and to construct a continuous indicator of their emotional tone. The baseline model implemented was the Multilingual XLM-T and more than 1.6 million posts were successfully classified. I also investigated how accessible institutional communication is by applying the Gulpease readability index, specifically developed for the Italian language.
+
+The most challenging part of the project, however, was the topic analysis. Using BERTopic and multilingual E5 embeddings, I was able to identify 1,535 topics from a corpus of approximately 1.46 million eligible posts. These covered a surprisingly wide range of subjects, from public infrastructure and municipal services to art exhibitions, local celebrations and even mosquito control.
+
+Identifying topics was only the first step. From an economic perspective, I was particularly interested in certain aspects of municipal activity. I therefore developed a second classification procedure using a locally hosted large language model, Qwen2.5-7B-Instruct, to interpret the topics and relate them to six broader categories: (1) public investment and visible improvements; (2) targeted economic benefits and subsidies; (3) public finance and taxation; (4) civic recognition and symbolic communication; (5) cultural and community events; (6) participatory governance and civic engagement.
+
+These categories were defined with reference to the literature in political economy and institutional communication. Approximately 580,000 posts were provisionally associated with these specific topics. Particular attention was also devoted to assessing how consistently the individual posts within each topic reflected their assigned category.
+
+One of the most interesting aspects of working with NLP tools was realising how many methodological decisions lie behind apparently simple indicators. Comparing alternative models and configurations, examining individual texts and questioning the classifications obtained were all important parts of the work.
+
+**What happens to institutional communication around elections?**
+
+The final part of my research visit was devoted to bringing the textual and electoral data together. Using econometric techniques, namely event studies and difference-in-differences, I investigated how communication evolves before and after municipal elections and whether these patterns differ according to mayors' opportunities for re-election.
+
+Interestingly, the preliminary results do not reveal a strong or systematic electoral cycle in institutional social media communication. There is limited evidence that municipalities increase their overall posting activity or substantially change the characteristics of their communication in response to electoral incentives.
+
+Some changes do emerge in the months immediately preceding elections, when posts tend to become shorter and references to municipal administrations and engagement tend to decline. One possible explanation is the Italian legislation restricting institutional communication during electoral campaigns.
+
+Although further investigation is needed, the limited evidence of strategic behaviour is itself an interesting result. Official institutional channels may be less responsive to electoral incentives than other instruments available to local policymakers. At the same time, differences across municipalities or more subtle changes in political messaging may be difficult to capture through the current indicators.
+
+Among the next steps, I would like to extend the analysis to smaller municipalities, investigate differences between Northern and Southern Italy, further validate the textual classifications through manual annotation and explore alternative NLP tools, particularly for analysing how information is framed.
+
+**Two weeks of research, discussions and tea**
+
+I am very grateful to the ATRIUM programme for making this research visit possible and to the entire GATE group for welcoming me and being so generous with their time. A special thank you goes to Diana Maynard for all her feedback, suggestions and guidance throughout my stay.
+
+I also really appreciated the informal conversations with the members of the group and, of course, the many cups of tea we shared during these two weeks!
+
+On a more personal note, this was a wonderful experience. Alongside the progress made on my research, perhaps one of the things I appreciated most was simply having the opportunity to devote myself entirely to research for two consecutive weeks. With the many teaching, administrative and other commitments that are part of academic life, this is something I had not been able to do for years.
+
+It was a real pleasure to have had that opportunity, and I hope to be able to come back soon.
+
+<Figure src="/assets/content/assets/en/blog/do-elections-shape-institutional-communication-my-atrium-research-visit-to-the-university-of-sheffield/screenshot-2026-12-14-at-13.22.06.png" alt="A picture marking ATRIUM research visit" alignment="center">
+
+</Figure>
