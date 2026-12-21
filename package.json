@@ -117,15 +117,14 @@
 		},
 		"runtime": {
 			"name": "node",
-			"version": "26.x",
+			"version": "^26.15.1",
 			"onFail": "download"
 		}
 	},
 	"engines": {
-		"node": "26.x",
 		"runtime": {
 			"name": "node",
-			"version": "26.x",
+			"version": "^26.15.1",
 			"onFail": "download"
 		}
 	}
