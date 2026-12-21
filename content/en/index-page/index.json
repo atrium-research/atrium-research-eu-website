@@ -35,6 +35,12 @@
     "items": [
       {
         "item": {
+          "discriminant": "news",
+          "value": "first-demonstrator-video-released-on-use-of-iiif-in-the-portal"
+        }
+      },
+      {
+        "item": {
           "discriminant": "events",
           "value": "dariah-annual-event-2027-open-call-for-papers"
         }
@@ -43,12 +49,6 @@
         "item": {
           "discriminant": "news",
           "value": "12th-linked-pasts-symposium-concludes-after-three-days-of-collaboration-and-innovation"
-        }
-      },
-      {
-        "item": {
-          "discriminant": "news",
-          "value": "atrium-presented-at-lnec-s-digital-transformation-in-cultural-heritage-seminar"
         }
       }
     ]
