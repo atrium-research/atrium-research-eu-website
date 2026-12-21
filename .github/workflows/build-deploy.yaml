@@ -84,20 +84,31 @@ jobs:
       - name: Ensure astro build artefacts folder exists
         run: mkdir -p node_modules/.astro
 
-      - name: Get node.js version from `engines.runtime`
-        id: node
+      # resolves the version ranges in `devEngines` to exact versions, the same way as the validate workflow.
+      - name: Install pnpm and node.js
+        id: setup
+        uses: pnpm/setup@v3
+        with:
+          cache: true
+          install: false
+
+      - name: Get pnpm and node.js versions
+        id: versions
+        env:
+          NODE_VERSION: "${{ steps.setup.outputs.runtime-version }}"
         run: |
-          VERSION=$(jq --raw-output '[.engines.runtime] | flatten | map(select(.name == "node"))[0].version' package.json)
-          echo "VERSION=$VERSION" >> $GITHUB_OUTPUT
+          echo "node=${NODE_VERSION#v}" >> "$GITHUB_OUTPUT"
+          echo "pnpm=$(pnpm --version)" >> "$GITHUB_OUTPUT"
 
       - name: Cache astro build artefacts
         uses: actions/cache@v6
         with:
           path: node_modules/.astro/
-          key: ${{ runner.os }}-astro-${{ steps.node.outputs.VERSION }}-${{ github.run_id }}
+          key:
+            ${{ runner.os }}-astro-${{ steps.setup.outputs.runtime-version }}-${{ github.run_id }}
           # fall back to the cache saved by the validation workflow.
           restore-keys: |
-            ${{ runner.os }}-astro-${{ steps.node.outputs.VERSION }}
+            ${{ runner.os }}-astro-${{ steps.setup.outputs.runtime-version }}
             ${{ runner.os }}-astro-
 
       - name: Set up Docker Buildx
@@ -127,6 +138,8 @@ jobs:
           tags: "${{ steps.meta.outputs.tags }}"
           labels: "${{ steps.meta.outputs.labels }}"
           build-args: &build-args |
+            "NODE_VERSION=${{ steps.versions.outputs.node }}"
+            "PNPM_VERSION=${{ steps.versions.outputs.pnpm }}"
             "PUBLIC_APP_BASE_PATH=${{ vars.PUBLIC_APP_BASE_PATH }}"
             "PUBLIC_APP_BASE_URL=${{ needs.vars.outputs.public_url }}"
             "PUBLIC_BOTS=${{ vars.PUBLIC_BOTS }}"
