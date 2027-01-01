@@ -14,8 +14,8 @@ interface CachedLoaderOptions<T> {
  * Keeps data from slow external services in memory. Only the first call waits for the service: later ones get what is
  * there, and data which is not fresh anymore is updated in the background. When the service fails, the previous data stays.
  *
- * Rejects only when there is no data at all. This is remembered for `retryDelay`, so that not every visitor has to wait for
- * a service which is down.
+ * Rejects only when there is no data at all. After a failed request, this happens without waiting, until a later request,
+ * which is sent in the background after `retryDelay`, succeeds.
  */
 export function createCachedLoader<T>(options: CachedLoaderOptions<T>): () => Promise<T> {
 	const { name, load, maxAge = 60 * 60 * 1000, retryDelay = 60 * 1000 } = options;
@@ -54,10 +54,15 @@ export function createCachedLoader<T>(options: CachedLoaderOptions<T>): () => Pr
 			return cached.data;
 		}
 
-		if (pending != null) {
-			return pending;
+		if (failure != null) {
+			pending?.catch(() => {
+				/** Already logged, and visitors should not wait for a service which was down before. */
+			});
+			throw failure.error;
 		}
 
-		throw failure?.error;
+		pending ??= update();
+
+		return pending;
 	};
 }
