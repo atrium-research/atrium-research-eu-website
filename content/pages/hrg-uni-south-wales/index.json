@@ -1,0 +1,304 @@
+{
+	"title": "Hypermedia Research Group (HRG), University of South Wales",
+	"image": "image-7b4052",
+	"summary": "Hypermedia Research Group, University of South Wales",
+	"content": {
+		"type": "doc",
+		"content": [
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Location:",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " Pontypridd, South Wales, United Kingdom"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Contact:",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " Douglas Tudhope ("
+					},
+					{
+						"type": "text",
+						"text": "douglas.tudhope@southwales.ac.uk",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "mailto:douglas.tudhope@southwales.ac.uk"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": ")"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The Hypermedia Research Group (HRG) at the University of South Wales is located at the Trefforest campus, in Pontypridd, South Wales. The HRG has been active in intelligent hypermedia systems and Knowledge Organization Systems since 1991. Cultural heritage and the semantic interoperability of archaeological datasets have been a particular focus. Current members include Ceri Binding and Douglas Tudhope."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The HRG has participated in EC ARIADNE and ARIADNEplus, SEADDA and also the UK AHRC STAR, STELLAR, SENESCHAL projects in the area of archaeology research infrastructure. Through this participation, the HRG has developed a portfolio of mature, production-level semantic services that can support various stages in the research process, including:, discovery, vocabulary mapping, annotation, enrichment, processing, analysis and visualisation. Additionally, advice and assistance can be offered on achieving vocabulary mappings (including PeriodO), normalisation, annotation, data conversion and data cleaning, linked data and semantic search."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The most prominent services are briefly listed below. For further details, see ARIADNEPlus D15.2 "
+					},
+					{
+						"type": "text",
+						"text": "https://zenodo.org/records/7528755",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://zenodo.org/records/7528755"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " and "
+					},
+					{
+						"type": "text",
+						"text": "https://pure.southwales.ac.uk/en/persons/ceri-binding/projects/",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://pure.southwales.ac.uk/en/persons/ceri-binding/projects/"
+								}
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 2
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Services currently offered by the infrastructure"
+					}
+				]
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 3
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Vocabulary Matching Tool"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Interactive mapping tool to map source vocabularies or term lists to the Getty AAT, as used in ARIADNEplus."
+					}
+				]
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 3
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Temporal normalization services"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Normalization based on the wide set of date patterns and variant expressions for time spans commonly used in archaeology. The services are based on regular expression pattern matches and lookups from standard authority lists, with output as start/end years (in ISO 8601 format), relative to Common Era (CE). The languages supported are Dutch, English, French, German, Italian, Norwegian, Spanish, Swedish, Welsh."
+					}
+				]
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 3
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Temporal NLP/NER services"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Services provides NLP and in particular Named Entity Recognition (NER) of temporal expressions in text documents. The services are developed in a unified (open source) Python development framework based on the spaCy platform. The languages currently supported are German, English, Spanish, French, Italian, Dutch, Norwegian, Swedish."
+					}
+				]
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 3
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Vocabulary Annotation Tool"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The Vocabulary Annotation Tool (VAT) is a Python application to locate and tag vocabulary terms within free text and to output suggested subject annotations in a range of formats. The tool currently works on English language texts. Vocabularies configured to date include UK FISH vocabularies and the Getty AAT."
+					}
+				]
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 3
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "STELETO data conversion tool"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "STELETO is a streamlined version of the original STELLAR project application for text data conversion Converts input data to any textual output format via a custom (user-defined) textual template. It has been used for conversion of datasets expressed as delimited text or JSON and for conversion of vocabulary test files to SKOS RDF."
+					}
+				]
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 2
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "What this TNA offers"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "USW will offer individualised access on the topic of bespoke training on the USW technical service portfolio."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "TNA Access will be offered for a total of 1 week only."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "For more information on the Applications Process, please see the application page for "
+					},
+					{
+						"type": "text",
+						"text": "Individual Access",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://atrium-research.eu/transnational-access-scheme-application-process-indiviudal-access"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "."
+					}
+				]
+			},
+			{
+				"type": "linkButton",
+				"attrs": {
+					"label": "Apply Now",
+					"link": [
+						{
+							"id": "section-1",
+							"type": "url",
+							"data": {
+								"href": "https://docs.google.com/forms/d/e/1FAIpQLSctI5Dw7VhUmVKQxSj7lPwGWCvEKU3oI5YlRi0Y1MihDKTXGg/viewform"
+							}
+						}
+					]
+				}
+			}
+		]
+	}
+}

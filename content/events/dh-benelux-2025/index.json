@@ -1,0 +1,118 @@
+{
+	"title": "DH Benelux 2025",
+	"tags": [
+		"presented-at"
+	],
+	"publicationDate": "2025-03-03",
+	"date": "2025-06-03",
+	"endDate": "2025-06-06",
+	"location": "Amsterdam, Netherlands",
+	"image": "screenshot-2025-03-03-at-11-24-42-ad5bb8",
+	"bannerImage": "banner-image-3ef284",
+	"summary": "This annual conference serves as a platform for the community of Digital Humanities researchers to meet, present and discuss their latest research findings.",
+	"content": {
+		"type": "doc",
+		"content": [
+			{
+				"type": "figure",
+				"attrs": {
+					"image": "screenshot-2025-03-03-at-11-24-42-ad5bb8",
+					"alignment": "stretch"
+				}
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "From 3 June to 6 June 2025, the 12th edition of the annual "
+					},
+					{
+						"type": "text",
+						"text": "DH Benelux Conference",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://2025.dhbenelux.org/"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " will take place in Amsterdam at the Vrije Universiteit. The conference serves as a platform for the community of interdisciplinary Digital Humanities researchers to meet, present and discuss their latest research findings and to demonstrate tools and projects."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The workshop day will take place on 3 June 2025 and the main conference will be from 4 June to 6 June 2025."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "ATRIUM will present a poster entitled “Go with the (Work)flow! Creating Reusable and Replicable Workflows for Digital Humanities Research”"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Read the follow-up "
+					},
+					{
+						"type": "text",
+						"text": "news item here",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://www.atrium-research.eu/news/go-with-the-work-flow-poster-at-dh-benelux-2025"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "View the full poster on "
+					},
+					{
+						"type": "text",
+						"text": "Zenodo",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://zenodo.org/records/15721848"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "."
+					}
+				]
+			}
+		]
+	}
+}

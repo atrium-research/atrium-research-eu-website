@@ -1,22 +1,50 @@
 ---
-import ContentLink from "@/components/content/link.astro";
-import type { LinkSchema } from "@/lib/keystatic/get-link-props";
+import Link from "@/components/link.astro";
+
+type EntryKind = "blog" | "events" | "news" | "pages";
 
 interface Props {
 	"aria-label"?: string;
 	label: string;
-	link: LinkSchema;
+	/** Always has one item. */
+	link: Array<
+		| { type: "download"; data: { id: string } }
+		| { type: "url"; data: { href: string } }
+		| { type: EntryKind; data: { id: string } }
+	>;
 }
 
-const { "aria-label": ariaLabel, link, label } = Astro.props;
+const { "aria-label": ariaLabel, label, link } = Astro.props;
+
+const [target] = link;
+
+async function getHref(target: Props["link"][number] | undefined): Promise<string | undefined> {
+	if (target == null) return undefined;
+	if (target.type === "url") return target.data.href;
+
+	/** The cms only resolves links in rich text, so pretend that this is one. */
+	const collection = target.type === "download" ? "media" : target.type;
+	const { marks } = await Astro.locals.content.resolveLinks({
+		type: "text",
+		text: label,
+		marks: [{ type: "link", attrs: { href: `entry:${collection}/${target.data.id}` } }],
+	});
+
+	return marks[0]?.attrs.href;
+}
+
+const href = await getHref(target);
 ---
 
-<div class="flex justify-center">
-	<ContentLink
-		aria-label={ariaLabel}
-		class="my-4 inline-flex rounded-md bg-red-clay px-6 py-2 font-heading font-semibold text-white no-underline transition hover:bg-red-clay-intent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-granite"
-		link={link}
-	>
-		{label}
-	</ContentLink>
-</div>
+{href != null ? (
+	<div class="flex justify-center">
+		<Link
+			aria-label={ariaLabel}
+			class="my-4 inline-flex rounded-md bg-red-clay px-6 py-2 font-heading font-semibold text-white no-underline transition hover:bg-red-clay-intent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-granite"
+			download={target?.type === "download" ? true : undefined}
+			href={href}
+		>
+			{label}
+		</Link>
+	</div>
+) : null}

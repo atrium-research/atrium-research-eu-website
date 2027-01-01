@@ -1,0 +1,67 @@
+---
+/**
+ * Public pages are prerendered, and cannot show drafts. The admin ui links to these instead, see `previewPath` in
+ * `@/cms/config`. The middleware of the cms only lets in signed-in users, and provides the drafts.
+ */
+
+import { tags } from "@/lib/event-tags";
+import BlogPostView from "@/views/blog-post-view.astro";
+import BlogView from "@/views/blog-view.astro";
+import EventView from "@/views/event-view.astro";
+import EventsView from "@/views/events-view.astro";
+import IndexView from "@/views/index-view.astro";
+import NewsItemView from "@/views/news-item-view.astro";
+import NewsView from "@/views/news-view.astro";
+import PageView from "@/views/page-view.astro";
+import PartnersView from "@/views/partners-view.astro";
+import PublicationsView from "@/views/publications-view.astro";
+import ServicesView from "@/views/services-view.astro";
+import WorkflowsView from "@/views/workflows-view.astro";
+
+export const prerender = false;
+
+const { content } = Astro.locals;
+
+const path = (Astro.params.path ?? "").split("/").filter(Boolean);
+const [first = "", id] = path;
+
+const views = {
+	"": IndexView,
+	blog: BlogView,
+	news: NewsView,
+	partners: PartnersView,
+	publications: PublicationsView,
+	services: ServicesView,
+	workflows: WorkflowsView,
+};
+
+const View =
+	path.length <= 1 && Object.hasOwn(views, first) ? views[first as keyof typeof views] : null;
+
+const tag =
+	first === "events" && (id == null || id === "tag")
+		? tags.find((tag) => {
+				return tag.value === (path[2] ?? "all");
+			})
+		: undefined;
+
+const isEntry = path.length === 2 && id != null;
+const event = isEntry && first === "events" ? await content.entry("events", id) : undefined;
+const news = isEntry && first === "news" ? await content.entry("news", id) : undefined;
+const blogPost = isEntry && first === "blog" ? await content.entry("blog", id) : undefined;
+const page =
+	path.length === 1 && View == null && tag == null
+		? await content.entry("pages", first)
+		: undefined;
+
+if (View == null && (tag ?? event ?? news ?? blogPost ?? page) == null) {
+	return new Response(null, { status: 404 });
+}
+---
+
+{View != null ? <View /> : null}
+{tag != null ? <EventsView tag={tag.value} /> : null}
+{event != null ? <EventView page={event} /> : null}
+{news != null ? <NewsItemView page={news} /> : null}
+{blogPost != null ? <BlogPostView page={blogPost} /> : null}
+{page != null ? <PageView page={page} /> : null}

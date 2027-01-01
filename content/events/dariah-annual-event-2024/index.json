@@ -1,0 +1,130 @@
+{
+	"title": "DARIAH Annual Event 2024",
+	"tags": [
+		"presented-at",
+		"supported"
+	],
+	"publicationDate": "2024-03-08",
+	"date": "2024-06-18",
+	"endDate": "2024-06-21",
+	"location": "Lisbon, Portugal",
+	"image": "dariah-annual-event-2024-6f714f",
+	"bannerImage": "banner-image-3ef284",
+	"summary": "The next DARIAH Annual Event, focusing on \"Workflows\".",
+	"content": {
+		"type": "doc",
+		"content": [
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "ROSSIO Infrastructure",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://rossio.pt"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": ", the Portuguese node for DARIAH, is enthusiastic to announce that the next DARIAH Annual Event, with the topic "
+					},
+					{
+						"type": "text",
+						"text": "Workflows",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": ", will take place from "
+					},
+					{
+						"type": "text",
+						"text": "June 18th to June 21st, 2024",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": ", in Lisbon, Portugal. The event will be hosted by "
+					},
+					{
+						"type": "text",
+						"text": "NOVA FCSH, Universidade NOVA de Lisboa",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://www.fcsh.unl.pt"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": ", at "
+					},
+					{
+						"type": "text",
+						"text": "Colégio Almada Negreiros",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://goo.gl/maps/dneUeiSsY9xs2FV79"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " (a well-known 20th-century Portuguese painter), in Campolide Campus of NOVA FCSH. June 18th will be a day for DARIAH internal meetings, followed by the conference from June 19th to June 21st."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "For more info, please check out the "
+					},
+					{
+						"type": "text",
+						"text": "website here",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://annualevent.dariah.eu/"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "."
+					}
+				]
+			},
+			{
+				"type": "figure",
+				"attrs": {
+					"image": "dariah-annual-event-2024-6f714f",
+					"alignment": "stretch"
+				}
+			}
+		]
+	}
+}

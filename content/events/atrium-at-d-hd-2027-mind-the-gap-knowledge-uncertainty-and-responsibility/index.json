@@ -1,0 +1,234 @@
+{
+	"title": "ATRIUM at DHd 2027: Mind the gap! – Knowledge, uncertainty and responsibility",
+	"tags": [
+		"presented-at"
+	],
+	"publicationDate": "2026-11-09",
+	"date": "2027-03-01",
+	"endDate": "2027-03-05",
+	"location": "Marburg, Germany",
+	"image": "atrium-at-d-hd-2027-mind-the-gap-knowled-020484",
+	"bannerImage": "banner-image-3ef284",
+	"summary": "ATRIUM has the pleasure to present two contributions (workshop, handbook) at the Annual conference of the association 'Digital Humanities in German-speaking countries' 2027 within the DHd 2027.",
+	"content": {
+		"type": "doc",
+		"content": [
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "ATRIUM has the pleasure to present two contributions (workshop, handbook) at the"
+					},
+					{
+						"type": "text",
+						"text": " ",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://veranstaltungen.uni-marburg.de/en/event/jahrestagung-des-verbands-digital-humanities-im-deutschsprachigen-raum-2027"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "Annual conference of the association ‘Digital Humanities in German-speaking countries’ 2027",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://veranstaltungen.uni-marburg.de/en/event/jahrestagung-des-verbands-digital-humanities-im-deutschsprachigen-raum-2027"
+								}
+							},
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " within the "
+					},
+					{
+						"type": "text",
+						"text": "DHd 2027.",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://dhd2027.digitalhumanities.de/"
+								}
+							},
+							{
+								"type": "bold"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "1. Workshop",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "‘Addressing the new challenges of peer review for DHd conferences and non-traditional publication formats’",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Authors:"
+					},
+					{
+						"type": "hardBreak"
+					},
+					{
+						"type": "text",
+						"text": "Anne Baillot,",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " Le Mans Université / DARIAH-EU, Berlin; "
+					},
+					{
+						"type": "text",
+						"text": "Svenja Guhr,",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " UC Berkeley School of Information."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The workshop addresses the challenges of peer review for DHd conferences and non-traditional publication formats (e.g. data and software), particularly in the context of generative AI affecting the writing and reviewing of articles. Aimed at authors, reviewers and editors, the workshop moves beyond the individual burden of research assessment, treating it as a community-connecting principle and a means of ensuring publication quality. Using the ATRIUM Peer Review Framework, participants will reflect on constructive feedback cultures, explore editorial infrastructures and formulate their wishes and recommendations for enhancing the DHd peer review process in preparation for the DHd2027 Members Meeting."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "2. Paper",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "‘"
+					},
+					{
+						"type": "text",
+						"text": "Ein Handbuch, das weiterwächst: Das Living Handbook for Digital Scholarly Editing’",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Authors:"
+					},
+					{
+						"type": "hardBreak"
+					},
+					{
+						"type": "text",
+						"text": "Mareike König,",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " Deutsches Historisches Institut Paris, France; "
+					},
+					{
+						"type": "text",
+						"text": "Anne Baillot,",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " DARIAH-ATRIUM."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Wissenschaftliche digitale Editionen zählen zu den zentralen Forschungs- und Arbeitsfeldern der Digital Humanities (DH). Trotz einer umfangreichen Fachliteratur fehlt bislang eine leicht zugängliche, workfloworientierte Einführung für Geisteswissenschaftler*innen, die zum ersten Mal eine digitale Edition planen. Der Vortrag präsentiert das Living Handbook for Digital Scholarly Editing. A Practical Guide for Editors and Users, das in einem internationalen Book Sprint gemeinschaftlich entwickelt wurde. Im Mittelpunkt stehen zum einen der Book Sprint als kollaboratives Format für die Bündelung verteilter Expertise und zum anderen das daraus hervorgegangene Handbuch, seine inhaltliche Struktur sowie das Konzept eines Living Handbook, das regelmäßige Aktualisierungen durch eine offene Community vorsieht."
+					}
+				]
+			},
+			{
+				"type": "figure",
+				"attrs": {
+					"image": "atrium-workshop-event-covernew-png-885f9e",
+					"alignment": "center"
+				}
+			}
+		]
+	}
+}

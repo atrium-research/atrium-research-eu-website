@@ -1,0 +1,88 @@
+{
+	"title": "DHNB 2025: Digital Dreams and Practices",
+	"tags": [
+		"presented-at"
+	],
+	"publicationDate": "2025-04-15",
+	"date": "2025-03-05",
+	"endDate": "2025-03-07",
+	"location": "Tartu, Estonia",
+	"image": "image-e4fad9",
+	"bannerImage": "banner-image-3ef284",
+	"summary": "ATRIUM had the pleasure to be presented at DHNB 2025 ‘Digital Dreams and Practices’ by Iulianna van der Lek (CLARIN).",
+	"content": {
+		"type": "doc",
+		"content": [
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "ATRIUM had the pleasure to be presented at DHNB 2025 ‘Digital Dreams and Practices’ by Iulianna van der Lek (CLARIN), focusing on the upcoming ATRIUM summer school opportunities."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "This year’s DHNB delved into the synergy between dreams in digital humanities and their practical applications, seeking to maximize value for both academia and society at large. The focus sharpens on the transformative potential of AI, its integration with traditional humanities, and its role in transcending academic boundaries. Scholars, practitioners, and societal stakeholders were invited to explore the following:"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "(1) the integration of traditional humanities scholarship with computational techniques;"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "(2) the transition of digital humanities research from the ‘ivory tower’ of academic theory to societal practice;"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "(3) the practical applications of Artificial Intelligence."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "More information is available on the "
+					},
+					{
+						"type": "text",
+						"text": "conference website",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://dhnb.eu/conferences/dhnb2025/"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "."
+					}
+				]
+			}
+		]
+	}
+}

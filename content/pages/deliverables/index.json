@@ -1,0 +1,632 @@
+{
+	"title": "Deliverables",
+	"image": "banner-image-02d4dc",
+	"summary": "Deliverables and Milestones from the ATRIUM project",
+	"content": {
+		"type": "doc",
+		"content": [
+			{
+				"type": "thumbnail",
+				"attrs": {
+					"image": "deliverables-5f0499",
+					"content": {
+						"type": "doc",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "D1.1 Data Management Plan",
+										"marks": [
+											{
+												"type": "bold"
+											}
+										]
+									},
+									{
+										"type": "text",
+										"text": " available on "
+									},
+									{
+										"type": "text",
+										"text": "Zenodo",
+										"marks": [
+											{
+												"type": "link",
+												"attrs": {
+													"href": "https://zenodo.org/records/12167523"
+												}
+											}
+										]
+									},
+									{
+										"type": "text",
+										"text": "."
+									},
+									{
+										"type": "hardBreak"
+									},
+									{
+										"type": "text",
+										"text": "Published June 13, 2024."
+									}
+								]
+							}
+						]
+					}
+				}
+			},
+			{
+				"type": "thumbnail",
+				"attrs": {
+					"image": "deliverables-94d8d7",
+					"content": {
+						"type": "doc",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "D7.2 Guidelines for Producing the ATRIUM Curriculum",
+										"marks": [
+											{
+												"type": "bold"
+											}
+										]
+									},
+									{
+										"type": "text",
+										"text": " available on "
+									},
+									{
+										"type": "text",
+										"text": "Zenodo.",
+										"marks": [
+											{
+												"type": "link",
+												"attrs": {
+													"href": "https://zenodo.org/records/13867113"
+												}
+											}
+										]
+									},
+									{
+										"type": "hardBreak"
+									},
+									{
+										"type": "text",
+										"text": "Published September 30, 2024."
+									}
+								]
+							}
+						]
+					}
+				}
+			},
+			{
+				"type": "thumbnail",
+				"attrs": {
+					"image": "deliverables-de613d",
+					"content": {
+						"type": "doc",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "M3 Report on First Researcher Forum",
+										"marks": [
+											{
+												"type": "bold"
+											}
+										]
+									},
+									{
+										"type": "text",
+										"text": " available on "
+									},
+									{
+										"type": "text",
+										"text": "Zenodo",
+										"marks": [
+											{
+												"type": "link",
+												"attrs": {
+													"href": "https://zenodo.org/records/14514990"
+												}
+											}
+										]
+									},
+									{
+										"type": "text",
+										"text": "."
+									},
+									{
+										"type": "hardBreak"
+									},
+									{
+										"type": "text",
+										"text": "Published December 18, 2024."
+									}
+								]
+							}
+						]
+					}
+				}
+			},
+			{
+				"type": "thumbnail",
+				"attrs": {
+					"image": "deliverables-c9d381",
+					"content": {
+						"type": "doc",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "D3.1 Overview of Models and Formats in the Field",
+										"marks": [
+											{
+												"type": "bold"
+											}
+										]
+									},
+									{
+										"type": "text",
+										"text": " available on "
+									},
+									{
+										"type": "text",
+										"text": "Zenodo",
+										"marks": [
+											{
+												"type": "link",
+												"attrs": {
+													"href": "https://zenodo.org/records/14575783"
+												}
+											}
+										]
+									},
+									{
+										"type": "text",
+										"text": "."
+									},
+									{
+										"type": "hardBreak"
+									},
+									{
+										"type": "text",
+										"text": "Published December 30, 2024."
+									}
+								]
+							}
+						]
+					}
+				}
+			},
+			{
+				"type": "thumbnail",
+				"attrs": {
+					"image": "deliverables-2fb041",
+					"content": {
+						"type": "doc",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "M2 Communication and Dissemination Report Y1+ Plan Y2",
+										"marks": [
+											{
+												"type": "bold"
+											}
+										]
+									},
+									{
+										"type": "text",
+										"text": " available on "
+									},
+									{
+										"type": "text",
+										"text": "Zenodo",
+										"marks": [
+											{
+												"type": "link",
+												"attrs": {
+													"href": "https://zenodo.org/records/14811235"
+												}
+											}
+										]
+									},
+									{
+										"type": "text",
+										"text": "."
+									},
+									{
+										"type": "hardBreak"
+									},
+									{
+										"type": "text",
+										"text": "Published February 5, 2025."
+									}
+								]
+							}
+						]
+					}
+				}
+			},
+			{
+				"type": "thumbnail",
+				"attrs": {
+					"image": "deliverables-13a626",
+					"content": {
+						"type": "doc",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "M6 Report on the first ATRIUM Mutual Learning Exercise",
+										"marks": [
+											{
+												"type": "bold"
+											}
+										]
+									},
+									{
+										"type": "text",
+										"text": " available on "
+									},
+									{
+										"type": "text",
+										"text": "Zenodo",
+										"marks": [
+											{
+												"type": "link",
+												"attrs": {
+													"href": "https://zenodo.org/records/15728985"
+												}
+											}
+										]
+									},
+									{
+										"type": "text",
+										"text": "."
+									},
+									{
+										"type": "hardBreak"
+									},
+									{
+										"type": "text",
+										"text": "Published June 24, 2025."
+									}
+								]
+							}
+						]
+					}
+				}
+			},
+			{
+				"type": "thumbnail",
+				"attrs": {
+					"image": "d1-1-data-management-plan-0164d8",
+					"content": {
+						"type": "doc",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "D7.1 The ATRIUM Skillset assessment and Gap Analysis report",
+										"marks": [
+											{
+												"type": "bold"
+											}
+										]
+									},
+									{
+										"type": "text",
+										"text": " available on "
+									},
+									{
+										"type": "text",
+										"text": "Zenodo",
+										"marks": [
+											{
+												"type": "link",
+												"attrs": {
+													"href": "https://zenodo.org/records/16918112"
+												}
+											}
+										]
+									},
+									{
+										"type": "text",
+										"text": "."
+									},
+									{
+										"type": "hardBreak"
+									},
+									{
+										"type": "text",
+										"text": "Published August 21, 2025."
+									}
+								]
+							}
+						]
+					}
+				}
+			},
+			{
+				"type": "thumbnail",
+				"attrs": {
+					"image": "deliverables-e886c9",
+					"content": {
+						"type": "doc",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "M7 Interim assessment on Service Interoperability and EOSC Integration",
+										"marks": [
+											{
+												"type": "bold"
+											}
+										]
+									},
+									{
+										"type": "text",
+										"text": " available on "
+									},
+									{
+										"type": "text",
+										"text": "Zenodo",
+										"marks": [
+											{
+												"type": "link",
+												"attrs": {
+													"href": "https://zenodo.org/records/17232562"
+												}
+											}
+										]
+									},
+									{
+										"type": "text",
+										"text": "."
+									},
+									{
+										"type": "hardBreak"
+									},
+									{
+										"type": "text",
+										"text": "Published September 30, 2025."
+									}
+								]
+							}
+						]
+					}
+				}
+			},
+			{
+				"type": "thumbnail",
+				"attrs": {
+					"image": "deliverables-8907dc",
+					"content": {
+						"type": "doc",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "D2.1 Interim Communication and Dissemination Report",
+										"marks": [
+											{
+												"type": "bold"
+											}
+										]
+									},
+									{
+										"type": "text",
+										"text": " available on "
+									},
+									{
+										"type": "text",
+										"text": "Zenodo",
+										"marks": [
+											{
+												"type": "link",
+												"attrs": {
+													"href": "https://zenodo.org/records/17780577"
+												}
+											}
+										]
+									},
+									{
+										"type": "text",
+										"text": "."
+									}
+								]
+							},
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Published December 1, 2025."
+									}
+								]
+							}
+						]
+					}
+				}
+			},
+			{
+				"type": "thumbnail",
+				"attrs": {
+					"image": "deliverables-525a3c",
+					"content": {
+						"type": "doc",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "D1.3 ATRIUM Policy Brief",
+										"marks": [
+											{
+												"type": "bold"
+											}
+										]
+									},
+									{
+										"type": "text",
+										"text": " available on "
+									},
+									{
+										"type": "text",
+										"text": "Zenodo",
+										"marks": [
+											{
+												"type": "link",
+												"attrs": {
+													"href": "https://zenodo.org/records/17788168"
+												}
+											}
+										]
+									},
+									{
+										"type": "text",
+										"text": "."
+									},
+									{
+										"type": "hardBreak"
+									},
+									{
+										"type": "text",
+										"text": "Published December 9, 2025."
+									}
+								]
+							}
+						]
+					}
+				}
+			},
+			{
+				"type": "thumbnail",
+				"attrs": {
+					"image": "deliverables-76e545",
+					"content": {
+						"type": "doc",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "MS9 ATRIUM Peer Review Framework",
+										"marks": [
+											{
+												"type": "bold"
+											}
+										]
+									},
+									{
+										"type": "text",
+										"text": " available on "
+									},
+									{
+										"type": "text",
+										"text": "Zenodo.",
+										"marks": [
+											{
+												"type": "link",
+												"attrs": {
+													"href": "https://zenodo.org/records/17787916"
+												}
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Published December 30, 2025."
+									}
+								]
+							}
+						]
+					}
+				}
+			},
+			{
+				"type": "thumbnail",
+				"attrs": {
+					"image": "deliverables-69a104",
+					"content": {
+						"type": "doc",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "D5.1 Interim Report on Demonstrators",
+										"marks": [
+											{
+												"type": "bold"
+											}
+										]
+									},
+									{
+										"type": "text",
+										"text": " available on "
+									},
+									{
+										"type": "text",
+										"text": "Zenodo",
+										"marks": [
+											{
+												"type": "link",
+												"attrs": {
+													"href": "https://zenodo.org/records/17900562"
+												}
+											}
+										]
+									},
+									{
+										"type": "text",
+										"text": "."
+									}
+								]
+							},
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Published December 30, 2025."
+									}
+								]
+							}
+						]
+					}
+				}
+			}
+		]
+	}
+}

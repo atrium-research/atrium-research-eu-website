@@ -1,0 +1,79 @@
+{
+	"title": "TNA Showcase + Q&A 2026",
+	"tags": [
+		"organised",
+		"presented-at"
+	],
+	"publicationDate": "2026-03-31",
+	"date": "2026-04-14",
+	"endDate": "2026-04-14",
+	"location": "Online",
+	"image": "tna-showcase-poster-151968",
+	"bannerImage": "banner-image-cc0510",
+	"summary": "The second annual ATRIUM TNA Showcase will take place on 14th April 2026, featuring selected recipients of the scheme.",
+	"content": {
+		"type": "doc",
+		"content": [
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Want to learn more about the ATRIUM transnational access (TNA) research grant scheme? Join us for the second annual ATRIUM TNA Showcase, which features recipients of the scheme who have completed summer schools and individual access placements across Europe."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The showcase will take place on 14th April at 11:00 CET and will last approximately one hour."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "TNA participants, prospective applicants, and the wider ATRIUM community are all invited to learn about project outcomes, the different placements available, and to bring any questions they might have about the scheme. "
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "We are excited to feature Eric Okoyo (British Institute in Eastern Africa), Martha Mosha (University of Cologne), Daniel Kansaon (Universidade Federal de Minas Gerais) and Dr Nicky Garland (Archaeology Data Service)."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Register for the webinar here via Zoom.",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://dariah.zoom.us/meeting/register/Xw9iq1A1SS-VkVlaGyD5Gw#/registration"
+								}
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "figure",
+				"attrs": {
+					"image": "tna-showcase-poster-151968",
+					"alignment": "stretch"
+				}
+			}
+		]
+	}
+}

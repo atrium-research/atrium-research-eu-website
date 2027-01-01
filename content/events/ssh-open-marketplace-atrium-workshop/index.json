@@ -1,0 +1,358 @@
+{
+	"title": "SSH Open Marketplace ATRIUM Workshop",
+	"tags": [
+		"organised"
+	],
+	"publicationDate": "2024-04-18",
+	"date": "2024-06-18",
+	"location": "Lisbon, Portugal",
+	"image": "ssh-open-marketplace-atrium-workshop-dc1c89",
+	"bannerImage": "banner-image-3ef284",
+	"summary": "The SSH Open Marketplace is a discovery portal which pools and contextualises resources for Social Sciences and Humanities research communities: tools, services, training materials, datasets, publications and workflows.",
+	"content": {
+		"type": "doc",
+		"content": [
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The SSH Open Marketplace – "
+					},
+					{
+						"type": "text",
+						"text": "marketplace.sshopencloud.eu",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://marketplace.sshopencloud.eu"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " – is a discovery portal which pools and contextualises resources for Social Sciences and Humanities research communities: tools, services, training materials, datasets, publications and workflows. As one of the core DARIAH services, flagship of the SSHOC Cluster, the "
+					},
+					{
+						"type": "text",
+						"text": "SSH Open Marketplace",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://marketplace.sshopencloud.eu"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " is used to document research workflows ("
+					},
+					{
+						"type": "text",
+						"text": "see existing workflows",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://marketplace.sshopencloud.eu/search?categories=workflow"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": ")."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The workshop is co-organised by the "
+					},
+					{
+						"type": "text",
+						"text": "SSH Open Marketplace Editorial Team",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://marketplace.sshopencloud.eu/about/team"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " and the ATRIUM project and co-located at the DARIAH Annual Event 2024, which has the theme “Workflows: Digital Methods for Reproducible Research Practices in the Arts and Humanities”. The aim is to present the SSH Open Marketplace discovery service and bring participants to use it to index and document the resources and digital methods used in their research. In the ATRIUM context, participants in the workshop will discuss resources featured in the project’s"
+					},
+					{
+						"type": "text",
+						"text": " tools & services catalogue",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://marketplace.sshopencloud.eu/search?f.keyword=ATRIUM+catalogue"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": ". They will collaboratively create or enhance entries for these resources in the SSH Open Marketplace. This effort serves as a foundational step for developing ATRIUM workflows in the Marketplace, and there’s potential to expand the discussion to include other resource types, such as semantic artefacts. This workshop will be structured in two main sessions:"
+					}
+				]
+			},
+			{
+				"type": "orderedList",
+				"content": [
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "A morning session, open to all, will provide all the basics needed to become a contributor and a creator of workflows in the SSH Open Marketplace."
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "An afternoon session, dedicated to the ATRIUM project members, aiming at enriching (or creating) the ATRIUM catalogue resources in the SSH Open Marketplace."
+									}
+								]
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "To participate in this workshop, "
+					},
+					{
+						"type": "text",
+						"text": "please register",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " via the "
+					},
+					{
+						"type": "text",
+						"text": "linked form here",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://docs.google.com/forms/d/e/1FAIpQLSfSr-0uIsZ2SexJtHSugpCLbO7h7UL9ox2fBGLRUc_V7_-bVg/viewform"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " by latest June 4th. This is an in-person workshop including lunch and coffee breaks. Travel costs and accommodation is to be covered by each beneficiary’s own budget."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Speakers: MP Editorial Board members & ATRIUM project members: Laure Barbot, Michael Kurzmeier, Canan Arıkan-Caba, Anne Baillot, amongst others."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Organisation committee: Laure Barbot, Michael Kurzmeier, Canan Arıkan-Caba, Anne Baillot, Christian Schuster, Clara Boavida, Elena Battaner Moro, Megan Black, Toma Tasovac."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Morning schedule:"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "9:00 – 11:00"
+					},
+					{
+						"type": "hardBreak"
+					},
+					{
+						"type": "text",
+						"text": "Introduction on SSH Open Marketplace core principles as well as item creation and edition."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "11:00 – 11:30"
+					},
+					{
+						"type": "hardBreak"
+					},
+					{
+						"type": "text",
+						"text": "Break"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "11:30 – 13:00"
+					},
+					{
+						"type": "hardBreak"
+					},
+					{
+						"type": "text",
+						"text": "What are workflows in the SSH Open Marketplace?"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Afternoon schedule:"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "14:00 – 15:30"
+					},
+					{
+						"type": "hardBreak"
+					},
+					{
+						"type": "text",
+						"text": "Hands-on work on the ATRIUM catalogue."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "15:30 – 16:00"
+					},
+					{
+						"type": "hardBreak"
+					},
+					{
+						"type": "text",
+						"text": "Break"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "16:00 – 17:30"
+					},
+					{
+						"type": "hardBreak"
+					},
+					{
+						"type": "text",
+						"text": "Hands-on work"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Please also find more information on the DARIAH Annual Event 2024 "
+					},
+					{
+						"type": "text",
+						"text": "website linked here",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://www.conftool.net/dariah2024/index.php?page=browseSessions&form_room=1"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "."
+					}
+				]
+			},
+			{
+				"type": "linkButton",
+				"attrs": {
+					"label": "Register now",
+					"link": [
+						{
+							"id": "section-1",
+							"type": "url",
+							"data": {
+								"href": "https://docs.google.com/forms/d/e/1FAIpQLSfSr-0uIsZ2SexJtHSugpCLbO7h7UL9ox2fBGLRUc_V7_-bVg/viewform?usp=send_form"
+							}
+						}
+					]
+				}
+			}
+		]
+	}
+}

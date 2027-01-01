@@ -1,0 +1,243 @@
+{
+	"title": "CLARIN Annual Conference 2025",
+	"tags": [
+		"supported",
+		"presented-at"
+	],
+	"publicationDate": "2025-03-05",
+	"date": "2025-09-30",
+	"endDate": "2025-10-02",
+	"location": "Vienna, Austria",
+	"image": "clarin-annual-conference-2025-ed8a16",
+	"bannerImage": "banner-image-0f5c72",
+	"summary": "The CLARIN Annual Conference is the annual event for those working on the construction and operation of CLARIN across Europe. It is organised for the wider humanities and social sciences communities in order to exchange ideas and experiences within the CLARIN infrastructure.",
+	"content": {
+		"type": "doc",
+		"content": [
+			{
+				"type": "figure",
+				"attrs": {
+					"image": "clarin-2025-wide-83fa05",
+					"alignment": "stretch"
+				}
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The "
+					},
+					{
+						"type": "text",
+						"text": "CLARIN Annual Conference",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://www.clarin.eu/event/2025/clarin-annual-conference-2025"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " is the annual event for those working on the construction and operation of CLARIN across Europe. It is organised for the wider humanities and social sciences communities in order to exchange ideas and experiences within the CLARIN infrastructure. This includes the design, construction and operation of the CLARIN infrastructure, the data, tools and services that it contains or for which there is a need, its actual use by researchers and teachers, its relation to other infrastructures and projects, and the CLARIN Knowledge Infrastructure."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "ATRIUM had the pleasure of being presented twice at the CLARIN Annual Conference 2025 with the "
+					},
+					{
+						"type": "text",
+						"text": "poster ‘MetaCat suite: Towards a systematic analysis of catalogues’",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " as well as the "
+					},
+					{
+						"type": "text",
+						"text": "presentation ‘State of the Technical Infrastructure’.",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 3
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "MetaCat suite – Towards a Systematic Analysis of Catalogues",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " Abstract"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Authors: Massimiliano Carloni, Matej Ďurčo, Vera Maria Charvát, Twan Goosen, Julien Homo, Antoine Isaac, Michael Kurzmeier, Alessia Bardi",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "One of the central objectives of the ATRIUM project is to improve the discoverability of resources in the arts and humanities by aligning metadata curation and enrichment workflows between major data catalogues in the domain (ARIADNE Knowledge Base, CLARIN VLO, GoTriple, SSH Open Marketplace). Towards this end, the ATRIUM team is developing MetaCat, a suite comprising a systematic, high-level, machine-readable overview of the data represented in the catalogues, together with the semantic artefacts used, accompanied by tooling that allows interactive exploration, analysis and comparison of this information."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Read the report on the conference here.",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://atrium-research.eu/atrium-at-clarin-annual-conference-2025"
+								}
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "linkButton",
+				"attrs": {
+					"label": "Poster on Zenodo",
+					"link": [
+						{
+							"id": "section-1",
+							"type": "url",
+							"data": {
+								"href": "https://zenodo.org/records/17208781"
+							}
+						}
+					]
+				}
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 2
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Presentation ‘State of the Technical Infrastructure’",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Author: Dieter Van Uytvanck",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "This presentation presented the WP6 ‘Service Interoperability and EOSC Integration’ work on the Digital Object Gateway (DOG)."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Digital Object Gateway is an abstraction layer for accessing Digital Objects that are referred to with a Persistent Identifier ( ) or URL. The end user of DOG does not need to know the specifics of how to access one particular data repository. Instead, by sending the identifier of an object (typically the landing page) to the DOG, the DOG can perform a range of standard operations to explore and process the object."
+					}
+				]
+			},
+			{
+				"type": "linkButton",
+				"attrs": {
+					"label": "View the Presentation",
+					"link": [
+						{
+							"id": "section-2",
+							"type": "url",
+							"data": {
+								"href": "https://www.clarin.eu/sites/default/files/dvu-state-of-the-tech-infra-2025-web.pdf"
+							}
+						}
+					]
+				}
+			},
+			{
+				"type": "figure",
+				"attrs": {
+					"image": "img-2626-c5ad11",
+					"alignment": "stretch",
+					"caption": {
+						"type": "doc",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Vera Maria Charvát, Massimiliano Carloni and Twan Goosen (left to right) presenting the poster ‘MetaCat suite: Towards a systematic analysis of catalogues’."
+									}
+								]
+							}
+						]
+					}
+				}
+			}
+		]
+	}
+}

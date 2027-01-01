@@ -1,0 +1,201 @@
+{
+	"title": "Final Call for TNA Access!",
+	"publicationDate": "2026-08-25",
+	"image": "final-call-for-tna-access-302cb1",
+	"bannerImage": "banner-image-0eaf24",
+	"summary": "The final call for the TNA access travel grant scheme opens 1st September and closes on 30th November 2026.",
+	"content": {
+		"type": "doc",
+		"content": [
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Key Dates:"
+					}
+				]
+			},
+			{
+				"type": "bulletList",
+				"content": [
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Call opens "
+									},
+									{
+										"type": "text",
+										"text": "1st September",
+										"marks": [
+											{
+												"type": "bold"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Call closes on "
+									},
+									{
+										"type": "text",
+										"text": "30th November",
+										"marks": [
+											{
+												"type": "bold"
+											}
+										]
+									}
+								]
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The final call for Transnational Access (TNA) scheme is soon open! This is the last chance to apply for fully funded placements across Europe at ATRIUM host organisations. This initiative is designed to support Arts and Humanities researchers by providing access to expert knowledge, mentorship, and tools from leading data management organisations."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Successful applicants will have the opportunity to visit one of 14 different host organisations across Europe, benefiting from direct contact, knowledge sharing and network building. In total 388 weeks of Transnational Access visits will be provided during the ATRIUM project, aiming to support approximately 200 researchers."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "There are two types of TNA applications:"
+					}
+				]
+			},
+			{
+				"type": "bulletList",
+				"content": [
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Individual Access",
+										"marks": [
+											{
+												"type": "link",
+												"attrs": {
+													"href": "https://atrium-research.eu/tna-individual-access/"
+												}
+											},
+											{
+												"type": "bold"
+											}
+										]
+									},
+									{
+										"type": "text",
+										"text": " – Tailored placements based on your own specific research topic that matches the specialisms of a chosen host organisation."
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Summer School Access",
+										"marks": [
+											{
+												"type": "link",
+												"attrs": {
+													"href": "https://atrium-research.eu/tna-summer-schools/"
+												}
+											},
+											{
+												"type": "bold"
+											}
+										]
+									},
+									{
+										"type": "text",
+										"text": " – Fixed group training sessions on predetermined specialised topics that occur at several fixed points during the year."
+									}
+								]
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Read testimonials from previous recipients "
+					},
+					{
+						"type": "text",
+						"text": "on the TNA Blog.",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://atrium-research.eu/blog/"
+								}
+							},
+							{
+								"type": "bold"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "linkButton",
+				"attrs": {
+					"label": "Find out more on TNA page",
+					"link": [
+						{
+							"id": "section-1",
+							"type": "url",
+							"data": {
+								"href": "https://atrium-research.eu/travel-grants/"
+							}
+						}
+					]
+				}
+			}
+		]
+	}
+}

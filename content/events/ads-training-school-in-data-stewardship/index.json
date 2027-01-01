@@ -1,0 +1,149 @@
+{
+	"title": "ADS Training School in Data Stewardship",
+	"tags": [
+		"organised"
+	],
+	"publicationDate": "2024-12-11",
+	"date": "2024-11-11",
+	"endDate": "2024-11-15",
+	"location": "York, UK",
+	"image": "ads-training-school-in-data-stewardship-a909e5",
+	"bannerImage": "banner-image-3ef284",
+	"summary": "The Archaeological Data Service at the Department of Archaeology, University of York is running a five-day training school on digital preservation, data management practices and dissemination and reuse.",
+	"content": {
+		"type": "doc",
+		"content": [
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The Archaeological Data Service at the Department of Archaeology, University of York is running a five-day training school on digital preservation and data management practices."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The five-day training program covers topics such as:"
+					}
+				]
+			},
+			{
+				"type": "bulletList",
+				"content": [
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "An Introduction to the ADS and activities."
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Data Management for Research."
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Digital Preservation for Arts and Humanities data."
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Quality Assurance for Research data."
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Enabling and Encouraging the Reuse of Research data."
+									}
+								]
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The "
+					},
+					{
+						"type": "text",
+						"text": "training school",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " is part of a transnational access (TNA) travel grant scheme provided by ATRIUM. Read about testimonials of participants through the "
+					},
+					{
+						"type": "text",
+						"text": "TNA blog linked here",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://atrium-research.eu/blog/atrium-training-at-ads-university-of-york/"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "."
+					}
+				]
+			}
+		]
+	}
+}

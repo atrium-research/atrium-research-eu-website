@@ -4,91 +4,97 @@ import { Icon } from "astro-icon/components";
 import Link from "@/components/link.astro";
 import { mobileNavId } from "@/components/navigation/constants";
 import Search from "@/components/search.astro";
-import { defaultLocale as locale } from "@/config/i18n.config";
-import { createSingletonResource } from "@/lib/keystatic/resources";
 
-const navigation = await createSingletonResource("navigation", locale).read();
+const navigation = await Astro.locals.content.singleton("navigation");
 ---
 
 <div class="px-4 pb-6 lg:hidden" data-mobile-nav hidden id={mobileNavId}>
 	<ul class="grid gap-y-2 text-text" role="list">
-		{navigation.data.links.map((item) => {
-			switch (item.discriminant) {
+		{navigation?.links.map((item) => {
+			switch (item.type) {
 				case "link": {
-					const { label, href } = item.value;
+					const { label, href } = item.data;
 
-					return <li>
-						<Link class="font-medium text-text uppercase transition hover:text-white" href={href}>
-							{label}
-						</Link>
-					</li>;
+					return (
+						<li>
+							<Link class="font-medium text-text uppercase transition hover:text-white" href={href}>
+								{label}
+							</Link>
+						</li>
+					);
 				}
 
 				case "page": {
-					const { label, id } = item.value;
+					const { label, id } = item.data;
 
-					return <li>
-						<Link
-							class="font-medium text-text uppercase transition hover:text-white"
-							href={`/${id}`}
-						>
-							{label}
-						</Link>
-					</li>;
+					return (
+						<li>
+							<Link
+								class="font-medium text-text uppercase transition hover:text-white"
+								href={`/${id}`}
+							>
+								{label}
+							</Link>
+						</li>
+					);
 				}
 
 				case "menu": {
-					const { label, links } = item.value;
+					const { label, links } = item.data;
 
-					return <li>
-						<details class="group">
-							<summary
-								class="inline-flex cursor-pointer items-center gap-x-1.5 font-medium text-text uppercase transition hover:text-white"
-							>
-								{label}
-								<Icon
-									aria-hidden="true"
-									class="size-4 shrink-0 group-open:rotate-180"
-									name="lucide:chevron-down"
-								/>
-							</summary>
-							<ul class="mt-2 ml-4 grid gap-y-1" role="list">
-								{links.map((link) => {
-									switch (link.discriminant) {
-										case "link": {
-											const { label, href } = link.value;
+					return (
+						<li>
+							<details class="group">
+								<summary class="inline-flex cursor-pointer items-center gap-x-1.5 font-medium text-text uppercase transition hover:text-white">
+									{label}
+									<Icon
+										aria-hidden="true"
+										class="size-4 shrink-0 group-open:rotate-180"
+										name="lucide:chevron-down"
+									/>
+								</summary>
+								<ul class="mt-2 ml-4 grid gap-y-1" role="list">
+									{links.map((link) => {
+										switch (link.type) {
+											case "link": {
+												const { label, href } = link.data;
 
-											return <li>
-												<Link
-													class="font-medium text-text uppercase transition hover:text-white"
-													href={href}
-												>
-													{label}
-												</Link>
-											</li>;
+												return (
+													<li>
+														<Link
+															class="font-medium text-text uppercase transition hover:text-white"
+															href={href}
+														>
+															{label}
+														</Link>
+													</li>
+												);
+											}
+
+											case "page": {
+												const { label, id } = link.data;
+
+												return (
+													<li>
+														<Link
+															class="font-medium text-text uppercase transition hover:text-white"
+															href={`/${id}`}
+														>
+															{label}
+														</Link>
+													</li>
+												);
+											}
+
+											default: {
+												return null;
+											}
 										}
-
-										case "page": {
-											const { label, id } = link.value;
-
-											return <li>
-												<Link
-													class="font-medium text-text uppercase transition hover:text-white"
-													href={`/${id}`}
-												>
-													{label}
-												</Link>
-											</li>;
-										}
-
-										default: {
-											return null;
-										}
-									}
-								})}
-							</ul>
-						</details>
-					</li>;
+									})}
+								</ul>
+							</details>
+						</li>
+					);
 				}
 
 				default: {

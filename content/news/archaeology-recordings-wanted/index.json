@@ -1,0 +1,414 @@
+{
+	"title": "Archaeology Recordings Wanted",
+	"publicationDate": "2025-07-21",
+	"image": "screenshot-2025-07-24-at-14-45-24-a0ce7a",
+	"bannerImage": "banner-image-0eaf24",
+	"summary": "ATRIUM is inviting archaeologists to provide recordings to test the Speech Transcription Portal.",
+	"content": {
+		"type": "doc",
+		"content": [
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 2
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Archaeology Recordings Wanted To Test the Speech Transcription Portal",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": " As part of the upcoming ATRIUM Researcher Forum about the Transcription Portal, ATRIUM is inviting archaeologists to provide recordings in Dutch, German, Italian, and English, which can be used for testing the new summarisation and translation features that will be provided by the Radboud University Speech and Language Tools and integrated in the Transcription Portal. The recordings may also be included in the tutorial being developed for the ATRIUM Curriculum."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The recordings should be:"
+					}
+				]
+			},
+			{
+				"type": "bulletList",
+				"content": [
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "At least "
+									},
+									{
+										"type": "text",
+										"text": "5 minutes or longer",
+										"marks": [
+											{
+												"type": "bold"
+											}
+										]
+									},
+									{
+										"type": "text",
+										"text": ","
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Feature real-life recordings produced by archaeologists at work, "
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Use Dutch, German, Italian, or English language."
+									}
+								]
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The recordings should be "
+					},
+					{
+						"type": "text",
+						"text": "zipped",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": ", and, depending on the size, they can be sent via email or a secure cloud-based file transfer, e.g. "
+					},
+					{
+						"type": "text",
+						"text": "SURFfilesender",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://www.surf.nl/en/services/storage-data-management/surffilesender"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " to "
+					},
+					{
+						"type": "text",
+						"text": "Christoph Draxler",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "mailto:draxler@phonetik.uni-muenchen.de"
+								}
+							},
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": ". "
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Please also download and complete the "
+					},
+					{
+						"type": "text",
+						"text": "ATRIUM Consent form",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://docs.google.com/document/d/1r9w3ez5Dbbl_5Ck9PD1uPtfKOBYN2zTF/edit"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " to send with your recording(s). "
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Contributors will also be invited to participate in the "
+					},
+					{
+						"type": "text",
+						"text": "Transcription Portal Forum,",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " which is planned for the autumn."
+					}
+				]
+			},
+			{
+				"type": "figure",
+				"attrs": {
+					"image": "screenshot-2025-07-24-at-14-45-24-a0ce7a",
+					"alignment": "stretch"
+				}
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 2
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "About the Transcription Portal",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The "
+					},
+					{
+						"type": "text",
+						"text": "Transcription Portal",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://speechandtech.eu/transcription-portal"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " is a web service hosted by the University of Munich and made discoverable through "
+					},
+					{
+						"type": "text",
+						"text": "CLARIN Language Resource Switchboard",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://switchboard.clarin.eu/"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": ", one of the ATRIUM Services. It requires an academic login (either via your home institution or CLARIN).  "
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "To use the Transcription Portal, follow the 1-2-3 setup:"
+					},
+					{
+						"type": "hardBreak"
+					},
+					{
+						"type": "text",
+						"text": "1) upload audio files (preferably in WAV format) to the portal,"
+					},
+					{
+						"type": "hardBreak"
+					},
+					{
+						"type": "text",
+						"text": "2) select the workflow with translation and summarization, the input language for the automatic speech recognition and the output language for the translation and/or summary,"
+					},
+					{
+						"type": "hardBreak"
+					},
+					{
+						"type": "text",
+						"text": "3) start processing. "
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The table displays the status of each individual file – when it has reached the rightmost column, processing is complete, and the transcript, translation or summary can be downloaded in one of the available formats; most probably, for archaeologists, this will be plain text."
+					}
+				]
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 2
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "How to Access Protected Applications and Data Sets within CLARIN",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Thanks to "
+					},
+					{
+						"type": "text",
+						"text": "federated login",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://www.clarin.eu/content/federated-identity"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": ", protected applications and data sets are available to anyone with an academic account (all "
+					},
+					{
+						"type": "text",
+						"text": "participating identity federations",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://www.clarin.eu/content/service-provider-federation"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "), see "
+					},
+					{
+						"type": "text",
+						"text": "Easy Access to Protected Resources",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://www.clarin.eu/content/easy-access-protected-resources"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "For cases where an academic account does not belong to an identity federation that has ties with the Service Provider Federation, the CLARIN Identity Provider has been created, allowing users to register a CLARIN account. For information on how to do this, see this "
+					},
+					{
+						"type": "text",
+						"text": "help page on the CLARIN Forum",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://forum.clarin.eu/t/how-can-i-register-a-clarin-account/274"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "."
+					}
+				]
+			}
+		]
+	}
+}

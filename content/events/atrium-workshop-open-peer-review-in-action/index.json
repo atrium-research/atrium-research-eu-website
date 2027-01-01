@@ -1,0 +1,566 @@
+{
+	"title": "ATRIUM Workshop - Open Peer Review in Action",
+	"tags": [
+		"organised"
+	],
+	"publicationDate": "2026-10-16",
+	"date": "2027-01-18",
+	"endDate": "2027-01-18",
+	"location": "Berlin, Germany",
+	"image": "atrium-workshop-event-covernew-b44dd1",
+	"bannerImage": "banner-image-3ef284",
+	"summary": "This workshop is designed as part of the ATRIUM project - 7.4 task on “Implementing a Peer Review Framework” which main goal is to develop a qualitative, criteria-based assessment model in particular for Transformations. A DARIAH Journal to assess and recognise, within the research evaluation landscape, critical research contributions such as datasets, models, workflows or software.",
+	"content": {
+		"type": "doc",
+		"content": [
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 2
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Testing ",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "Transformations",
+						"marks": [
+							{
+								"type": "bold"
+							},
+							{
+								"type": "italic"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " Evaluation Criteria",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " "
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Venue:",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " DARIAH Coordination Office, Berlin, Germany"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "This workshop is designed as part of the ATRIUM project - 7.4 task on “Implementing a Peer Review Framework” (see version 1, "
+					},
+					{
+						"type": "text",
+						"text": "https://zenodo.org/records/17787916",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://zenodo.org/records/17787916"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "), whose main goal is to develop a qualitative, criteria-based assessment model, in particular for "
+					},
+					{
+						"type": "text",
+						"text": "Transformations. A DARIAH Journal",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://transformations.episciences.org/"
+								}
+							},
+							{
+								"type": "italic"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " to assess and recognise, within the research evaluation landscape, critical research contributions such as datasets, models, workflows or software. This workshop is complementing a DARIAH Campus course on improving peer review skills with APRF (to take place in Berlin, June 2027) and will enable the "
+					},
+					{
+						"type": "text",
+						"text": "Transformations",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " Editorial Board to improve their current evaluation grids and get feedback from the pool of "
+					},
+					{
+						"type": "text",
+						"text": "Transformations",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "’ reviewers for the new grids to be launched in Autumn 2026. It will provide participants (internal reviewers from the Scientific Committee board and external reviewers) with an opportunity to discuss and share their reviewing methodology collaboratively and discover innovative evaluation processes for non-traditional outputs. "
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Invited Reviewers:",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " Georgios Artopoulos, Massimiliano Carloni, Vicky Dritsou, Tugce Karatas, Walter Scholger"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Organisers from ",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "Transformations",
+						"marks": [
+							{
+								"type": "bold"
+							},
+							{
+								"type": "italic"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " Editorial Board:",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " Toma Tasovac, Françoise Gouzi, Anne Baillot, Megan Black"
+					}
+				]
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 3
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Detailed program"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The workshop will be organised into two interactive sessions. For the first session, we ask guest reviewers to prepare in advance their 10-minute presentation in order to stick to the timeline and run the workshop smoothly."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "1:00 – 2:00 Lunch",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " "
+					}
+				]
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 4
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "2.00 - 2.30 General introduction and presentation of the current grids",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " "
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Welcome, introduction to the context of the ATRIUM evaluation framework, overview of the "
+					},
+					{
+						"type": "text",
+						"text": "Transformations",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " assessment grids for research paper, data paper, workflow paper. "
+					}
+				]
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 4
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "2.30 - 3.30 Sharing your reviewing experience",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The reviewers will present their reviewing experience and examples on how they used the current grids with "
+					},
+					{
+						"type": "text",
+						"text": "Transformations",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " published articles from Issue 2 (Research paper, Data paper, workflow paper)."
+					}
+				]
+			},
+			{
+				"type": "bulletList",
+				"content": [
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "2.30 - 2.50 Feedback on reviewing a Research paper"
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "2.50 - 3.10 Feedback on reviewing a Data paper"
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "3.10 - 3.30  Feedback on reviewing a Workflow paper"
+									}
+								]
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Each reviewer will explain how they reviewed the paper(s) they were assigned  (10 minutes per paper type + 10 minutes discussion):",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "bulletList",
+				"content": [
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "How did you use the evaluation criteria grid?",
+										"marks": [
+											{
+												"type": "italic"
+											}
+										]
+									},
+									{
+										"type": "text",
+										"text": " "
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "What difficulties did you encounter when doing the review? (form/ content criteria, platform)?",
+										"marks": [
+											{
+												"type": "italic"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "How did you structure your argument for the authors, given the open-review system?",
+										"marks": [
+											{
+												"type": "italic"
+											}
+										]
+									}
+								]
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "3.30 - 4.00 Coffee Break",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " "
+					}
+				]
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 4
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "4.00 - 5.45 Critical discussion on the new grids",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Discussion, sharing views with all participants on the new grids"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "4.00 - 4.30 The Editorial Board will present the new 2 or 3 grids  (software paper, Digital Scholarly Editions - DSE, training paper)."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "4.30 - 5.30 Ask participants to analyse the new grids and share their feedback. "
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Work in 3 small groups simultaneously (30 mn by group - analyse the grid and share feedback with other participants, one group per grid, one member of EB to contribute to each group)."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "4.30 - 5.00 Each analysing one grid: Software paper, DSE paper, Training material"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "5.00 - 5.45 Each group sharing opinion and experience on their grid  (15 minutes per group)"
+					}
+				]
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 4
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "5.45 - 6.00 Wrap up & perspectives",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "figure",
+				"attrs": {
+					"image": "atrium-workshop-event-covernew-b44dd1",
+					"alignment": "center"
+				}
+			}
+		]
+	}
+}

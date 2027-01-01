@@ -1,18 +1,19 @@
 ---
+import { assert } from "@acdh-oeaw/lib";
 import { Icon } from "astro-icon/components";
 import { Image } from "astro:assets";
 
 import MailingListForm from "@/components/mailing-list-form.astro";
 import { defaultLocale as locale } from "@/config/i18n.config";
 import { createI18n } from "@/lib/i18n";
-import { createSingletonResource } from "@/lib/keystatic/resources";
 import logo from "~/public/assets/images/atrium-logo-with-text.png";
 
 const { t } = await createI18n(locale);
 
-const socialMedia = await createSingletonResource("socialMedia", locale).read();
+const socialMedia = await Astro.locals.content.singleton("socialMedia");
+assert(socialMedia, "Missing social media links.");
 
-const { email, links } = socialMedia.data;
+const { email, links } = socialMedia;
 
 const socialMediaConfig = {
 	bluesky: { label: "Bluesky", icon: "simple-icons:bluesky" },
@@ -36,18 +37,18 @@ const socialMediaConfig = {
 						{links.map((link) => {
 							const config = socialMediaConfig[link.kind];
 
-							return <a
-								class="rounded-full focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
-								href={link.href}
-								target="_blank"
-							>
-								<div
-									class="grid size-10 place-content-center rounded-full bg-sunbleached p-2 text-granite transition hover:opacity-90"
+							return (
+								<a
+									class="rounded-full focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+									href={link.href}
+									target="_blank"
 								>
-									<Icon aria-hidden="true" class="size-6" name={config.icon} />
-								</div>
-								<span class="sr-only">{config.label}</span>
-							</a>;
+									<div class="grid size-10 place-content-center rounded-full bg-sunbleached p-2 text-granite transition hover:opacity-90">
+										<Icon aria-hidden="true" class="size-6" name={config.icon} />
+									</div>
+									<span class="sr-only">{config.label}</span>
+								</a>
+							);
 						})}
 					</div>
 					<a

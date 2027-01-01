@@ -1,0 +1,152 @@
+{
+	"title": "CLARIN Annual Conference 2026",
+	"tags": [
+		"presented-at",
+		"supported"
+	],
+	"publicationDate": "2026-10-01",
+	"date": "2026-09-29",
+	"location": "Brighton, United Kingdom",
+	"image": "screenshot-2026-12-17-at-19-45-15-b6192d",
+	"bannerImage": "banner-image-3ef284",
+	"summary": "The CLARIN Conference 2026 was a hybrid event, with virtual attendance open to the wider public. The conference took place in Brighton, United Kingdom, at the Leonardo Royal Hotel Brighton Waterfront. The event was organised and hosted by CLARIN ERIC, in collaboration with CLARIN-UK.",
+	"content": {
+		"type": "doc",
+		"content": [
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The "
+					},
+					{
+						"type": "text",
+						"text": "CLARIN Conference 2026",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://www.clarin.eu/event/2026/clarin-annual-conference-2026"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " was a hybrid event, with virtual attendance open to the wider public. The conference took place in Brighton, United Kingdom, at the Leonardo Royal Hotel Brighton Waterfront. The event was organised and hosted by CLARIN ERIC, in collaboration with CLARIN-UK."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "CLARIN2026 was organised for the wider humanities and social sciences communities in order to exchange ideas and experiences within the CLARIN infrastructure. This included the design, construction and operation of the CLARIN infrastructure, the data, tools and services that it contains or for which there was a need, its actual use by researchers and teachers, its relation to other infrastructures and projects, and the CLARIN Knowledge Infrastructure."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The event welcomed authors of accepted papers, members of national consortia and representatives of CLARIN centres, representatives from partner organisations, and many others interested in becoming part of the CLARIN community."
+					},
+					{
+						"type": "hardBreak"
+					},
+					{
+						"type": "hardBreak"
+					},
+					{
+						"type": "text",
+						"text": "Learn more:"
+					}
+				]
+			},
+			{
+				"type": "bulletList",
+				"content": [
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Programme CLARIN Annual Conference 2026",
+										"marks": [
+											{
+												"type": "link",
+												"attrs": {
+													"href": "https://www.clarin.eu/content/programme-clarin-annual-conference-2026"
+												}
+											},
+											{
+												"type": "bold"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "CLARIN Annual Conference Proceedings 2026",
+										"marks": [
+											{
+												"type": "link",
+												"attrs": {
+													"href": "https://zenodo.org/records/22916661"
+												}
+											},
+											{
+												"type": "bold"
+											}
+										]
+									}
+								]
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "figure",
+				"attrs": {
+					"image": "screenshot-2026-12-17-at-19-45-15-b6192d",
+					"alignment": "center",
+					"caption": {
+						"type": "doc",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "The event poster was originally published on CLARIN website",
+										"marks": [
+											{
+												"type": "italic"
+											}
+										]
+									}
+								]
+							}
+						]
+					}
+				}
+			}
+		]
+	}
+}

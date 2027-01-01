@@ -1,0 +1,55 @@
+---
+import type { Entry } from "@/cms/types";
+import RichContent from "@/components/content/rich-content.astro";
+import MainContent from "@/components/main-content.astro";
+import MediaImage from "@/components/media-image.astro";
+import PageSection from "@/components/page-section.astro";
+import PageTitle from "@/components/page-title.astro";
+import { defaultLocale as locale } from "@/config/i18n.config";
+import PageLayout from "@/layouts/page-layout.astro";
+import { getFormatter } from "@/lib/formatter";
+
+interface Props {
+	page: Entry<"events">;
+}
+
+const { page } = Astro.props;
+
+const { bannerImage, content, date: startDate, endDate, image, location, title } = page.data;
+const documentTitle = title;
+
+const formatter = getFormatter(locale);
+---
+
+<PageLayout locale={locale} title={documentTitle}>
+	<MainContent>
+		<div class="relative h-56">
+			<MediaImage
+				alt=""
+				class="absolute inset-0 size-full object-cover"
+				loading="eager"
+				id={bannerImage ?? image}
+			/>
+		</div>
+		<PageSection class="my-4 md:my-12">
+			<PageTitle>{title}</PageTitle>
+			<dl class="grid gap-y-2">
+				<div>
+					<dt class="text-xs font-medium text-neutral-600 uppercase">Date</dt>
+					<dd>
+						{endDate
+							? formatter.date.formatRange(new Date(startDate), new Date(endDate))
+							: formatter.date.format(new Date(startDate))}
+					</dd>
+				</div>
+				<div>
+					<dt class="text-xs font-medium text-neutral-600 uppercase">Location</dt>
+					<dd>{location}</dd>
+				</div>
+			</dl>
+			<div class="prose">
+				<RichContent value={content} />
+			</div>
+		</PageSection>
+	</MainContent>
+</PageLayout>

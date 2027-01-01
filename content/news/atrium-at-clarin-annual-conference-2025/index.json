@@ -1,0 +1,260 @@
+{
+	"title": "ATRIUM at CLARIN Annual Conference 2025",
+	"publicationDate": "2025-10-01",
+	"image": "atrium-at-clarin-annual-conference-2025-5e8863",
+	"bannerImage": "banner-image-0eaf24",
+	"summary": "ATRIUM had the pleasure of being presented through one presentation and two posters at the CLARIN Annual Conference 2025.",
+	"content": {
+		"type": "doc",
+		"content": [
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "ATRIUM had the pleasure of being presented three times at the CLARIN Annual Conference 2025 with the "
+					},
+					{
+						"type": "text",
+						"text": "posters ‘MetaCat suite: Towards a systematic analysis of catalogues’",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": ", ‘"
+					},
+					{
+						"type": "text",
+						"text": "Engaging Researchers for Improving Services and Training: Insights from the ATRIUM Project’",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " as well as the "
+					},
+					{
+						"type": "text",
+						"text": "presentation ‘State of the Technical Infrastructure’.",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The conference took place on Tuesday, 30 September to Thursday, 2 October at the Eventhotel Pyramide, Vienna, Austria."
+					}
+				]
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 2
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Poster: ‘MetaCat suite: Towards a systematic analysis of catalogues"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Authors: Massimiliano Carloni, Matej Durco, Vera Maria Charvát, Twan Goosen, Julien Homo, Antoine Isaac, Michael Kurzmeier, Alessia Bardi",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "One of the central objectives of the ATRIUM project is to improve the discoverability of resources in the arts and humanities by aligning metadata curation and enrichment workflows between major data catalogues in the domain (ARIADNE Knowledge Base, CLARIN VLO, GoTriple, SSH Open Marketplace). Towards this end, the ATRIUM team is developing MetaCat, a suite comprising a systematic, high-level, machine-readable overview of the data represented in the catalogues, together with the semantic artefacts used, accompanied by tooling that allows interactive exploration, analysis and comparison of this information."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The shared knowledge graph forms the basis for interactive tools that allow exploration, visualisation, comparison, and alignment of resources across Europe’s Arts & Humanities."
+					}
+				]
+			},
+			{
+				"type": "linkButton",
+				"attrs": {
+					"label": "Poster on Zenodo",
+					"link": [
+						{
+							"id": "section-1",
+							"type": "url",
+							"data": {
+								"href": "https://zenodo.org/records/17208781"
+							}
+						}
+					]
+				}
+			},
+			{
+				"type": "figure",
+				"attrs": {
+					"image": "img-2626-c5ad11",
+					"alignment": "stretch",
+					"caption": {
+						"type": "doc",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Vera Maria Charvát, Massimiliano Carloni and Twan Goosen (left to right) presenting the poster ‘MetaCat suite: Towards a systematic analysis of catalogues’."
+									}
+								]
+							}
+						]
+					}
+				}
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 2
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Presentation: ‘State of the Technical Infrastructure’",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Author: Dieter Van Uytvanck",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "This presentation presented the WP6 ‘Service Interoperability and EOSC Integration’ work on the Digital Object Gateway (DOG)."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Digital Object Gateway is an abstraction layer for accessing Digital Objects that are referred to with a Persistent Identifier ( ) or URL. The end user of DOG does not need to know the specifics of how to access one particular data repository. Instead, by sending the identifier of an object (typically the landing page) to the DOG, the DOG can perform a range of standard operations to explore and process the object."
+					}
+				]
+			},
+			{
+				"type": "figure",
+				"attrs": {
+					"image": "screenshot-2025-10-07-at-08-35-39-eed722",
+					"alignment": "stretch"
+				}
+			},
+			{
+				"type": "linkButton",
+				"attrs": {
+					"label": "View the Presentation",
+					"link": [
+						{
+							"id": "section-2",
+							"type": "url",
+							"data": {
+								"href": "https://www.clarin.eu/sites/default/files/dvu-state-of-the-tech-infra-2025-web.pdf"
+							}
+						}
+					]
+				}
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 2
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Poster: ‘"
+					},
+					{
+						"type": "text",
+						"text": "Engaging Researchers for Improving Services and Training: Insights from the ATRIUM Project’",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Authors: Carol Delmazo (OPERAS), Iulianna van der Lek (CLARIN ERIC), Anastasia Gasia (AUEB), Sarah Bénière (INRIA), Maria Ilvanidou (AUEB), Sy Holsinger (OPERAS AISBL), Vera Maria Charvát (OEAW), Canan Arikan-Caba (University of Vienna)",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The poster presented the ATRIUM skills assessment survey, which was conducted to evaluate whether researchers from arts, humanities and social sciences have the required skills to actively use the services and tools available in the ATRIUM Catalogue. It also gathered insights into training gaps to inform the ATRIUM curriculum design. The analysis is ongoing and expected to conclude by August 2025. ATRIUM project connects four leading Research Infrastructures — DARIAH, ARIADNE, CLARIN, and OPERAS — to improve access to digital services and advance frontier knowledge in the arts, humanities, and social sciences. It relies on strong community engagement, with researcher participation playing a central role. Key activities include workshops like the Researcher Forum (RF) and a survey that gathered 334 responses from researchers in 31 countries, aimed at identifying skills gaps and training needs."
+					}
+				]
+			}
+		]
+	}
+}

@@ -1,0 +1,1005 @@
+{
+	"title": "CAA 2025 – Reusable Digital Research Workflows for Archaeology",
+	"publicationDate": "2025-05-14",
+	"image": "caa-2025-reusable-digital-research-workf-54e8e5",
+	"bannerImage": "banner-image-0eaf24",
+	"summary": "ATRIUM explored the importance of workflows at the 2025 Conference of Computer Applications and Quantitative Methods in Archaeology (CAA) in Session 19: “Reusable Digital Research Workflows for Archaeology” on May 7th 2025.",
+	"content": {
+		"type": "doc",
+		"content": [
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Notes contributed by Massimilano Carloni and edited by Megan Black"
+					}
+				]
+			},
+			{
+				"type": "figure",
+				"attrs": {
+					"image": "622-0695-min-ccedb0",
+					"alignment": "stretch",
+					"caption": {
+						"type": "doc",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "© Prisma Cultura - Brayan Padilla"
+									}
+								]
+							}
+						]
+					}
+				}
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The field of archaeology has undergone a profound transformation in recent decades, thanks to the integration of digital technologies. These advancements have enhanced both the scope and precision of research in the Humanities and Heritage sectors, allowing scholars to apply complex methodologies to increasingly large and diverse datasets. More recently, the adoption of machine learning and artificial intelligence has not only improved the quantity of data researchers can process, but also the quality of insights derived from it. With this digital acceleration comes a new focus: workflows. These structured methods for managing and processing data are at the heart of how digital research operates today."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "ATRIUM was delighted to explore the importance of workflows further at the "
+					},
+					{
+						"type": "text",
+						"text": "2025 Conference of Computer Applications and Quantitative Methods in Archaeology (CAA)",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " in "
+					},
+					{
+						"type": "text",
+						"text": "Session 19: “Reusable Digital Research Workflows for Archaeology”",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " on May 7th 2025. Bringing together researchers working on digital workflows in archaeology, with contributions from both within and outside the project, the session was jointly organised by DARIAH and ARIADNE, and facilitated by Agiatis Benardou (DARIAH), Émilie Pagé-Perron (ARIADNE), Anne Baillot (DARIAH), and Julian Richards (ARIADNE)."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Below, we share key insights from the nine presentations delivered during the event hosted in the main auditorium."
+					}
+				]
+			},
+			{
+				"type": "figure",
+				"attrs": {
+					"image": "screenshot-2025-05-16-at-13-16-14-299e7b",
+					"alignment": "stretch",
+					"caption": {
+						"type": "doc",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Megan Black (ATRIUM Project Manager) and Emilie Page-Perron (ADS) © Prisma Cultura - Brayan Padilla"
+									}
+								]
+							}
+						]
+					}
+				}
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 2
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Part 1: 8:30–10:30",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " "
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Moderated by Émilie Pagé-Perron (UdY_ADS)"
+					}
+				]
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 3
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Paper 1: Leveraging AI for Enhanced Archaeological Data Extraction: Workflows for Textual and Image-Based Data"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Petr Pajdla (Speaker), David Novák, Ronald Harasim, Dana Křivánková, Pavel Straňák, Kateryna Lutsai, Olga Lečbychová",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The Institutes of Archaeology of the Czech Academy of Sciences in Brno and Prague ("
+					},
+					{
+						"type": "text",
+						"text": "ARUB",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://www.arub.cz/en/"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " and "
+					},
+					{
+						"type": "text",
+						"text": "ARUP",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://www.arup.cas.cz/en/"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": ") are tackling the monumental task in ATRIUM of processing over 1.5 million pages and 500,000 photographs from archaeological archives. Manual processing of such material is not only time-consuming but prone to error, making it an ideal candidate for automation."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "To support this, two workflows are under development: one for textual data and another for images. The image-based workflow was the focus of the presentation, emphasizing the need to define clear goals and use cases before selecting appropriate models: be it large language models or more traditional computer vision approaches. Images are first harmonized and aligned with controlled vocabularies before being annotated using platforms like CVAT. The team uses segmentation (rather than bounding boxes) to train models such as YOLO, paying close attention to data imbalances and validation splits. The iterative nature of the workflow allows continuous improvement through retraining."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Next steps include expanding the annotated dataset and developing better ground truth data, especially for images with different viewing angles."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "View the full presentation on "
+					},
+					{
+						"type": "text",
+						"text": "Zenodo",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://zenodo.org/records/15582856"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "."
+					}
+				]
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 3
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Paper 2: Digital Archaeology Data Archives as a Source of Creative Inspiration"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Rimvydas Lauzikas (Speaker), Indre Jovaisaite-Blazeviciene, Ingrida Kelpsiene, Andrius Suminas",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "How can archaeological archives adapt to broader audiences? This is the main focus of the "
+					},
+					{
+						"type": "text",
+						"text": "TETRARCHs",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://www.tetrarchs.org"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " project, which explores how the different audiences of creative professionals, educators, and archaeologists engage with archaeological archives. While archaeologists prioritise factual accuracy for reconstruction, creatives are often more interested in interpretive, visual content that inspires storytelling, design, and artistic work."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Through interviews, eye-tracking experiments, and questionnaires, the project discovered that creatives are less interested in precise typological or textual data and more in evocative imagery and interpretive content. Rather than attempting to reformulate professional archives entirely, the suggestion was to create new interfaces tailored to the needs of creative users. Such interfaces could draw on the same datasets but frame them in more intuitive and visually accessible ways."
+					}
+				]
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 3
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Paper 3: Advancing Reusable Digital Research Workflows for Built Heritage Conservation through Building Information Modelling"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Kristis Alexandrou (Speaker), Maria João Correia, Valentina Vassallo, Georgios Artopoulos, António Santos Silva, Sílvia Pereira",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "ATRIUM partners "
+					},
+					{
+						"type": "text",
+						"text": "Cyprus Institute",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://www.cyi.ac.cy"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " and "
+					},
+					{
+						"type": "text",
+						"text": "National Laboratory for Civil Engineering",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://www.lnec.pt/en/"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " focused on advancing reusable digital research workflows for the conservation of built heritage through Building Information Modelling (BIM). This approach addresses the complex challenge of integrating diverse digital file formats and disciplinary languages across fields such as archaeology, architecture, conservation, urban studies, and the natural sciences."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The proposed 3D-HBIM workflow offers a structured method for producing detailed geometric and parametric models of heritage assets, which are then enriched with contextual, environmental, material, and historical data. Developed through case studies in Cyprus and Portugal, the workflow highlights the importance of cross-sector collaboration and open science practices. It includes best practices for planning, data exchange, and project management, and supports interoperability through adherence to international standards such as ISO 19650 and CIDOC CRM. By incorporating multidisciplinary expertise, from sensing technologies to environmental monitoring and historical analysis, the workflow facilitates conservation efforts, restoration planning, and sustainable data use. Despite its strengths, the workflow must contend with ongoing challenges of sustainability and scalability, particularly as it moves toward applications in City Information Modelling (CIM) and broader research infrastructures."
+					}
+				]
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 3
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Paper 4: 3D-Based Workflows for Archaeology and Built Heritage: The Case Study of the UNESCO World Heritage Site of the Ayios Ioannis Lampadistis Monastery, Cyprus"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Anastasia Tsagka (Speaker), Valentina Vassallo (Speaker), Sorin Hermon",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The team at the "
+					},
+					{
+						"type": "text",
+						"text": "Cyprus Institute",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://www.cyi.ac.cy"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " focused on creating a reusable digital workflow for documenting the UNESCO-listed Ayios Ioannis Lampadistis Monastery. The monastery, known for its Byzantine architecture, historic frescoes, and ancient graffiti, remains an active religious site, which adds both cultural value and vulnerability due to ongoing visitor traffic."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The team proposed a collaborative digital workflow designed to be continuously updated, published online, and integrated into larger discovery portals and research infrastructures. This process began with defining project goals and determining relevant sources and software. It involved thorough documentation, data processing, and the development of an Asset Information Model (AIM), which was designed for export in a neutral format to support interoperability. The final model was made accessible through web-based platforms such as the INCEPTION Core Engine, with open-source alternatives like 3D HOP and Blender also under consideration to ensure broader accessibility. The project’s integration with infrastructures like ARIADNE highlights its potential for wider dissemination and scholarly engagement. Looking ahead, the aim is to develop a reusable, multidisciplinary methodology that can be applied to other heritage sites and contribute to initiatives like the European Collaborative Cloud for Cultural Heritage (ECCCH)."
+					}
+				]
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 3
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Paper 5: Creating a Knowledge Base of Research Methods from Archaeology Publications"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Vayianos Pertsas (Speaker), Nikolaos Kapralos, Ioanna Ntountoudi",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "ATRIUM partners "
+					},
+					{
+						"type": "text",
+						"text": "ATHENA",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://www.athenarc.gr/en/home%20"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " and the "
+					},
+					{
+						"type": "text",
+						"text": "Athens University of Economics and Business",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://aueb.gr/en"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " introduced a digital workflow for creating a structured knowledge base of research methods drawn from archaeological publications. Using machine learning and linked data, the team developed a knowledge graph to map how methods are applied across studies. This not only aids discovery but also allows users to query the graph with Cypher for deeper analysis of scholarly trends. By automating and structuring the extraction of methodological knowledge, the project offers a powerful tool for exploring trends and practices in archaeological research and sets the stage for a more searchable and interoperable scholarly landscape."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The workflow involved a modular digital architecture that combines fine-tuned deep learning models for entity extraction, a large language model (LLM)-based approach for disambiguation, and rule-based post-processing. The system processes sentences from article abstracts and main texts, identifying and labelling spans related to research methods. Using a pre-trained transformer model (RoBERTa base) and a transition-based parser, the pipeline extracts, normalises, and disambiguates method references by linking them to Wikipedia, Wikidata, and DBpedia. These annotated data are then converted into structured entries for a Neo4j knowledge base, following a consistent schema and indexing strategy to support efficient retrieval."
+					}
+				]
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 2
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Part 2: 10:45-12:30",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Moderated by Agiatis Bernadou (DARIAH)"
+					}
+				]
+			},
+			{
+				"type": "figure",
+				"attrs": {
+					"image": "622-1666-4391e2",
+					"alignment": "stretch",
+					"caption": {
+						"type": "doc",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "© Prisma Cultura - Brayan Padilla"
+									}
+								]
+							}
+						]
+					}
+				}
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 3
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Paper 6: Toward a Standardised Workflow for the Documentation of Archaeological Research Projects"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Rita Gautschy (Speaker), Noémi Villars-Amberg (Speaker)",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "How can we not only better document archaeological data but also make it more interoperable, reusable, and aligned with best practices in digital scholarship? Aiming to improve the transparency, accessibility, and long-term usability of archaeological research data, the team at "
+					},
+					{
+						"type": "text",
+						"text": "Swiss National Data and Service Centre for the Humanities",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://www.dasch.swiss"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " presented efforts toward developing a standardised workflow for documenting archaeological research projects."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "A key aspect of the approach is enhancing data discoverability by mapping diverse project-specific data models to established ontologies such as CIDOC-CRM, EDM, and Nomisma. The proposed “archaeology standard data model” offers a predefined structure that is flexible enough to be adapted by individual research projects to suit their needs. This includes the reuse and adaptation of controlled vocabularies for elements like chronologies and materials. To support this, a structured workflow is being developed for research data specialists. This involves assessing project-specific data, adapting standard models, customising import scripts, and guiding researchers through the documentation process."
+					}
+				]
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 3
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Paper 7: Towards a Collaborative Map Annotation Workflow: Annotating Ancient Places on Rigas’ Charta of Greece"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Maria Ilvanidou (Speaker), Massimiliano Carloni (Speaker), Anna Aslanoglou, Vicky Dritsou",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Historical maps are complex, multidimensional artefacts whose layered histories and narrative potential are often obscured. Annotation is proposed as a means to unlock these hidden layers of meaning and make the maps more analytically accessible."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "ATRIUM Teams from "
+					},
+					{
+						"type": "text",
+						"text": "ATHENA",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://www.athenarc.gr/en/home%20"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " and the "
+					},
+					{
+						"type": "text",
+						"text": "Austrian Academy of Sciences",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://www.oeaw.ac.at"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " are creating a workflow for manual map annotation, tested using Recogito Studio but intentionally designed to be tool-agnostic. Using the case study of the 18th-century Charta of Greece, created by Greek writer and revolutionary Rigas Velestinlis, the richly illustrated Enlightenment-era map merges historical and mythological geography as a political call to resist Ottoman rule."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The workflow focuses on manual, collaborative annotation of features such as historical events and ancient coins, which are linked to external sources and geotagged for deeper contextualisation."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Full presentation on "
+					},
+					{
+						"type": "text",
+						"text": "Zenodo",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://zenodo.org/records/15776216"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "."
+					}
+				]
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 3
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Paper 8: The Infrastructure and Workflows of NFDI4Objects"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Fabian Fricke (Speaker), Christin Keller (Speaker)",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "NFDI4Objects",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://www.nfdi4objects.net/en/"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": ", part of Germany’s National Research Data Infrastructure (NFDI), is developing workflows that support researchers dealing with three million years of human and environmental history. Through tools like Cocoda, Dante, and Bartoc, the initiative supports data mapping, building, and publishing, with a strong emphasis on interoperability and sustainability. A knowledge graph and triple store are already in use, offering early access to linked datasets."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "At the heart of NFDI4Objects’ workflows related to research data is the "
+					},
+					{
+						"type": "text",
+						"text": "Knowledge Graph",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://www.graph.nfdi4objects.net"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": ", a graph database based on Neo4J. Currently, data ingestion is facilitated through LIDO and CIDOC-CRM, with queries possible via SPARQL or Cypher APIs. The "
+					},
+					{
+						"type": "text",
+						"text": "DANTE",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://www.dante.gbv.de"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " service serves as the central hub for terminologies and ontologies, while "
+					},
+					{
+						"type": "text",
+						"text": "BARTOC",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://www.bartoc.org"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " provides a registry for these resources to increase their accessibility."
+					}
+				]
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 3
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Paper 9: Go with the Flow – Workflows as a Recipe for Reproducible Results"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Ceri Binding (Speaker), Douglas Tudhope",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The ATRIUM team at the "
+					},
+					{
+						"type": "text",
+						"text": "University of South Wales",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://www.southwales.ac.uk"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " addressed the ongoing reproducibility crisis in academia, where many published studies fail to include the necessary detail for others to replicate their findings. Yet publicly funded work should be publicly available: not only the results but also the datasets and detailed methodologies. In response to this challenge, the presentation proposed a practical and accessible approach: framing digital research workflows as recipes."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Just like a recipe, a workflow can be broken down into ingredients (such as input data and configurations), equipment (including hardware, software, and services), methods (the step-by-step procedures), and results (outputs like processed data and reports). This model was illustrated through a vocabulary-driven Named Entity Recognition (NER) workflow built with the spaCy library. Key components of the workflow include text normalization, lemmatization, part-of-speech tagging, and output rendering in various formats like HTML. The workflow is designed to be modular, asynchronous, and adaptable, allowing researchers to reuse or substitute parts of the process based on their specific needs. By framing workflows in this structured, recipe-like format, the project aims to make complex computational methods more transparent, shareable, and ultimately reproducible, ensuring that publicly funded research remains accessible, verifiable, and open to future innovation."
+					}
+				]
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 2
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Reflection"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The ATRIUM session brought to the forefront the rich diversity and innovation within workflow-based research in archaeology and cultural heritage. Across the two parts of the session, contributors demonstrated how workflows, ranging from AI-driven image annotation and Named Entity Recognition, to 3D modelling, historical map annotation, and ontology-based data integration, are not merely technical procedures but foundational elements of research methodology. Workflows serve as both methodological roadmaps and tools for ensuring transparency, reproducibility, and cross-disciplinary collaboration."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "What emerged clearly from the session is that workflows are much more than step-by-step guides. They function as frameworks that enable interoperability, support creative adaptation, and foster sustained research engagement beyond the original project boundaries. Workflows help researchers make sense of increasingly complex and heterogeneous data environments, from massive image archives to intricate built heritage documentation."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "A key insight from the session is the critical role that infrastructures play in sustaining and promoting workflow-based research. By bridging multiple research infrastructures and engaging both internal and external collaborators, ATRIUM exemplifies how infrastructures can catalyse meaningful knowledge exchange. In particular, the SSH Open Marketplace is a crucial platform for making workflows visible, shareable, and adaptable, ensuring that valuable methodological knowledge is not lost but passed on and improved."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "However, there remain systemic challenges. Workflows are often not formally recognised as scholarly outputs, despite their substantial intellectual and practical contributions. Academics are typically not rewarded for publishing workflows, which creates a disincentive for making this knowledge openly available. Research infrastructures have a vital role to play here – not just in hosting and disseminating workflows, but in advocating for their recognition as first-class research outputs."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Ultimately, while tools, data, and services are essential, they are only truly effective when embedded within clearly articulated workflows. Without such structured guidance, researchers may struggle to understand how to integrate resources into their own work. The ATRIUM session demonstrated that well-documented, open, and reusable workflows are not only technically beneficial but central to advancing digital archaeology and cultural heritage research in an open, transparent, and collaborative way."
+					}
+				]
+			},
+			{
+				"type": "grid",
+				"attrs": {
+					"layout": "two-columns",
+					"alignment": "stretch",
+					"items": [
+						{
+							"alignment": "stretch",
+							"content": {
+								"type": "doc",
+								"content": [
+									{
+										"type": "figure",
+										"attrs": {
+											"image": "622-0547-fe1342",
+											"alignment": "stretch"
+										}
+									}
+								]
+							}
+						},
+						{
+							"alignment": "stretch",
+							"content": {
+								"type": "doc",
+								"content": [
+									{
+										"type": "figure",
+										"attrs": {
+											"image": "622-1492-828dc6",
+											"alignment": "stretch"
+										}
+									}
+								]
+							}
+						}
+					]
+				}
+			}
+		]
+	}
+}

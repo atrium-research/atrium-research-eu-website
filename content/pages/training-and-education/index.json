@@ -1,0 +1,56 @@
+{
+	"title": "Training &#038; Education",
+	"image": "image-95e923",
+	"summary": "Training &#038; Education",
+	"content": {
+		"type": "doc",
+		"content": [
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 2
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Training & Education"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "ATRIUM’s training materials are held in DARIAH-Campus, a platform featuring reusable learning resources. The goal of DARIAH-Campus is to widen access to open, inclusive, high-quality learning materials that aim to enhance creativity, skills, technology and knowledge in the digitally-enabled arts and humanities."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "To go to DARIAH-Campus, please click "
+					},
+					{
+						"type": "text",
+						"text": "here",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://www.dariah.eu/tools-services/tools-and-services/tools/dariah-campus/"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "."
+					}
+				]
+			}
+		]
+	}
+}

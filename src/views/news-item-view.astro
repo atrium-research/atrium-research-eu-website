@@ -1,0 +1,38 @@
+---
+import type { Entry } from "@/cms/types";
+import RichContent from "@/components/content/rich-content.astro";
+import MainContent from "@/components/main-content.astro";
+import MediaImage from "@/components/media-image.astro";
+import PageSection from "@/components/page-section.astro";
+import PageTitle from "@/components/page-title.astro";
+import { defaultLocale as locale } from "@/config/i18n.config";
+import PageLayout from "@/layouts/page-layout.astro";
+
+interface Props {
+	page: Entry<"news">;
+}
+
+const { page } = Astro.props;
+
+const { bannerImage, content, image, title } = page.data;
+const documentTitle = title;
+---
+
+<PageLayout locale={locale} title={documentTitle}>
+	<MainContent>
+		<div class="relative h-56">
+			<MediaImage
+				alt=""
+				class="absolute inset-0 size-full object-cover"
+				loading="eager"
+				id={bannerImage ?? image}
+			/>
+		</div>
+		<PageSection class="my-4 md:my-12">
+			<PageTitle>{title}</PageTitle>
+			<div class="prose">
+				<RichContent value={content} />
+			</div>
+		</PageSection>
+	</MainContent>
+</PageLayout>

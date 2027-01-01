@@ -1,0 +1,144 @@
+{
+	"title": "Transnational Access Grants: Calls for applications",
+	"publicationDate": "2024-03-22",
+	"image": "transnational-access-grants-calls-for-ap-74c3ef",
+	"bannerImage": "banner-image-0eaf24",
+	"summary": "The ATRIUM project invites researchers to apply to participate in Transnational Access training visits to support their research.",
+	"content": {
+		"type": "doc",
+		"content": [
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The ATRIUM project invites researchers to apply to participate in Transnational Access training visits to support their research. ATRIUM’s Transnational Access (TNA) scheme offers researchers the possibility to apply for a fully funded placement at several different partner organisations to access expert knowledge and advice from leading Data Management organisations across Europe."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The TNA scheme aims to recruit and support approximately 200 Arts and Humanities researchers with mentorship and access to knowledge, data and tools from 14 different institutions across Europe. Researchers who are successful in their applications will be supported to visit the infrastructure providers in our consortium in person, benefiting from direct contact, knowledge sharing and network building. In total, 388 weeks of Transnational Access will be provided during the ATRIUM project."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "There are two types of TNA applications:"
+					}
+				]
+			},
+			{
+				"type": "bulletList",
+				"content": [
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Individual Access – These are individual applications based on a specific research topic proposed by the applicant that match the specialisms of the host organisation."
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Summer School Access – These are fixed events during the year that provide access for a group of researchers based on a set of predetermined specialised topics."
+									}
+								]
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Each ATRIUM organisation involved within the TNA scheme provides a bespoke offering based on their unique expertise and current research activities. For a full list of the possible host organisations and their offerings for the TNA scheme please see "
+					},
+					{
+						"type": "text",
+						"text": "this page",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "entry:pages/travel-grants"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": ". In each case, successful applicants will be integrated into the host organisation and assigned a local contact, who will work with them to identify the resources, people, outputs and services appropriate to support their project."
+					}
+				]
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 2
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Deadlines"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The first collection date is 31 May, 2024, and applicants will be notified by 28 June, 2024. Calls for applications will be issued several times per year throughout the duration of the project (March 2024 to December 2028)."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Individual Access applications will be offered on a rolling basis with a deadline every three months. Summer Schools will be offered 1 to 2 times a year with a fixed deadline 3 to 4 months ahead of the scheduled event."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Find out more information about the application process here",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "/tna-application-process/"
+								}
+							}
+						]
+					}
+				]
+			}
+		]
+	}
+}

@@ -1,0 +1,515 @@
+{
+	"title": "DARIAH Annual Event 2026",
+	"tags": [
+		"presented-at",
+		"supported"
+	],
+	"publicationDate": "2026-04-14",
+	"date": "2026-05-26",
+	"endDate": "2026-05-29",
+	"location": "Rome, Italy",
+	"image": "dariah-annual-event-2026-banner-f75f27",
+	"bannerImage": "banner-image-3ef284",
+	"summary": "The DARIAH Annual Event 2026 will take place on May 26th to May 29th in Rome, Italy, with the topic of Digital Arts and Humanities With and For Society: Building Infrastructures of Engagement.",
+	"content": {
+		"type": "doc",
+		"content": [
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The DARIAH Annual Event 2026 will take place on "
+					},
+					{
+						"type": "text",
+						"text": "May 26th to May 29th",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " in Rome, Italy. The host for this year’s event is  "
+					},
+					{
+						"type": "text",
+						"text": "CNR: Consiglio Nazionale delle Ricerche",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://www.cnr.it/en"
+								}
+							},
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": ". May 26th will be a day for DARIAH internal meetings, followed by the main conference on May 27th to May 29th."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "This year’s event will explore the topic of "
+					},
+					{
+						"type": "text",
+						"text": "Digital Arts and Humanities With and For Society: Building Infrastructures of Engagement",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The theme of DARIAH’s 2026 Annual Event is to explore digitally-enabled research through a public and participatory lens, focusing on who research is for, what are its social and public benefits, and how research can serve to create new dialogues within the public sphere."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "View the "
+					},
+					{
+						"type": "text",
+						"text": "full programme",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://www.conftool.net/dariah2026/sessions.php"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "."
+					}
+				]
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 2
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Registration",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Registration for the in-person Annual Event is "
+					},
+					{
+						"type": "text",
+						"text": "open",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": ", please make sure you register until "
+					},
+					{
+						"type": "text",
+						"text": "11 May",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "This year the DARIAH Annual Event 2026 will charge "
+					},
+					{
+						"type": "text",
+						"text": "a registration fee of 100 euros",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " for all participants, including presenting authors. An "
+					},
+					{
+						"type": "text",
+						"text": "early bird rate of 85 euros",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " is available for registrations completed by "
+					},
+					{
+						"type": "text",
+						"text": "7 April 2026",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "."
+					}
+				]
+			},
+			{
+				"type": "linkButton",
+				"attrs": {
+					"label": "Register Now",
+					"link": [
+						{
+							"id": "section-1",
+							"type": "url",
+							"data": {
+								"href": "https://annualevent.dariah.eu/registration/"
+							}
+						}
+					]
+				}
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 2
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "ATRIUM at DARIAH Annual Event"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "ATRIUM is pleased to be presented in four different sessions. For more information on the presentations, please see the dedicated ATRIUM blog post."
+					}
+				]
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 3
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "ATRIUM Voice Notetaking: Exploring Speech-Based Workflows for Archaeological Documentation",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Poster and Demo Session",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Time: Thursday, 28/May/2026: 3:30pm - 4:30pm"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Location: Foyer"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Authors: Chara Tsoukala (1), Maria Gavriilidou (1), Athanasios Doupas (1), Christina Flouda (1), Émilie Pagé-Perron (2), Holly Wright (2)"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "(1) Athena Research Center, GR; (2) University of York, UK"
+					}
+				]
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 3
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "AGLAIA: developing an international sign glossary for inclusive archaeological heritage"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Session: Implementing CARE: Designing digital infrastructures that foster trust, diversity, inclusion, and accessibility",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Time: Thursday, 28/May/2026: 4:30pm - 6:00pm"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Location: Aula A"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Authors: Ginevra Niccolucci (1), Alessandra Biagianti, Franco Niccolucci (2), Claudio Prandoni (2), Elena Rodriguez"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "(1) Prisma Cultura S.r.l. - Società Benefit; (2) ARIADNE Research Infrastructure AISBL"
+					}
+				]
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 3
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Gaps Become Bridges: Using Skills Assessment Insights to Shape Digital Humanities Training in Research Infrastructures",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Session: Pedagogies of engagement and public-facing (digital) humanities education",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Time: Friday, 29/May/2026: 9:30am - 11:00am"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Location: Aula Bisconti"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Authors: Carol Delmazo (1), Iulianna van der Lek (2), Anastasia Gasia (3), Sarah Bénière (4), Vera Maria Charvát (5), Maria Ilvanidou (6)"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "(1) OPERAS; (2) CLARIN ERIC; (3) AUEB; (4) INRIA; (5) OEAW; (6) AUEB"
+					}
+				]
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 3
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Actionable Workflows: Infrastructures Enabling Collaborative, Reproducible and Sustainable Research",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Session: Applied AI and Reproducible Workflows: Sustainable Infrastructures for Public Knowledge",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Time: Friday, 29/May/2026: 11:30am - 1:00pm"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Location: Aula Bisconti"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Authors: Anne Baillot (1), Laure Barbot (1), Gustavo Candela (1,2), Sally Chambers (1), Emiliano Degl’Innocenti (1,3), Matej Ďurčo (1), Michael Kurzmeier (1), Daniela Schneider (4)"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "(1) DARIAH-EU; (2) University of Alicante; (3) CNR, Istituto Opera del Vocabolario Italiano; (4)Galaxy Europe"
+					}
+				]
+			}
+		]
+	}
+}

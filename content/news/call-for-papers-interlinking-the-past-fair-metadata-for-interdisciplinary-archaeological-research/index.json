@@ -1,0 +1,87 @@
+{
+	"title": "Call for papers: Interlinking the Past: FAIR Metadata for Interdisciplinary Archaeological Research",
+	"publicationDate": "2026-07-31",
+	"image": "call-for-papers-interlinking-the-past-fa-430c00",
+	"bannerImage": "banner-image-0eaf24",
+	"summary": "ARIADNE, ATRIUM and ARTEMIS are organising Session 61 at the EAA 2026 Conference in Athens and invite papers on the topic of Interlinking the Past: FAIR Metadata for Interdisciplinary Archaeological Research.",
+	"content": {
+		"type": "doc",
+		"content": [
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "ARIADNE, ATRIUM and ARTEMIS are organising Session 61 at the EAA 2026 Conference in Athens and invite papers on the topic of Interlinking the Past: FAIR Metadata for Interdisciplinary Archaeological Research. "
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Efforts to improve the Findability, Accessibility, Interoperability, and Reusability (FAIR) of data in archaeology and related domains, such as heritage science, have highlighted the importance of enriching metadata. This work is intrinsically interdisciplinary, bringing together diverse sources, including historical or literary texts and scientific analyses. Connecting these resources using common digital standards, such as shared ontologies and controlled vocabularies, is an important goal that remains difficult to achieve but can provide numerous benefits."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Such enriched metadata can be presented in tailored ways to appeal to multiple audiences, including cultural heritage professionals, researchers and the general public. Examples include (reactive) digital twins constructed on a foundation of richly modelled metadata connecting multiple documentary sources, as well as robust, reproducible research workflows, accompanied by their demonstrators. The former provides exact digital replicas of physical objects, based on a robust foundation of documentation and metadata that can simulate responses to real-world stimuli. The latter enables users to prepare and process complex data (e.g. text, image, 3D, sound, multimedia), thereby increasing the accessibility of, and engagement with, digital tools and methods. Additionally, capacity building can enhance existing skills and expertise, equipping others with the knowledge needed to apply these methods elsewhere. This is all, of course, possible because of our European research infrastructure landscape."
+					},
+					{
+						"type": "hardBreak"
+					},
+					{
+						"type": "hardBreak"
+					},
+					{
+						"type": "text",
+						"text": "All submissions to be made through the "
+					},
+					{
+						"type": "text",
+						"text": "EAA Website.",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://submissions.e-a-a.org/eaa2026/login"
+								}
+							}
+						]
+					},
+					{
+						"type": "hardBreak"
+					},
+					{
+						"type": "hardBreak"
+					},
+					{
+						"type": "text",
+						"text": "More information is available "
+					},
+					{
+						"type": "text",
+						"text": "here",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://www.ariadne-research-infrastructure.eu/2026/01/13/call-for-papers-interlinking-the-past-fair-metadata-for-interdisciplinary-archaeological-research/"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "."
+					}
+				]
+			}
+		]
+	}
+}

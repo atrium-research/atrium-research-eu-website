@@ -1,0 +1,327 @@
+{
+	"title": "CLARIN Café | TranscriptionPortal – User-Friendly Speech Recognition, Translation and Summary",
+	"tags": [
+		"supported",
+		"presented-at"
+	],
+	"publicationDate": "2026-10-28",
+	"date": "2026-10-29",
+	"endDate": "2026-10-29",
+	"location": "Online",
+	"image": "image-9632c1",
+	"bannerImage": "banner-image-3ef284",
+	"summary": "Spoken language is the most important carrier of information in many research areas, in field work and in everyday life. The TranscriptionPortal makes this information accessible via a web service.",
+	"content": {
+		"type": "doc",
+		"content": [
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "General Information",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Spoken language is the most important carrier of information in many research areas, in field work and in everyday life. The "
+					},
+					{
+						"type": "text",
+						"text": "TranscriptionPortal",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://clarin.phonetik.uni-muenchen.de/TranscriptionPortal/"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " makes this information accessible via a web service. It’s as easy as 1-2-3: 1) upload your audio, 2) select the input and output languages, 3) start processing – and watch how your data makes its way through the matrix."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The "
+					},
+					{
+						"type": "text",
+						"text": "TranscriptionPortal",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://clarin.phonetik.uni-muenchen.de/TranscriptionPortal/"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " features a modern graphical user interface, and it currently supports five languages: English, Dutch, Italian, German and Greek. The typical workflow consists of automatic speech recognition, followed by optional manual validation, translation and summarization. For maximum usability for non-technical users, the individual services are preconfigured, so that only a very small set of options needs to be set. The outcome is a downloadable set of text files with the transcribed and translated text, in full length or as a summary."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The use of the TranscriptionPortal is free for academic institutions. To ensure high standards of privacy, data is stored only during processing, all communication is encrypted, and only trusted academic service providers are accessed."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The TranscriptionPortal is being operated by the Bavarian Archive of Speech Signals in close collaboration with CLST in Nijmegen, and is supported by CLARIN. In November 2025, it was evaluated successfully in a usability test."
+					}
+				]
+			},
+			{
+				"type": "bulletList",
+				"content": [
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Time: 14:00 - 16:00 CEST",
+										"marks": [
+											{
+												"type": "bold"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Venue: online",
+										"marks": [
+											{
+												"type": "bold"
+											}
+										]
+									}
+								]
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "A full overview of planned and previous CLARIN Café sessions can be found on the ",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "CLARIN Café page.",
+						"marks": [
+							{
+								"type": "italic"
+							},
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://www.clarin.eu/content/clarin-cafe"
+								}
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Target Audience",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "All welcome, though the Café may be particularly relevant to researchers in linguistics and language sciences, digital humanities, LT and NLP, social sciences, speech technology, and practitioners in language teaching."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "To help us tailor the Café, please provide details about your own background and your questions upon registration."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Programme",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "14:00 - 14:15 Introduction"
+					},
+					{
+						"type": "hardBreak"
+					},
+					{
+						"type": "text",
+						"text": "14:15 - 14:30 demo"
+					},
+					{
+						"type": "hardBreak"
+					},
+					{
+						"type": "text",
+						"text": "14:30 - 14:40 Recent new features (results from ATRIUM research Forum "
+					},
+					{
+						"type": "hardBreak"
+					},
+					{
+						"type": "text",
+						"text": "14:40 - 14:50 Use case preferably from participants "
+					},
+					{
+						"type": "hardBreak"
+					},
+					{
+						"type": "text",
+						"text": "14:50 - 15:00 Ideas for new features and improvements "
+					},
+					{
+						"type": "hardBreak"
+					},
+					{
+						"type": "text",
+						"text": "15:00 - 15:10 Summary and comparison with other solutions "
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Speakers",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "figure",
+				"attrs": {
+					"image": "christoph-draxler-ee69ef",
+					"alignment": "center"
+				}
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Christoph Draxler",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " is the head of the Bavarian Archive for Speech Signals at LMU Munich. He received his PhD in Logic Programming and Databases at Zurich University, and since then works as a researcher at the Institute of Phonetics and Speech Processing at LMU Munich. His main research interests are speech databases, transcription, and the development of software for speech technology. "
+					}
+				]
+			},
+			{
+				"type": "figure",
+				"attrs": {
+					"image": "henk-van-den-heuvel-e069c9",
+					"alignment": "center"
+				}
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Henk van den Heuvel",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " is a senior researcher and Head of the Humanities Lab at Radboud University. His work centers on language and speech technology, speech transcription, research data management, and the development of language resources for both research and AI applications. He is also a member of CLARIN’s Board of Directors."
+					}
+				]
+			}
+		]
+	}
+}

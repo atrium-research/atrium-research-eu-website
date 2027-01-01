@@ -1,0 +1,113 @@
+{
+	"title": "TNA Showcase 4th April",
+	"tags": [
+		"organised"
+	],
+	"publicationDate": "2025-02-19",
+	"date": "2025-04-04",
+	"endDate": "2025-04-04",
+	"location": "ONLINE / Zoom",
+	"image": "tna4thapril-71200f",
+	"bannerImage": "banner-image-3ef284",
+	"summary": "ATRIUM TNA Showcase on 4th April 2025 featuring Peter Gathoni (British Institute of East Africa) and Mariia Lobanova (Odesa Archaeological Museum of the National Academy of Science of Ukraine)",
+	"content": {
+		"type": "doc",
+		"content": [
+			{
+				"type": "figure",
+				"attrs": {
+					"image": "tna4thapril-71200f",
+					"alignment": "stretch"
+				}
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Want to learn more about the ATRIUM transnational access (TNA) research grant scheme? Join us for the first ATRIUM TNA Showcase, which features recipients of the scheme who have completed summer schools and individual access placements across Europe."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "TNA participants, prospective applicants, and the wider ATRIUM community are all invited to two sessions to learn about project outcomes, the different placements available, and to bring any questions they might have about the scheme. "
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "On 4th April at 11:00 CET, we are pleased to feature Peter Gathoni (British Institute of East Africa) who will deliver a presentation entitled “Insights on Digital Preservation from the ADS Summer School”, and Dr Mariia Lobanova (Odesa Archaeological Museum of the National Academy of Science of Ukraine) who will present “Collecting and processing  archeological data from the materials of the Odesa Archeological Museum”."
+					}
+				]
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 5
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Speaker Bios:"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Peter Chege Gathoni is an Archaeology graduate from Kenyatta University with a deep appreciation for history and cultural heritage, passionate about uncovering, preserving, and sharing the stories of our past. Currently, he serves as an Archives Assistant at the "
+					},
+					{
+						"type": "text",
+						"text": "British Institute in Eastern Africa (BIEA)",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://biea.ac.uk/archive/"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": ". He specializes in cataloging, organizing, preserving, and managing digital and physical collections to ensure they remain accessible for future generations. He aims to deepen understanding of the region’s archaeological legacy while fostering connections between research and community engagement."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Dr Mariia Lobanova is Acting Head of the Conservation and Science Department of the Odesa Archaeological Museum of the National Academy of Science of Ukraine, and a faculty member of the Odesa I.I. Mechnikov National University."
+					}
+				]
+			},
+			{
+				"type": "linkButton",
+				"attrs": {
+					"label": "Register here",
+					"link": [
+						{
+							"id": "section-1",
+							"type": "url",
+							"data": {
+								"href": "https://dariah.zoom.us/meeting/register/EqDvyuj6T92FwioJcPrvgw#/registration"
+							}
+						}
+					]
+				}
+			}
+		]
+	}
+}

@@ -19,7 +19,7 @@ export async function createI18n(_page: Page, locale = defaultLocale): Promise<I
 	// eslint-disable-next-line @typescript-eslint/no-unsafe-assignment
 	const _messages = await import(`@/messages/${locale}.json`, { with: { type: "json" } });
 	// eslint-disable-next-line @typescript-eslint/no-unsafe-assignment
-	const metadata = await import(`~/content/${locale}/metadata/index.json`, {
+	const metadata = await import("~/content/metadata/index.json", {
 		with: { type: "json" },
 	});
 	// eslint-disable-next-line @typescript-eslint/no-unsafe-member-access, @typescript-eslint/no-unsafe-assignment

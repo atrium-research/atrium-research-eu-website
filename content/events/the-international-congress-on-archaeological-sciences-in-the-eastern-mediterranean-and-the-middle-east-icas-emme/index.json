@@ -1,0 +1,34 @@
+{
+	"title": "The International Congress on Archaeological Sciences in the Eastern Mediterranean and the Middle East (ICAS-EMME)",
+	"tags": [
+		"presented-at"
+	],
+	"publicationDate": "2024-04-24",
+	"date": "2024-05-15",
+	"endDate": "2024-05-18",
+	"location": "Aglandjia, Cyprus",
+	"image": "the-international-congress-on-archaeolog-c622ec",
+	"bannerImage": "banner-image-3ef284",
+	"summary": "The conference aims to highlight the latest advances in natural, material, and computational science applications to archaeology and cultural heritage in the region, providing an international academic forum for the dissemination of results of current research in these fields.",
+	"content": {
+		"type": "doc",
+		"content": [
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The International Congress on Archaeological Sciences in the Eastern Mediterranean and the Middle East (ICAS-EMME) is a leading international conference organised by STARC and the A.G. Leventis Chair in Archaeological Sciences that brings together scientists and archaeologists working in the Eastern Mediterranean and the Middle East. The conference aims to highlight the latest advances in natural, material, and computational science applications to archaeology and cultural heritage in the region, providing an international academic forum for the dissemination of results of current research in these fields."
+					}
+				]
+			},
+			{
+				"type": "figure",
+				"attrs": {
+					"image": "icas-emme-46ade0",
+					"alignment": "stretch"
+				}
+			}
+		]
+	}
+}

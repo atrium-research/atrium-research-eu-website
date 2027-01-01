@@ -1,19 +1,20 @@
 ---
-import Img from "@/components/content/img.astro";
+import type { RichTextDocument } from "@acdh-oeaw/cms/schema";
+
+import RichNodes from "@/components/content/rich-nodes.astro";
+import MediaImage from "@/components/media-image.astro";
 
 interface Props {
 	alignment: "center" | "stretch";
 	alt?: string;
-	src: string;
+	caption?: RichTextDocument;
+	image: string;
 }
 
-const { alignment, alt = "", src } = Astro.props;
+const { alignment, alt, caption, image } = Astro.props;
 ---
 
 <figure class="flex flex-col" class:list={alignment === "center" ? "items-center" : undefined}>
-	{/* TODO: consider adding the image import in a rehype plugin, similar to `rehype-mdx-import-media`. */}
-	<Img alt={alt} src={src} />
-	<figcaption>
-		<slot />
-	</figcaption>
+	<MediaImage alt={alt} id={image} />
+	<figcaption>{caption != null ? <RichNodes value={caption} /> : null}</figcaption>
 </figure>

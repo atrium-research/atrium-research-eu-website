@@ -1,0 +1,310 @@
+{
+	"title": "CREMMA HTR facility at Inria research centre",
+	"image": "image-7b4052",
+	"summary": "CREMMA HTR facility at Inria research centre",
+	"content": {
+		"type": "doc",
+		"content": [
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Location:",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " École normale supérieure de Lyon"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Date:",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " 3rd to 5th September 2025"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Contact:",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " Thibault Clérice ("
+					},
+					{
+						"type": "text",
+						"text": "thibault.clerice@inria.fr",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "mailto:thibault.clerice@inria.fr"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": ")"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Visit the "
+					},
+					{
+						"type": "text",
+						"text": "TranscribeoQuest event webpage",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://transcriboquest.sciencesconf.org/"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " for more information."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Inria is the French national research institute for digital sciences. It aims at yielding world-class research and technological innovation, together with the development an support of scientific and entrepreneurial projects. Inria focuses on several scientific themes including core digital technology, digital security, artificial intelligence and quantum computing. Since several years, Inria has had a leadership role in France in the domain of open science with a long-lasting deposit mandate associated with the French national repository HAL, where 86% of Inria’s scholarly production is currently recorded. Inria is also one of the founded institutions of the international Software Heritage initiative, which harvest, document and preserve all existing open-source software codes."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The ALMAnaCH research group at Inria research center in Paris carries out research in Artificial Intelligence bringing together Natural Language Processing and Computational Humanities. It hosts the CREMMA hardware and software facilities which is an instance of the eScriptorium/kraken software deployed over a strong CPU/GPU platform with large scale hard disk space and high speed internet connection."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Based upon its many years of research experience anchored in particular in close collaborations with French Cultural Heritage Institutions such as the Archives Nationales and the Bibliothèque Nationale de France, but also its contribution to the setting of the DARIAH research infrastructure, ALMAnaCH provides a unique scientific environment combining experts in large language models as well as digital modeling of human heritage objects."
+					}
+				]
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 2
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "What this TNA offers"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "CREMMA are offering a summer school structured as a transcribathon, providing participants with hands-on experience in transcription. This event, provided by Biblissima+ with additional support from the ATRIUM project, offers participants the chance to engage with historical manuscripts while honing their transcription skills under the guidance of expert trainers. This scheme will provide five fully funded places for participants interested in developing their skills in transcription."
+					}
+				]
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 2
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Services currently offered by the infrastructure"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The facility offers both the technical and the expertise basis for scholars to come and work on their own projects for creating training data, train segmentation and text recognition models and disseminate both their ground truth and recognition models openly. Scholars that will come to the ALMAnaCH settings will be accompanied in carrying out their research project on the basis of the CREMMA facility, but will also be linked to specialists in digital humanities project that will guide them on related issues such as data management, data modelling, licensing or online publishing. A typical project will be articulated around a global concept ranging from the management of primary documents to the publication of finalised digital editions resulting from an OCR/HTR phase. More precisely, the following topics will be dealt with when interacting with scholars coming to our facilities:"
+					}
+				]
+			},
+			{
+				"type": "bulletList",
+				"content": [
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "describing and organising primary document corpora using IIIF compatible servers;"
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "organising and annotating training material in eScriptorium;"
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "carrying our training campaigns and assessing them;"
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "insights in possible formats for maintaining ground truth and automatically extracted content (ALTO XML, PAGE XML, TEI)"
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "documenting and signalling ground truth with HTR United"
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "publishing content with open sources platforms such as TEI Publisher"
+									}
+								]
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "For more information on the Applications Process, please see the application page for "
+					},
+					{
+						"type": "text",
+						"text": "Summer Schools",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://atrium-research.eu/transnational-access-scheme-application-process-summer-schools"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "."
+					}
+				]
+			},
+			{
+				"type": "linkButton",
+				"attrs": {
+					"label": "Apply Now",
+					"link": [
+						{
+							"id": "section-1",
+							"type": "url",
+							"data": {
+								"href": "https://docs.google.com/forms/d/e/1FAIpQLSctI5Dw7VhUmVKQxSj7lPwGWCvEKU3oI5YlRi0Y1MihDKTXGg/viewform"
+							}
+						}
+					]
+				}
+			},
+			{
+				"type": "figure",
+				"attrs": {
+					"image": "image-732287",
+					"alignment": "stretch"
+				}
+			}
+		]
+	}
+}

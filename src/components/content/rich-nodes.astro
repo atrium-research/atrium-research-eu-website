@@ -1,0 +1,35 @@
+---
+/** Rich text in custom blocks. It is already prepared by `<RichContent>`, which is for the content of a page. */
+
+import RichText from "@acdh-oeaw/cms/astro/components/rich-text.astro";
+import type { ComponentProps } from "astro/types";
+
+import Figure from "@/components/content/figure.astro";
+import Grid from "@/components/content/grid.astro";
+import Heading from "@/components/content/heading.astro";
+import LinkButton from "@/components/content/link-button.astro";
+import Link from "@/components/content/link.astro";
+import Thumbnail from "@/components/content/thumbnail.astro";
+import Tweet from "@/components/content/tweet.astro";
+import Video from "@/components/content/video.astro";
+
+interface Props {
+	value: ComponentProps<typeof RichText>["value"];
+}
+
+const { value } = Astro.props;
+
+/** Not in a separate module, because some of these render rich text themselves, i.e. are circular imports. */
+const blocks = {
+	figure: Figure,
+	grid: Grid,
+	linkButton: LinkButton,
+	siteHeading: Heading,
+	siteLink: Link,
+	thumbnail: Thumbnail,
+	tweet: Tweet,
+	video: Video,
+};
+---
+
+<RichText blocks={blocks} value={value} />

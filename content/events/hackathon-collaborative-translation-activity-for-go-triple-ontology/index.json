@@ -1,0 +1,69 @@
+{
+	"title": "Hackathon: Collaborative Translation Activity for GoTriple Ontology",
+	"tags": [],
+	"publicationDate": "2025-07-03",
+	"date": "2025-10-22",
+	"endDate": "2025-10-22",
+	"location": "Hybrid",
+	"image": "gotriple-455413",
+	"bannerImage": "banner-image-3ef284",
+	"summary": "The GoTriple Ontology Translation Hackathon is a collaborative translation initiative aimed at refining the linguistic accuracy of the GoTriple ontology, while testing the platform Mondaecus.",
+	"content": {
+		"type": "doc",
+		"content": [
+			{
+				"type": "figure",
+				"attrs": {
+					"image": "gotriple-455413",
+					"alignment": "stretch"
+				}
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": " The GoTriple Ontology Translation Hackathon is a collaborative initiative focused on reviewing and refining the multilingual structure of the GoTriple ontology. It also serves as a real-world test case for Mondaecus, a collaborative translation platform developed to support scientific multilingualism and collective translation workflows. The activity will focus on reviewing ontology translations from English into a selection of languages (Italian, French, German, Polish, Portuguese, Croatian, Slovenian, Finnish, and Spanish), and explore the inclusion of new languages such as Dutch, Norwegian, Czech, and Serbian. The hackathon also serves as a testbed for "
+					},
+					{
+						"type": "text",
+						"text": "the MONDAECUS platform",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://mondaecus.com/"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": ", which enables participants to work collaboratively on translations in real time, suggesting edits, exchanging comments, and validating outputs. Feedback from this activity will be used to refine the platform’s features in future iterations."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "This is a pilot initiative that explores the value of human collaboration in enhancing machine-assisted translations, particularly in specialized domains such as Social Sciences and Humanities. Participation is by invitation. However, if you are interested in contributing, please contact the ATRIUM coordination team (or the Hackathon organization team): "
+					},
+					{
+						"type": "text",
+						"text": "info@atrium-research.eu",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "mailto:info@atrium-research.eu"
+								}
+							}
+						]
+					}
+				]
+			}
+		]
+	}
+}

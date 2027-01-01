@@ -1,0 +1,57 @@
+{
+	"title": "ATRIUM Researcher Forum",
+	"tags": [
+		"organised"
+	],
+	"publicationDate": "2024-10-25",
+	"date": "2024-10-17",
+	"endDate": "2024-10-17",
+	"location": "Poznan, Poland",
+	"image": "d3-a2179-2b2c71",
+	"bannerImage": "banner-image-3ef284",
+	"summary": "The first ATRIUM Researcher Forum took place on 17.10.2024 in Poznan, Poland.",
+	"content": {
+		"type": "doc",
+		"content": [
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The ATRIUM Researcher Forum aims at fostering closer interactions between researchers active in and around research infrastructures with both service and data providers. The goal is to ensure a better understanding of the researchers’ needs, but also to establish relations that facilitate the improvement of the services. The research community is seen as an innovative community that should be engaged in the development of solutions. The Researcher Forum stimulates two-way communication as the prerequisite for long-term efficient interactions."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Participants are invited to participate in the Usability testing of the GoTriple platform as well as to join an expert focus group and panel discussion to help us improve the GoTriple platform."
+					}
+				]
+			},
+			{
+				"type": "figure",
+				"attrs": {
+					"image": "d3-a2147-449292",
+					"alignment": "stretch",
+					"caption": {
+						"type": "doc",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Photo Credits: Maciej Rutkowski (PSNC)"
+									}
+								]
+							}
+						]
+					}
+				}
+			}
+		]
+	}
+}

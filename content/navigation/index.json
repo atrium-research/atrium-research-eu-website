@@ -1,0 +1,167 @@
+{
+	"links": [
+		{
+			"id": "section-1",
+			"type": "link",
+			"data": {
+				"label": "Home",
+				"href": "/"
+			}
+		},
+		{
+			"id": "section-2",
+			"type": "menu",
+			"data": {
+				"label": "About",
+				"links": [
+					{
+						"id": "section-3",
+						"type": "page",
+						"data": {
+							"label": "Objectives",
+							"id": "objectives"
+						}
+					},
+					{
+						"id": "section-4",
+						"type": "page",
+						"data": {
+							"label": "Partners",
+							"id": "partners"
+						}
+					},
+					{
+						"id": "section-5",
+						"type": "page",
+						"data": {
+							"label": "Governance",
+							"id": "governance"
+						}
+					},
+					{
+						"id": "section-6",
+						"type": "page",
+						"data": {
+							"label": "Work packages",
+							"id": "work-packages"
+						}
+					}
+				]
+			}
+		},
+		{
+			"id": "section-7",
+			"type": "menu",
+			"data": {
+				"label": "Resources",
+				"links": [
+					{
+						"id": "section-8",
+						"type": "page",
+						"data": {
+							"label": "Transnational Access",
+							"id": "travel-grants"
+						}
+					},
+					{
+						"id": "section-9",
+						"type": "page",
+						"data": {
+							"label": "Communications Kit",
+							"id": "communications-kit"
+						}
+					},
+					{
+						"id": "section-10",
+						"type": "page",
+						"data": {
+							"label": "Service & Software Catalogue",
+							"id": "services"
+						}
+					},
+					{
+						"id": "section-11",
+						"type": "page",
+						"data": {
+							"label": "Workflows Catalogue",
+							"id": "workflows"
+						}
+					},
+					{
+						"id": "section-12",
+						"type": "page",
+						"data": {
+							"label": "Peer Review Framework",
+							"id": "atrium-peer-review-framework"
+						}
+					},
+					{
+						"id": "section-13",
+						"type": "page",
+						"data": {
+							"label": "Publications",
+							"id": "publications"
+						}
+					},
+					{
+						"id": "section-14",
+						"type": "page",
+						"data": {
+							"label": "Deliverables",
+							"id": "deliverables"
+						}
+					},
+					{
+						"id": "section-15",
+						"type": "page",
+						"data": {
+							"label": "AGLAIA Glossary",
+							"id": "aglaia-glossary"
+						}
+					}
+				]
+			}
+		},
+		{
+			"id": "section-16",
+			"type": "menu",
+			"data": {
+				"label": "News",
+				"links": [
+					{
+						"id": "section-17",
+						"type": "page",
+						"data": {
+							"label": "Latest news",
+							"id": "news"
+						}
+					},
+					{
+						"id": "section-18",
+						"type": "page",
+						"data": {
+							"label": "Newsletters",
+							"id": "newsletters"
+						}
+					},
+					{
+						"id": "section-19",
+						"type": "page",
+						"data": {
+							"label": "TNA BLOG",
+							"id": "blog"
+						}
+					}
+				]
+			}
+		},
+		{
+			"id": "section-20",
+			"type": "page",
+			"data": {
+				"label": "Events",
+				"id": "events"
+			}
+		}
+	]
+}

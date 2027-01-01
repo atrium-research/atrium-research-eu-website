@@ -74,6 +74,9 @@ jobs:
       - name: Typecheck
         run: pnpm run types:check
 
+      - name: Check content
+        run: pnpm run content:check
+
       - name: Test
         run: pnpm run test
 

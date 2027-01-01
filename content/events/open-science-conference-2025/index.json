@@ -1,0 +1,119 @@
+{
+	"title": "Open Science Conference 2025",
+	"tags": [
+		"presented-at"
+	],
+	"publicationDate": "2025-09-22",
+	"date": "2025-10-08",
+	"endDate": "2025-10-09",
+	"location": "Hamburg, Berlin, Germany",
+	"image": "open-science-conference-2025-38488d",
+	"bannerImage": "banner-image-3ef284",
+	"summary": "ATRIUM has the pleasure of being presented at the Open Science Conference 2025.",
+	"content": {
+		"type": "doc",
+		"content": [
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "ATRIUM has the pleasure of being presented at the Open Science Conference 2025."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The "
+					},
+					{
+						"type": "text",
+						"text": "Open Science Conference",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://www.open-science-conference.eu"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " is an annual international conference dedicated to the Open Science movement. It provides a unique forum for researchers, data stewards, librarians, practitioners, infrastructure providers, policy makers, and other important stakeholders to discuss the latest and future developments in Open Science. In 2025, the conference returns to its roots and takes place as a face-to-face event in Hamburg again."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Françoise Gouzi, Francesco Gelati, Anne Baillot and Toma Tasovac will present ‘Enhancing transparency and reusability through Diamond publishing model: "
+					},
+					{
+						"type": "text",
+						"text": "Transformations, A DARIAH Journal",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "’, focusing on how "
+					},
+					{
+						"type": "text",
+						"text": "Transformations",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " adopts the ATRIUM Peer Review Framework to adopt open peer-review processes."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "View the poster on "
+					},
+					{
+						"type": "text",
+						"text": "Zenodo",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://zenodo.org/records/16779916"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "."
+					}
+				]
+			},
+			{
+				"type": "figure",
+				"attrs": {
+					"image": "screenshot-2025-09-22-at-11-08-40-7c900e",
+					"alignment": "stretch"
+				}
+			}
+		]
+	}
+}

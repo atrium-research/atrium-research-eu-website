@@ -1,0 +1,362 @@
+{
+	"title": "Exploring Authorship through Digital Methods: My ATRIUM Research Stay in Athens",
+	"publicationDate": "2026-12-04",
+	"image": "1000178865-9c646e",
+	"bannerImage": "banner-image-0eaf24",
+	"authors": [
+		"Dyae Koutaibi"
+	],
+	"summary": "I am a third-year PhD student at the University of Málaga, where my research focuses on the translation of medical texts from Arabic into Spanish in Early Modern Spain.",
+	"content": {
+		"type": "doc",
+		"content": [
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Introduction",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "I am a third-year PhD student at the University of Málaga, where my research focuses on the translation of medical texts from Arabic into Spanish in Early Modern Spain. From 5 to 23 October 2026, the ATRIUM Transnational Access (TNA) programme enabled me to undertake a three-week research stay at the UNESCO Chair on Digital Methods for the Humanities and Social Sciences at the Athens University of Economics and Business (AUEB), under the supervision of Dr Ioannis Pavlopoulos."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Exploring New Research Methods",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The aim of my stay was to explore the potential of digital methods in investigating the authorship of a historical medical translation. My project, “Authorship Analysis of the Spanish Translation of the Medical Manuscript "
+					},
+					{
+						"type": "text",
+						"text": "Treatise against Gout",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": ", through Textual Comparison with Other Works by Miguel de Luna”, asks whether this translation can be attributed to Miguel de Luna. De Luna was a Morisco physician, translator and royal interpreter of Arabic in Early Modern Spain."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "To test this, we worked with a small corpus of three texts:"
+					}
+				]
+			},
+			{
+				"type": "bulletList",
+				"content": [
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Treatise against Gout",
+										"marks": [
+											{
+												"type": "italic"
+											}
+										]
+									},
+									{
+										"type": "text",
+										"text": " - the medical translation at the centre of the question"
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Letter on the Advantages of Public Baths and Stoves",
+										"marks": [
+											{
+												"type": "italic"
+											}
+										]
+									},
+									{
+										"type": "text",
+										"text": " - a text by De Luna"
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "The True History of King Roderick",
+										"marks": [
+											{
+												"type": "italic"
+											}
+										]
+									},
+									{
+										"type": "text",
+										"text": " - a book by De Luna"
+									}
+								]
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Our work focused on AI-assisted transcription and computational authorship analysis. Collaborating with researchers from a different discipline allowed me to explore new methodological approaches and opened further possibilities for my doctoral research."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Preparing the Texts",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The first step was to prepare the texts for computational analysis. After confirming the copyright status of the book and its suitability for academic use, we turned to transcription. "
+					},
+					{
+						"type": "text",
+						"text": "The True History of King Roderick",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " was available as a PDF, so we needed to extract its text using AI-assisted transcription. An initial test showed us where the instructions could be improved. After refining them, a second test reached a 99.85% similarity rate. Once the results were satisfactory, we extracted the text of the entire book. We also developed an interactive tool, Historical Book Studio. It lets us view the original pages alongside their transcriptions, search the text and make corrections."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "A Preliminary Authorship Analysis",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "With the texts ready, we carried out a preliminary authorship analysis using a Spanish GPT-2 language model adapted through LoRA. We tested three experimental conditions:"
+					}
+				]
+			},
+			{
+				"type": "orderedList",
+				"content": [
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "The book "
+									},
+									{
+										"type": "text",
+										"text": "The True History of King Roderick",
+										"marks": [
+											{
+												"type": "italic"
+											}
+										]
+									},
+									{
+										"type": "text",
+										"text": " alone"
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "The book combined with Miguel de Luna’s letter"
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "The book supplemented with an equivalent amount of additional text from the same book, used as a control"
+									}
+								]
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "All three models were then evaluated on "
+					},
+					{
+						"type": "text",
+						"text": "Treatise against Gout",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": ". The model that included the letter consistently performed better, with 12.7% lower perplexity than the control model. This suggests that the letter contains linguistic features relevant to the medical manuscript. These are early results, and further analysis is needed before drawing any conclusions about authorship."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The work begun in Athens will continue. I plan to keep investigating the authorship of the medical translation through computational analysis. I also want to explore digital handwriting comparison between the medical manuscript, Miguel de Luna’s letter and a one-page document from the Chancery of Granada."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Conclusion and Acknowledgements",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "My stay in Athens was a valuable academic and personal experience. It let me approach a central question of my doctoral thesis from a different perspective, combining my research with computational analysis and opening new possibilities for the next stages of my work."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "I would like to sincerely thank Dr Ioannis Pavlopoulos for his warm welcome, guidance and support, Vivian Platanou for her remarkable work, dedication and invaluable help throughout the project, and the entire research team for their kindness throughout my stay."
+					}
+				]
+			},
+			{
+				"type": "figure",
+				"attrs": {
+					"image": "1000175888-9754ba",
+					"alignment": "center"
+				}
+			},
+			{
+				"type": "figure",
+				"attrs": {
+					"image": "1000178865-9c646e",
+					"alignment": "center"
+				}
+			}
+		]
+	}
+}

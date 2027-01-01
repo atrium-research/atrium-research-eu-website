@@ -68,3 +68,45 @@ pnpm run dev
 use the admin ui at <http://localhost:3000/admin> when developing locally (this will save changes to
 the filesystem), or at <https://atrium-research.eu/admin> (this will commit changes to the github
 repository).
+
+content is managed with [`@acdh-oeaw/cms`](https://github.com/acdh-oeaw/cms). the schema is in
+[`src/cms/config.ts`](./src/cms/config.ts). images and files are in `content/media`, and should be
+re-used: choose an existing image from the media library instead of uploading it again.
+
+validate all content with:
+
+```bash
+pnpm run content:check
+```
+
+### how to set up the deployed admin ui
+
+the build needs no credentials. the deployed server needs a
+[github app](https://docs.github.com/en/apps/creating-github-apps), which is installed in the
+content repository:
+
+- repository permission: "contents: read and write"
+- callback url: `<PUBLIC_APP_BASE_URL>/api/cms/auth/callback`
+- webhook: disabled
+- if the `main` branch is protected, the app must be allowed to bypass the rules, because publishing
+  pushes to it directly
+
+see the
+[documentation of the cms](https://github.com/acdh-oeaw/cms/blob/main/packages/cms/docs/layers.md)
+for details.
+
+the server also needs the following environment variables at runtime:
+
+- `CMS_STORAGE`: "github".
+- `CMS_GITHUB_REPOSITORY`: "atrium-research/atrium-research-eu-website".
+- `CMS_GITHUB_BRANCH` (optional): the branch with the published content, defaults to "main".
+- `CMS_GITHUB_APP_ID`, `CMS_GITHUB_APP_INSTALLATION_ID`, `CMS_GITHUB_APP_PRIVATE_KEY`. the private
+  key is the content of the `.pem` file, including line breaks.
+- `CMS_GITHUB_CLIENT_ID`, `CMS_GITHUB_CLIENT_SECRET`.
+- `CMS_SESSION_SECRET`: at least 32 random characters.
+
+the deployment passes github actions secrets, and variables, to the server when their name has the
+prefix `K8S_SECRET_`, e.g. `K8S_SECRET_CMS_STORAGE`.
+
+users with the "maintain" or "admin" role in the repository can publish, users with the "write" role
+can only save drafts.

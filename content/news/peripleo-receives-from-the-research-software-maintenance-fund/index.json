@@ -1,0 +1,178 @@
+{
+	"title": "Peripleo Receives Funding from the Research Software Maintenance Fund",
+	"publicationDate": "2026-09-21",
+	"image": "screenshot-2026-09-21-at-12-59-18-4c1544",
+	"bannerImage": "banner-image-0eaf24",
+	"summary": "Pelagios's Peripleo is set for a re-boot. Peripleo is an open-source web mapping tool, developed in the final phase of the Pelagios project (2017-2019) as a demonstrator of georeferenced interlinked ancient world datasets.",
+	"content": {
+		"type": "doc",
+		"content": [
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Pelagios’s Peripleo is set for a re-boot.",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "hardBreak"
+					},
+					{
+						"type": "hardBreak"
+					},
+					{
+						"type": "text",
+						"text": "Peripleo",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "http://github.com/britishlibrary/peripleo"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " is an open-source web mapping tool, developed in the final phase of the Pelagios project (2017-2019) as a demonstrator of georeferenced interlinked ancient world datasets. Since modified to be a browser-based tool that anybody can use, it been used to showcase the spatial footprint of collections held by the British Museum, the Archaeological Data Service, and Historic England. This summer it won funding from the "
+					},
+					{
+						"type": "text",
+						"text": "Software Sustainability Institute",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://www.software.ac.uk/research-software-maintenance-fund/rsmf-round-2-projects"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " to address a gap in the market, between a bespoke map that requires specialist coding skills and hosting services, and popular alternatives (e.g. Felt, Kepler, Carto, ArcGIS StoryMaps and Google MyMaps), which are easier to use but are not designed for research, impose rigid data structures, and depend on commercial providers."
+					},
+					{
+						"type": "hardBreak"
+					},
+					{
+						"type": "hardBreak"
+					},
+					{
+						"type": "text",
+						"text": "Work on the new Peripleo starts in January 2027, with the aim of producing a single, sustainable mapping tool that any researcher or heritage organisation can deploy and configure without coding skills or hosting costs. The work has four interrelated strands:"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "1. "
+					},
+					{
+						"type": "text",
+						"text": "Community",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " is embedded in the project’s "
+					},
+					{
+						"type": "text",
+						"text": "design",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " by conducting user-testing with researchers across career stages and institution types, partnering with major research infrastructures, and establishing a formal governance structure through Pelagios."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "2. Data preparation",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " is currently the biggest barrier to adoption. Peripleo will extend a companion tool called Locolligo with an AI-assisted pipeline that allows researchers without coding skills to turn spreadsheets, PDFs and plain text into shareable, machine-readable data ready for mapping."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "3. "
+					},
+					{
+						"type": "text",
+						"text": "The architecture",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " will be rebuilt as a single modern codebase using the open-source OpenLayers library. The tool will run entirely in users’ browsers, meaning instances can be hosted free on services such as GitHub Pages with no server or database to maintain."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "4. "
+					},
+					{
+						"type": "text",
+						"text": "The interface",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " will support research-specific features, namely: representing uncertainty, filtering by historical period, and providing alternative projections. The software will meet WCAG 2.2 AA accessibility standards, opening research-grade mapping to users with diverse access needs for the first time. Maps will be publishable with DOIs as citable research outputs."
+					}
+				]
+			},
+			{
+				"type": "figure",
+				"attrs": {
+					"image": "screenshot-2026-09-21-at-12-59-18-4c1544",
+					"alignment": "center"
+				}
+			}
+		]
+	}
+}

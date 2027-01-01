@@ -1,0 +1,130 @@
+{
+	"title": "atRium Training School in Brno",
+	"tags": [
+		"organised"
+	],
+	"publicationDate": "2024-05-31",
+	"date": "2024-09-16",
+	"endDate": "2024-09-20",
+	"location": "Brno, Czech Republic",
+	"image": "atrium-training-school-in-brno-022d95",
+	"bannerImage": "banner-image-3ef284",
+	"summary": "The Institute of Archaeology at the Czech Academy of Sciences in Brno is running a five-day \"atRium\" training school in computational archaeology.",
+	"content": {
+		"type": "doc",
+		"content": [
+			{
+				"type": "linkButton",
+				"attrs": {
+					"label": "Apply now",
+					"link": [
+						{
+							"id": "section-1",
+							"type": "url",
+							"data": {
+								"href": "/tna-application-process/"
+							}
+						}
+					]
+				}
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The Institute of Archaeology at the Czech Academy of Sciences in Brno is running a five-day “atRium” training school in computational archaeology. This training school will cover the essential coding skills in the R programming language, knowledge of archaeological data integrated into the ARIADNE research infrastructure, and fundamental spatial data analysis expertise."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "As large amounts of archaeological data have become available, spatial analysis techniques may offer valuable insights into past human behaviour and settlement patterns. The programme is designed to deepen your understanding of computational methods in archaeology, focusing on working in a reproducible manner using the R programming language and environment."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The "
+					},
+					{
+						"type": "text",
+						"text": "training school",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "entry:pages/archaeological-information-system-of-the-czech-republic-institute-of-archaeology-of-the-czech-academy-of-sciences-brno-institute-of-archaeology-of-the-czech-academy-of-sciences-prague-brno-czech"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " is part of a trans-national access scheme provided by ATRIUM, hosted by the "
+					},
+					{
+						"type": "text",
+						"text": "Archaeological Information System of the Czech Republic (AIS CR)",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://aiscr.cz/"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " research infrastructure at the "
+					},
+					{
+						"type": "text",
+						"text": "Institute of Archaeology, Czech Academy of Sciences, Brno",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://arub.cz/"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "."
+					}
+				]
+			},
+			{
+				"type": "figure",
+				"attrs": {
+					"image": "atrium-training-school-in-brno-022d95",
+					"alignment": "stretch"
+				}
+			},
+			{
+				"type": "linkButton",
+				"attrs": {
+					"label": "Apply now",
+					"link": [
+						{
+							"id": "section-2",
+							"type": "url",
+							"data": {
+								"href": "/tna-application-process/"
+							}
+						}
+					]
+				}
+			}
+		]
+	}
+}

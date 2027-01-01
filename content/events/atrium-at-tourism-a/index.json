@@ -1,0 +1,69 @@
+{
+	"title": "ATRIUM at tourismA",
+	"tags": [
+		"presented-at"
+	],
+	"publicationDate": "2026-01-29",
+	"date": "2026-02-27",
+	"endDate": "2026-02-27",
+	"location": "Florence, Italy",
+	"image": "pdc-limonaia-esterno-8-df3339",
+	"bannerImage": "banner-image-cc0510",
+	"summary": "ATRIUM will take part in tourismA 2026, one of Italy’s most important international events dedicated to archaeology, cultural heritage, and the communication of the ancient world.",
+	"content": {
+		"type": "doc",
+		"content": [
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "ATRIUM will take part in tourismA 2026, one of Italy’s most important international events dedicated to archaeology, cultural heritage, and the communication of the ancient world. Held every year in Florence at the prestigious Palazzo dei Congressi, tourismA is a three-day event that brings together museums, research institutions, universities, cultural associations, heritage professionals, tourism operators, and innovators."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "As part of the programme, ATRIUM will organise a dedicated conference session and will also be present with a joint stand together with the "
+					},
+					{
+						"type": "text",
+						"text": "ARTEMIS project.",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://www.artemis-twin.eu/"
+								}
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "More: "
+					},
+					{
+						"type": "text",
+						"text": "https://ATRIUM_il_futuro_del_patrimonio_culturale.eventbrite.it",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://ATRIUM_il_futuro_del_patrimonio_culturale.eventbrite.it"
+								}
+							}
+						]
+					}
+				]
+			}
+		]
+	}
+}

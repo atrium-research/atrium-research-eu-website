@@ -1,0 +1,83 @@
+{
+	"title": "Partners",
+	"image": "image-95e923",
+	"summary": "Partners",
+	"content": {
+		"type": "doc",
+		"content": [
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "ATRIUM brings together 17 partners and 13 affiliated entities across 12 countries, including 4 leading European research infrastructures of "
+					},
+					{
+						"type": "text",
+						"text": "DARIAH",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://www.dariah.eu"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " (Coordinator), "
+					},
+					{
+						"type": "text",
+						"text": "ARIADNE",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://www.ariadne-research-infrastructure.eu"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": ", "
+					},
+					{
+						"type": "text",
+						"text": "CLARIN",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://www.clarin.eu"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": ", and "
+					},
+					{
+						"type": "text",
+						"text": "OPERAS",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://operas-eu.org"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "."
+					}
+				]
+			}
+		]
+	}
+}

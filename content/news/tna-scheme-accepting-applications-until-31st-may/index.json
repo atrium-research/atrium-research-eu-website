@@ -1,0 +1,143 @@
+{
+	"title": "TNA Scheme accepting applications until 31st May",
+	"publicationDate": "2026-04-13",
+	"image": "tna-5th-call-33eb6b",
+	"bannerImage": "banner-image-97d1f0",
+	"summary": "ATRIUM's popular Transnational Access Scheme is accepting applications until May 31st!",
+	"content": {
+		"type": "doc",
+		"content": [
+			{
+				"type": "figure",
+				"attrs": {
+					"image": "tna-5th-call-33eb6b",
+					"alignment": "stretch"
+				}
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "ATRIUM project is accepting applications for its Transnational Access (TNA) scheme, offering fully funded placements across Europe for researchers. This initiative is designed to support Arts and Humanities researchers by providing access to expert knowledge, mentorship, and tools from leading data management organisations."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Successful applicants will have the opportunity to visit one of 14 different host organisations across Europe, benefiting from direct contact, knowledge sharing and network building. In total 388 weeks of Transnational Access visits will be provided during the ATRIUM project, aiming to support approximately 200 researchers."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "There are two types of TNA applications:"
+					}
+				]
+			},
+			{
+				"type": "bulletList",
+				"content": [
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Individual Access",
+										"marks": [
+											{
+												"type": "bold"
+											}
+										]
+									},
+									{
+										"type": "text",
+										"text": " – Tailored placements based on your own specific research topic that matches the specialisms of a chosen host organisation."
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Summer School Access",
+										"marks": [
+											{
+												"type": "bold"
+											}
+										]
+									},
+									{
+										"type": "text",
+										"text": " – Fixed group training sessions on predetermined specialised topics that occur at several fixed points during the year."
+									}
+								]
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Read testimonials from previous recipients "
+					},
+					{
+						"type": "text",
+						"text": "on the TNA Blog.",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://atrium-research.eu/blog/"
+								}
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Visit "
+					},
+					{
+						"type": "text",
+						"text": "the TNA webpage",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://atrium-research.eu/travel-grants/"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " to learn more."
+					}
+				]
+			}
+		]
+	}
+}

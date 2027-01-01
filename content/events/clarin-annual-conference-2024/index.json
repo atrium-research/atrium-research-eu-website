@@ -1,0 +1,55 @@
+{
+	"title": "CLARIN Annual Conference 2024",
+	"tags": [
+		"supported"
+	],
+	"publicationDate": "2024-03-08",
+	"date": "2024-10-15",
+	"endDate": "2024-10-17",
+	"location": "Barcelona, Spain",
+	"image": "clarin-annual-conference-2024-f35c79",
+	"bannerImage": "banner-image-3ef284",
+	"summary": "The CLARIN Annual Conference 2024.",
+	"content": {
+		"type": "doc",
+		"content": [
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The CLARIN Conference 2024 will be a face-to-face event that will be fully accessible virtually. The conference will take place in Barcelona, Spain. The event will be hosted and organised by CLARIN ERIC in collaboration with CLARIAH-ES and the Basque Center for Language Technology (HiTZ)."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "More information here",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://www.clarin.eu/event/2024/clarin-annual-conference-2024"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "."
+					}
+				]
+			},
+			{
+				"type": "figure",
+				"attrs": {
+					"image": "clarin-annual-conference-2024-f35c79",
+					"alignment": "stretch"
+				}
+			}
+		]
+	}
+}

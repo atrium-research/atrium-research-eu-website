@@ -1,0 +1,464 @@
+{
+	"title": "Communications Kit",
+	"image": "image-7b4052",
+	"summary": "Download ATRIUM brand guidelines, logos and promotional materials",
+	"content": {
+		"type": "doc",
+		"content": [
+			{
+				"type": "grid",
+				"attrs": {
+					"layout": "two-columns",
+					"alignment": "stretch",
+					"items": [
+						{
+							"alignment": "stretch",
+							"content": {
+								"type": "doc",
+								"content": [
+									{
+										"type": "heading",
+										"attrs": {
+											"level": 2
+										},
+										"content": [
+											{
+												"type": "text",
+												"text": "ATRIUM Brand Guidelines"
+											}
+										]
+									},
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Download the ATRIUM Brand Guidelines here",
+												"marks": [
+													{
+														"type": "link",
+														"attrs": {
+															"href": "https://zenodo.org/records/17974548"
+														}
+													}
+												]
+											}
+										]
+									},
+									{
+										"type": "heading",
+										"attrs": {
+											"level": 2
+										},
+										"content": [
+											{
+												"type": "text",
+												"text": "ATRIUM Logos"
+											}
+										]
+									},
+									{
+										"type": "bulletList",
+										"content": [
+											{
+												"type": "listItem",
+												"content": [
+													{
+														"type": "paragraph",
+														"content": [
+															{
+																"type": "text",
+																"text": "Download the ATRIUM logo in red here",
+																"marks": [
+																	{
+																		"type": "link",
+																		"attrs": {
+																			"href": "entry:media/clay-91f2d0"
+																		}
+																	}
+																]
+															}
+														]
+													}
+												]
+											},
+											{
+												"type": "listItem",
+												"content": [
+													{
+														"type": "paragraph",
+														"content": [
+															{
+																"type": "text",
+																"text": "Download the ATRIUM logo in white here",
+																"marks": [
+																	{
+																		"type": "link",
+																		"attrs": {
+																			"href": "entry:media/white-5ac740"
+																		}
+																	}
+																]
+															}
+														]
+													}
+												]
+											},
+											{
+												"type": "listItem",
+												"content": [
+													{
+														"type": "paragraph",
+														"content": [
+															{
+																"type": "text",
+																"text": "Download the ATRIUM logo in black here",
+																"marks": [
+																	{
+																		"type": "link",
+																		"attrs": {
+																			"href": "entry:media/black-6679b2"
+																		}
+																	}
+																]
+															}
+														]
+													}
+												]
+											},
+											{
+												"type": "listItem",
+												"content": [
+													{
+														"type": "paragraph",
+														"content": [
+															{
+																"type": "text",
+																"text": "Download the ATRIUM logo in cream here",
+																"marks": [
+																	{
+																		"type": "link",
+																		"attrs": {
+																			"href": "entry:media/cream-9d3216"
+																		}
+																	}
+																]
+															}
+														]
+													}
+												]
+											}
+										]
+									},
+									{
+										"type": "heading",
+										"attrs": {
+											"level": 2
+										},
+										"content": [
+											{
+												"type": "text",
+												"text": "ATRIUM Presentation"
+											}
+										]
+									},
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Download the ATRIUM General Presentation here",
+												"marks": [
+													{
+														"type": "link",
+														"attrs": {
+															"href": "https://docs.google.com/presentation/d/1G8TyC52JN3CSEarTKWh_b0IseLegzVL0n0LLkmN-Bj4/edit?usp=sharing"
+														}
+													}
+												]
+											}
+										]
+									},
+									{
+										"type": "heading",
+										"attrs": {
+											"level": 2
+										},
+										"content": [
+											{
+												"type": "text",
+												"text": "Promotional Materials"
+											}
+										]
+									},
+									{
+										"type": "bulletList",
+										"content": [
+											{
+												"type": "listItem",
+												"content": [
+													{
+														"type": "paragraph",
+														"content": [
+															{
+																"type": "text",
+																"text": "Download the ATRIUM flyer in English here",
+																"marks": [
+																	{
+																		"type": "link",
+																		"attrs": {
+																			"href": "entry:media/print-flyers-final-en-660fc9"
+																		}
+																	}
+																]
+															}
+														]
+													}
+												]
+											},
+											{
+												"type": "listItem",
+												"content": [
+													{
+														"type": "paragraph",
+														"content": [
+															{
+																"type": "text",
+																"text": "Download the ATRIUM flyer in Czech here",
+																"marks": [
+																	{
+																		"type": "link",
+																		"attrs": {
+																			"href": "entry:media/print-flyers-final-cr-ec69a8"
+																		}
+																	}
+																]
+															}
+														]
+													}
+												]
+											},
+											{
+												"type": "listItem",
+												"content": [
+													{
+														"type": "paragraph",
+														"content": [
+															{
+																"type": "text",
+																"text": "Download the ATRIUM flyer in Dutch here",
+																"marks": [
+																	{
+																		"type": "link",
+																		"attrs": {
+																			"href": "entry:media/print-flyers-final-nl-49b3e1"
+																		}
+																	}
+																]
+															}
+														]
+													}
+												]
+											},
+											{
+												"type": "listItem",
+												"content": [
+													{
+														"type": "paragraph",
+														"content": [
+															{
+																"type": "text",
+																"text": "Download the ATRIUM flyer in French here",
+																"marks": [
+																	{
+																		"type": "link",
+																		"attrs": {
+																			"href": "entry:media/print-flyers-final-fr-86ce48"
+																		}
+																	}
+																]
+															}
+														]
+													}
+												]
+											},
+											{
+												"type": "listItem",
+												"content": [
+													{
+														"type": "paragraph",
+														"content": [
+															{
+																"type": "text",
+																"text": "Download the ATRIUM flyer in German here",
+																"marks": [
+																	{
+																		"type": "link",
+																		"attrs": {
+																			"href": "entry:media/print-flyers-final-de-52bd7f"
+																		}
+																	}
+																]
+															}
+														]
+													}
+												]
+											},
+											{
+												"type": "listItem",
+												"content": [
+													{
+														"type": "paragraph",
+														"content": [
+															{
+																"type": "text",
+																"text": "Download the ATRIUM flyer in Greek here",
+																"marks": [
+																	{
+																		"type": "link",
+																		"attrs": {
+																			"href": "entry:media/print-flyers-final-el-c16681"
+																		}
+																	}
+																]
+															}
+														]
+													}
+												]
+											},
+											{
+												"type": "listItem",
+												"content": [
+													{
+														"type": "paragraph",
+														"content": [
+															{
+																"type": "text",
+																"text": "Download the ATRIUM flyer in Italian here",
+																"marks": [
+																	{
+																		"type": "link",
+																		"attrs": {
+																			"href": "entry:media/print-flyers-final-it-5c6746"
+																		}
+																	}
+																]
+															}
+														]
+													}
+												]
+											},
+											{
+												"type": "listItem",
+												"content": [
+													{
+														"type": "paragraph",
+														"content": [
+															{
+																"type": "text",
+																"text": "Download the ATRIUM flyer in Polish here",
+																"marks": [
+																	{
+																		"type": "link",
+																		"attrs": {
+																			"href": "entry:media/print-flyers-final-pl-637b8d"
+																		}
+																	}
+																]
+															}
+														]
+													}
+												]
+											},
+											{
+												"type": "listItem",
+												"content": [
+													{
+														"type": "paragraph",
+														"content": [
+															{
+																"type": "text",
+																"text": "Download the ATRIUM flyer in Portuguese here",
+																"marks": [
+																	{
+																		"type": "link",
+																		"attrs": {
+																			"href": "entry:media/print-flyers-final-pr-fd53a7"
+																		}
+																	}
+																]
+															}
+														]
+													}
+												]
+											},
+											{
+												"type": "listItem",
+												"content": [
+													{
+														"type": "paragraph",
+														"content": [
+															{
+																"type": "text",
+																"text": "Download the ATRIUM flyer in Serbian here",
+																"marks": [
+																	{
+																		"type": "link",
+																		"attrs": {
+																			"href": "entry:media/print-flyers-final-sr-658ad3"
+																		}
+																	}
+																]
+															}
+														]
+													}
+												]
+											},
+											{
+												"type": "listItem",
+												"content": [
+													{
+														"type": "paragraph",
+														"content": [
+															{
+																"type": "text",
+																"text": "Download the ATRIUM flyer in Swedish here",
+																"marks": [
+																	{
+																		"type": "link",
+																		"attrs": {
+																			"href": "entry:media/print-flyers-final-se-ea5c45"
+																		}
+																	}
+																]
+															}
+														]
+													}
+												]
+											}
+										]
+									}
+								]
+							}
+						},
+						{
+							"alignment": "stretch",
+							"content": {
+								"type": "doc",
+								"content": [
+									{
+										"type": "figure",
+										"attrs": {
+											"image": "flyer-5a4ee6",
+											"alignment": "stretch"
+										}
+									}
+								]
+							}
+						}
+					]
+				}
+			}
+		]
+	}
+}

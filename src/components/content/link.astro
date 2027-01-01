@@ -1,13 +1,17 @@
 ---
-import Anchor from "@/components/link.astro";
-import { getLinkProps, type LinkSchema } from "@/lib/keystatic/get-link-props";
+import type { RichTextDocument } from "@acdh-oeaw/cms/schema";
+
+import RichNodes from "@/components/content/rich-nodes.astro";
+import Link from "@/components/link.astro";
 
 interface Props {
-	class?: string;
-	link: LinkSchema;
+	content: RichTextDocument["content"];
+	href: string;
 }
 
-const { link, ...rest } = Astro.props;
+const { content, href } = Astro.props;
 ---
 
-<Anchor {...rest} {...getLinkProps(link)}><slot /></Anchor>
+<Link download={href.startsWith("/media/") ? true : undefined} href={href}>
+	<RichNodes value={content} />
+</Link>

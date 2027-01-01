@@ -1,0 +1,249 @@
+{
+	"title": "Making Training Materials Matter: Introducing the FAIR-by-Design Methodology",
+	"tags": [
+		"organised"
+	],
+	"publicationDate": "2025-02-06",
+	"date": "2025-03-14",
+	"endDate": "2025-03-14",
+	"location": "Zoom",
+	"image": "screenshot-2025-02-06-at-14-56-17-86d771",
+	"bannerImage": "banner-image-3ef284",
+	"summary": "All researchers are welcome to this webinar on the methodology for FAIR-by-design production of learning materials. Jointly organised by Skills4ESOC and ATRIUM, the webinar takes places on Friday 14th March from 10-12:30 CET via Zoom.",
+	"content": {
+		"type": "doc",
+		"content": [
+			{
+				"type": "figure",
+				"attrs": {
+					"image": "screenshot-2025-02-06-at-14-56-17-86d771",
+					"alignment": "stretch"
+				}
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "All researchers are welcome to this webinar jointly organised by two European projects:"
+					},
+					{
+						"type": "text",
+						"text": " Skills4EOSC",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://www.skills4eosc.eu/"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": ", which aims to create a network of competence centres to speed up the training of European researchers for scientific data management, and the "
+					},
+					{
+						"type": "text",
+						"text": "ATRIUM Project",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://atrium-research.eu/"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": ", which bridges leading research infrastructures across Europe to improve data services, tools, and resources in digital humanities and archaeology. "
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "This session will outline the methodology for FAIR-by-design production of learning materials. Hosted by Sonja Filiposka (see bio below) the webinar will demonstrate a key six-stage workflow for ensuring training materials adhere to FAIR principles: Findable, Accessible, Interoperable, Reusable."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "This webinar is ideal for researchers who want to learn more about best practices and tools for the development of FAIR learning materials, use definitions of metadata schemas for training materials, improve the quality and impact of their learning resources, and publish in relevant repositories and training catalogues."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "It will take place on Friday 14th March from 10-12:30 CET via Zoom. "
+					}
+				]
+			},
+			{
+				"type": "linkButton",
+				"attrs": {
+					"label": "Register here",
+					"link": [
+						{
+							"id": "section-1",
+							"type": "url",
+							"data": {
+								"href": "https://dariah.zoom.us/meeting/register/7lr032I5SaeZGVG18dMvFg"
+							}
+						}
+					]
+				}
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The "
+					},
+					{
+						"type": "text",
+						"text": "Skills4EOSC",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " Project - Skills for the European Open Science Commons: Creating a Training Ecosystem for Open and FAIR Science - has developed a methodology for FAIR-by-design learning materials that will ensure maximum reusability of developed learning materials within the community, and with that higher-quality materials."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The proposed methodology builds on the previous work done in other EOSC projects, while incorporating best practices and lessons learnt from related activities such as implementation of learning platforms, development of self-paced courses, definitions of metadata schemas for training materials and integration of training catalogues. All necessary steps to ensure the production of FAIR-by-design learning materials are outlined in a six-stage workflow that extends the traditional instructional design process with additional activities aiming to incorporate the FAIR principles."
+					},
+					{
+						"type": "hardBreak"
+					},
+					{
+						"type": "hardBreak"
+					},
+					{
+						"type": "text",
+						"text": "The "
+					},
+					{
+						"type": "text",
+						"text": "ATRIUM",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " project is dedicated to improving access to digital research infrastructures and fostering transdisciplinary knowledge in the arts and humanities. With both technical and social goals, ATRIUM not only expands the availability of digital tools and methods but also emphasizes the importance of embedding these FAIR-aligned tools and services within educational frameworks."
+					}
+				]
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 4
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Bio:"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Prof. Sonja Filiposka is a full professor at the Faculty of Computer Science and Engineering (FINKI), Ss. Cyril and Methodius University in Skopje, with a PhD in Technical Sciences. A dedicated advocate for Open Science, she serves as the national EOSC promoter and heads the University Open Science Centre. With over a decade of experience in Open Science and EOSC research projects, she is a seasoned trainer and regional training organiser. Within Skills4EOSC she is the task leader of the FAIR-by-Design methodology for training materials."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "https://orcid.org/0000-0003-0034-2855",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://orcid.org/0000-0003-0034-2855"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " "
+					}
+				]
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 4
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Funding Bodies:"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "ATRIUM is funded by the European Union under Grant Agreement no. 101132163. Views and opinions expressed are however those of the author(s) only and do not necessarily reflect those of the European Union. Neither the European Union nor the granting authority can be held responsible for them."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Skills4EOSC has received funding from the European Union’s Horizon Europe  Research and Innovation Programme under Grant Agreement no. 101058527 and from UK Research And Innovation (UKRI) under the UK government’s Horizon Europe funding guarantee [Grant Number 10040140]."
+					}
+				]
+			},
+			{
+				"type": "linkButton",
+				"attrs": {
+					"label": "Register here",
+					"link": [
+						{
+							"id": "section-2",
+							"type": "url",
+							"data": {
+								"href": "https://dariah.zoom.us/meeting/register/7lr032I5SaeZGVG18dMvFg"
+							}
+						}
+					]
+				}
+			}
+		]
+	}
+}

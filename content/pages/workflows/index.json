@@ -1,0 +1,53 @@
+{
+	"title": "Workflows",
+	"image": "image-7b4052",
+	"summary": "Workflows",
+	"content": {
+		"type": "doc",
+		"content": [
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Workflows are often overlooked in the arts and humanities but are essential for research. Workflows describe specific research scenarios to provide researchers with a clear step-by-step guide to help them integrate different tools and methods to achieve their goals."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "ATRIUM develops and shares workflows that help researchers integrate digital methods into their work. These guides outline how to navigate the research data lifecycle from start to finish."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "ATRIUM workflows are hosted and built using templates from the "
+					},
+					{
+						"type": "text",
+						"text": "SSH Open Marketplace",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://marketplace.sshopencloud.eu/search?order=score&q=atrium&categories=workflow"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": ". Browse the ATRIUM Workflow catalogue below:"
+					}
+				]
+			}
+		]
+	}
+}

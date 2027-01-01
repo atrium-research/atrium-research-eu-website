@@ -1,0 +1,74 @@
+{
+	"title": "Survey Participants Needed!",
+	"publicationDate": "2024-10-24",
+	"image": "survey-participants-wanted-816ab4",
+	"bannerImage": "banner-image-0eaf24",
+	"summary": "The ATRIUM project is conducting a survey to assess researchers' skills required for ATRIUM services and tools.",
+	"content": {
+		"type": "doc",
+		"content": [
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Thank you for very much for your participation in the survey, which closed on 31 December 2024."
+					}
+				]
+			},
+			{
+				"type": "horizontalRule"
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The ATRIUM project needs your help!"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "We are conducting a survey to assess if researchers from Arts, Humanities & Social Sciences have the skills required for the active use of research services and tools - namely the ones available in the "
+					},
+					{
+						"type": "text",
+						"text": "ATRIUM Catalogue.",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://atrium-research.eu/services/"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " Some require very specific skills, while some are easier to use."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Please participate in this survey and share your training needs. We will use this valuable feedback to build the ATRIUM Curriculum and the ATRIUM Catalogue according to the community feedback that we receive."
+					}
+				]
+			},
+			{
+				"type": "figure",
+				"attrs": {
+					"image": "survey-participants-wanted-816ab4",
+					"alignment": "stretch"
+				}
+			}
+		]
+	}
+}

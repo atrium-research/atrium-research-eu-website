@@ -1,0 +1,125 @@
+{
+	"title": "Book Sprint: Living Handbook of Digital Scholarly Editing",
+	"tags": [
+		"organised"
+	],
+	"publicationDate": "2026-02-23",
+	"date": "2026-03-04",
+	"endDate": "2026-03-06",
+	"location": "Paris, France",
+	"image": "magister-a6d338",
+	"bannerImage": "banner-image-cc0510",
+	"summary": "During this three-day book sprint, established experts collaboratively write a structured, practice-oriented guide covering all stages of creating a digital scholarly edition.",
+	"content": {
+		"type": "doc",
+		"content": [
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Digital scholarly editions open up new possibilities for the accessibility, analysis, and reuse of cultural texts. However, researchers who wish to realise such an edition themselves are confronted with complex conceptual, technical, and legal decisions. The event takes up these challenges: during a three-day book sprint, established experts collaboratively write a structured, practice-oriented guide covering all stages of creating a digital scholarly edition. It will be published as a living handbook."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Organized by:",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " Anne Baillot (DARIAH/ATRIUM), Julie Giovacchini (CNRS-ENS-PSL), Mareike König (German Historical Institute Paris), and in cooperation with Lambert Heller ((Open Science Lab, TIB Hannover)"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "With financial support from:",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " DARIAH/ATRIUM, "
+					},
+					{
+						"type": "text",
+						"text": "German Historical Institute Paris",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://www.dhi-paris.fr/de/home.html"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " and Observatoire des Humanités Numériques de PSL"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Information: dh [at] dhi-paris.fr"
+					}
+				]
+			},
+			{
+				"type": "figure",
+				"attrs": {
+					"image": "magister-a6d338",
+					"alignment": "stretch",
+					"caption": {
+						"type": "doc",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Unknown miniaturist from Bolognia — Universitätsbibliothek Leipzig, Rep. II 9b (CCXLIII), fol. 81v, public domaine, "
+									},
+									{
+										"type": "text",
+										"text": "https://commons.wikimedia.org/w/index.php?curid=27416534",
+										"marks": [
+											{
+												"type": "link",
+												"attrs": {
+													"href": "https://commons.wikimedia.org/w/index.php?curid=27416534"
+												}
+											}
+										]
+									},
+									{
+										"type": "text",
+										"text": "."
+									}
+								]
+							}
+						]
+					}
+				}
+			}
+		]
+	}
+}

@@ -44,9 +44,15 @@ export const env = createEnv({
 				BASEROW_TABLE_ID: v.optional(
 					v.pipe(v.string(), v.transform(Number), v.number(), v.integer(), v.minValue(1)),
 				),
-				KEYSTATIC_GITHUB_CLIENT_ID: v.optional(v.pipe(v.string(), v.nonEmpty())),
-				KEYSTATIC_GITHUB_CLIENT_SECRET: v.optional(v.pipe(v.string(), v.nonEmpty())),
-				KEYSTATIC_SECRET: v.optional(v.pipe(v.string(), v.nonEmpty())),
+				CMS_GITHUB_APP_ID: v.optional(v.pipe(v.string(), v.nonEmpty())),
+				CMS_GITHUB_APP_INSTALLATION_ID: v.optional(v.pipe(v.string(), v.nonEmpty())),
+				CMS_GITHUB_APP_PRIVATE_KEY: v.optional(v.pipe(v.string(), v.nonEmpty())),
+				CMS_GITHUB_BRANCH: v.optional(v.pipe(v.string(), v.nonEmpty()), "main"),
+				CMS_GITHUB_CLIENT_ID: v.optional(v.pipe(v.string(), v.nonEmpty())),
+				CMS_GITHUB_CLIENT_SECRET: v.optional(v.pipe(v.string(), v.nonEmpty())),
+				CMS_GITHUB_REPOSITORY: v.optional(v.pipe(v.string(), v.regex(/^[^/]+\/[^/]+$/))),
+				CMS_SESSION_SECRET: v.optional(v.pipe(v.string(), v.minLength(32))),
+				CMS_STORAGE: v.optional(v.picklist(["filesystem", "github"]), "filesystem"),
 				ZENODO_API_ACCESS_TOKEN: v.optional(v.pipe(v.string(), v.nonEmpty())),
 			});
 			return parse(Schema, input);
@@ -57,10 +63,6 @@ export const env = createEnv({
 				PUBLIC_APP_BASE_URL: v.pipe(v.string(), v.url()),
 				PUBLIC_BOTS: v.optional(v.picklist(["disabled", "enabled"]), "disabled"),
 				PUBLIC_GOOGLE_SITE_VERIFICATION: v.optional(v.string()),
-				PUBLIC_KEYSTATIC_GITHUB_APP_SLUG: v.optional(v.pipe(v.string(), v.nonEmpty())),
-				PUBLIC_KEYSTATIC_GITHUB_REPO_NAME: v.optional(v.pipe(v.string(), v.nonEmpty())),
-				PUBLIC_KEYSTATIC_GITHUB_REPO_OWNER: v.optional(v.pipe(v.string(), v.nonEmpty())),
-				PUBLIC_KEYSTATIC_MODE: v.optional(v.picklist(["github", "local"]), "local"),
 				PUBLIC_MATOMO_BASE_URL: v.optional(v.pipe(v.string(), v.url())),
 				PUBLIC_MATOMO_ID: v.optional(
 					v.pipe(v.string(), v.transform(Number), v.number(), v.integer(), v.minValue(1)),

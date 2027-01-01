@@ -1,0 +1,371 @@
+{
+	"title": "Athens University Of Economics And Business (AUEB)",
+	"image": "image-7b4052",
+	"summary": "Athens University Of Economics And Business (AUEB)",
+	"content": {
+		"type": "doc",
+		"content": [
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Location:",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " Athens, Greece"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Contact:",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " John Pavlopoulos ("
+					},
+					{
+						"type": "text",
+						"text": "annis@aueb.gr",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "mailto:annis@aueb.gr"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": ")"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The "
+					},
+					{
+						"type": "text",
+						"text": "UNESCO Chair on Digital Methods for the Humanities and Social Sciences",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://www.dept.aueb.gr/en/unesco"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " has been recently established in the "
+					},
+					{
+						"type": "text",
+						"text": "Department of Informatics",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://www.dept.aueb.gr/cs"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": ", Athens University of Economics and Business (AUEB), with the mission to advance the digital transformation of the way of working in the Humanities and the Social Sciences within an extensive web of international collaborations under the auspices of UNESCO. It is conceived as a hub of interdisciplinary collaboration between five laboratories and the MSc in Digital Methods for the Humanities within AUEB, and universities, research centers, memory institutions, networks, research infrastructures and private organisations. In particular, the Chair brings together high-calibre research groups with extensive expertise in knowledge representation and management, digital curation, AI and natural language processing, information extraction and integration, machine learning, sentiment analysis, graphics and 3D visualisation, and in applying digital methods in cultural heritage and humanities. Chair members have leading roles in the development of the national infrastructure "
+					},
+					{
+						"type": "text",
+						"text": "APOLLONIS",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://apollonis-infrastructure.gr/"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " and in advanced international endeavours, such as "
+					},
+					{
+						"type": "text",
+						"text": "Ithaca",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://www.nature.com/articles/s41586-022-04448-z"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " and "
+					},
+					{
+						"type": "text",
+						"text": "PRESIOUS",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://presious.idi.ntnu.no/"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "."
+					}
+				]
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 2
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Services currently offered by the infrastructure"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "AUEB conducts widely recognized research in AI and language technology, data management, ontologies and knowledge representation, graphics and visualisation, statistics and data science, political economy, and economic history, while it runs a MSc Program in Digital Methods for the Humanities, currently unique in Greece. The laboratories affiliated to the UNESCO Chair (Information Systems and Databases Laboratory; Information Processing Laboratory; Theory, Economics and Systems Laboratory; Laboratory of Applied Statistics, Probability and Data Analysis; Economics Laboratory) provide space, equipment, software, online services, and data resources. Affiliated to the UNESCO Chair and the MSc Programme are groups of the Department of Informatics, such as:"
+					}
+				]
+			},
+			{
+				"type": "bulletList",
+				"content": [
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "The "
+									},
+									{
+										"type": "text",
+										"text": "Natural Language Processing Group",
+										"marks": [
+											{
+												"type": "link",
+												"attrs": {
+													"href": "http://nlp.cs.aueb.gr/"
+												}
+											}
+										]
+									},
+									{
+										"type": "text",
+										"text": ", developing algorithms, models, and systems that allow computers to process and generate natural language texts (question answering, natural language generation from structured data, text classification, information extraction and opinion mining, natural language processing tools for Greek, natural language processing in digital curation, machine learning)."
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "The "
+									},
+									{
+										"type": "text",
+										"text": "Computer Graphics Group",
+										"marks": [
+											{
+												"type": "link",
+												"attrs": {
+													"href": "http://graphics.cs.aueb.gr/graphics/index.html"
+												}
+											}
+										]
+									},
+									{
+										"type": "text",
+										"text": ", focusing on Shape Analysis and Geometry Processing, Interactive Rendering Algorithms, Lighting Optimization, Display Algorithms and Frame Buffer Techniques, Sampling and Compression."
+									}
+								]
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The "
+					},
+					{
+						"type": "text",
+						"text": "MSc in Digital Methods for the Humanities",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://www.dept.aueb.gr/el/dmh"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " offers courses such as: Programming in Python; Information and knowledge representation and organisation; Management, curation and publication of digital assets; Data management; Applications of Digital methods in the Humanities; Language technology; Digitization technologies, techniques and applications; Interactive design and multimedia; Electronic lexicography; Design Thinking and Innovation; Geographic Information Systems and Spatial Analysis in History and Archaeology; Special Topics in Digital Methods for the Humanities; Digital Technologies in papyri and manuscripts; Legal Issues in Information and Digital Media Management; Basic Statistics."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Moreover, innovative DH projects, such as "
+					},
+					{
+						"type": "text",
+						"text": "Block 15: A Virtual Journey",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://block15.aueb.gr/"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": ", are currently implemented at AUEB, while training, awareness and community building activities to promote the use of digital tools for Humanists, such as the open source tool Recogito, developed by the Pelagios Network, are offered."
+					}
+				]
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 2
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "What this TNA offers"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "In the context of this TNA, the UNESCO Chair on Digital Methods for the Humanities and Social Sciences will offer mentoring in and an environment for experimentation with advanced digital methods in the humanities. Specifically, the Chair offers workshops and welcomes residences for work mostly in the following areas: ontology-driven information modeling, knowledge organisation and knowledge graphs, collaborative spatio-temporal annotation, multimodal information extraction, 3D photogrammetry and visualisation. Residents are introduced to workflows and tools developed, or adopted and refined, by Chair members and work on running projects or bring their own data, within compatibility constraints."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "For more information on the Applications Process, please see the application page for "
+					},
+					{
+						"type": "text",
+						"text": "Summer Schools",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://atrium-research.eu/transnational-access-scheme-application-process-summer-schools"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " or "
+					},
+					{
+						"type": "text",
+						"text": "Individual Access",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://atrium-research.eu/transnational-access-scheme-application-process-indiviudal-access"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "."
+					}
+				]
+			},
+			{
+				"type": "linkButton",
+				"attrs": {
+					"label": "Apply Now",
+					"link": [
+						{
+							"id": "section-1",
+							"type": "url",
+							"data": {
+								"href": "https://docs.google.com/forms/d/e/1FAIpQLSctI5Dw7VhUmVKQxSj7lPwGWCvEKU3oI5YlRi0Y1MihDKTXGg/viewform"
+							}
+						}
+					]
+				}
+			},
+			{
+				"type": "figure",
+				"attrs": {
+					"image": "unesco-chair-on-digital-methods-for-the-dbc240",
+					"alignment": "stretch"
+				}
+			}
+		]
+	}
+}

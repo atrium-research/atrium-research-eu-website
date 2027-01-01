@@ -1,0 +1,210 @@
+{
+	"title": "TNA Showcase + Q&A Session: Recordings Available!",
+	"publicationDate": "2025-04-09",
+	"image": "screenshot-2025-02-19-at-14-16-09-6497e3",
+	"bannerImage": "banner-image-0eaf24",
+	"summary": "In March and April we were pleased to host our first TNA Showcases and Q&A sessions, designed to spotlight some of the recipients of the TNA travel grants. Recordings are now available via our YouTube channel.",
+	"content": {
+		"type": "doc",
+		"content": [
+			{
+				"type": "figure",
+				"attrs": {
+					"image": "screenshot-2025-02-19-at-14-16-09-6497e3",
+					"alignment": "stretch"
+				}
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "In March and April we were pleased to host our first TNA Showcases and Q&A sessions, designed to spotlight some of the recipients of the TNA travel grants. These two sessions created an opportunity for TNA participants, prospective applicants, and the wider ATRIUM community to learn about project outcomes and the different placements as well as to ask any questions."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "In our first session on 28th March, Dr Nicky Garland (Archaeology Data Service) introduced the travel grant scheme and shared his experiences of attending the Summer School in Brno, Czech Republic. We also featured Dr Malamatenia Panagiotou (University of the Aegean, Greece), who presented “Exploring NLP Applications in Food Research: my ATRIUM TNA visit to the GATE group”. This was followed by Vasiliki Sampa (Athena Research Centre) discussing through digital tools for NLP how Euripides portrayed women and gender norms in Ancient Greek tragedies. "
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "On 4th April, after Dr Garland introduced the scheme, Dr Mariia Lobanova (Odesa Archaeological Museum of the National Academy of Science of Ukraine) presented “Collecting and processing archeological data from the materials of the Odesa Archeological Museum”.   Afterwards, Peter Gathoni (British Institute of East Africa / BIEA) delivered a presentation about how the ADS Summer School supported the digitisation project currently undertaken at BIEA archives."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Visit the ATRIUM YouTube channel for the recordings of both sessions: "
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Watch the session from 28th March",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://www.youtube.com/watch?v=nzeKNRTGaSg"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": ". "
+					}
+				]
+			},
+			{
+				"type": "video",
+				"attrs": {
+					"provider": "youtube",
+					"id": "nzeKNRTGaSg"
+				}
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Watch the session from 4th April",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://www.youtube.com/watch?v=wXa_b7-JwWs"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "."
+					}
+				]
+			},
+			{
+				"type": "video",
+				"attrs": {
+					"provider": "youtube",
+					"id": "wXa_b7-JwWs"
+				}
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Read Nicky Garland’s "
+					},
+					{
+						"type": "text",
+						"text": "TNA blog post here",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://atrium-research.eu/blog/computational-archaeology-summer-school-in-brno-czech-republic/"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": ".  "
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Read Peter Gathoni’s "
+					},
+					{
+						"type": "text",
+						"text": "TNA blog post here",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://atrium-research.eu/blog/atrium-training-at-ads-university-of-york/"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": ". "
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Read Malamatenia Panagiotou’s "
+					},
+					{
+						"type": "text",
+						"text": "TNA blog post here",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://atrium-research.eu/blog/exploring-nlp-applications-in-food-research-my-atrium-tna-visit-to-the-gate-group/"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Interested in applying for a TNA? The scheme aims to support approximately 200 researchers throughout the project. The third round of applications is open until 31st May 2025."
+					}
+				]
+			},
+			{
+				"type": "linkButton",
+				"attrs": {
+					"label": "Apply for a TNA",
+					"link": [
+						{
+							"id": "section-1",
+							"type": "url",
+							"data": {
+								"href": "https://atrium-research.eu/travel-grants/"
+							}
+						}
+					]
+				}
+			}
+		]
+	}
+}

@@ -1,0 +1,94 @@
+{
+	"title": "Go with the (Work)Flow! Poster at DH Benelux 2025",
+	"publicationDate": "2025-06-25",
+	"image": "20250604-152046-jpg-5f2fc3",
+	"bannerImage": "banner-image-0eaf24",
+	"summary": "ATRIUM had the pleasure to be presented at the DH Benelux Conference 2025 in Amsterdam with the poster 'Go with the (Work)Flow! Creating Reusable and Replicable Workflows for Digital Humanities Research'.",
+	"content": {
+		"type": "doc",
+		"content": [
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "ATRIUM had the pleasure to be presented at the annual "
+					},
+					{
+						"type": "text",
+						"text": "DH Benelux Conference",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://2025.dhbenelux.org"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": ", which took place 3 – 6 June 2025 at the Vrije Universiteit in Amsterdam. Emilie Page-Peron and Anne Baillot presented the poster ‘Go with the (Work)Flow! Creating Reusable and Replicable Workflows for Digital Humanities Research’."
+					}
+				]
+			},
+			{
+				"type": "figure",
+				"attrs": {
+					"image": "20250604-152046-jpg-5f2fc3",
+					"alignment": "stretch"
+				}
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The poster highlighted how workflows are fundamental in all scholarly processes, yet they lack academic recognition. Recognizing the importance of workflows in fostering a culture of reusability and sustainability, ATRIUM works towards a better formalization, a better recognition, and a better quality of reusable workflows, with archeological datasets as use cases. A featured use case demonstrates the IIIF protocol in action, enabling remote visual annotation of rock art datasets from the UK and Sweden."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "So that workflows are easily accessible and adhere to FAIR principles, ATRIUM workflow descriptions will be hosted on the Social Sciences and Humanities Open Marketplace. Through this work, ATRIUM not only enhances access to digital tools but also reframes workflows as essential, citable research outputs."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "View the poster also on "
+					},
+					{
+						"type": "text",
+						"text": "Zenodo",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://zenodo.org/records/15721848"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "."
+					}
+				]
+			},
+			{
+				"type": "figure",
+				"attrs": {
+					"image": "dh-benelux-atrium-poster-template-draft-59bcaa",
+					"alignment": "stretch"
+				}
+			}
+		]
+	}
+}

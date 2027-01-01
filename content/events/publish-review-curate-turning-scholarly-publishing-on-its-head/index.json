@@ -1,0 +1,250 @@
+{
+	"title": "Publish-Review-Curate: Turning Scholarly Publishing on Its Head",
+	"tags": [
+		"presented-at",
+		"supported"
+	],
+	"publicationDate": "2025-11-04",
+	"date": "2025-12-02",
+	"endDate": "2025-12-03",
+	"location": "Cambridge, UK",
+	"image": "screenshot-2025-12-08-at-12-10-51-eacdfc",
+	"bannerImage": "banner-image-3ef284",
+	"summary": "ATRIUM Principle Investigator, Toma Tasovac, was invited to speak at the COAR event 'Publish-Review-Curate: Turning Scholarly Publishing on Its Head' in Cambridge.",
+	"content": {
+		"type": "doc",
+		"content": [
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "ATRIUM Principle Investigator, Toma Tasovac, was invited to speak at the COAR event "
+					},
+					{
+						"type": "text",
+						"text": "Publish-Review-Curate: Turning Scholarly Publishing on Its Head",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " in Cambridge."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Toma presented ATRIUM’s ongoing work on the assessment of non-traditional research outputs and how they are concretely used in the Overlay journal "
+					},
+					{
+						"type": "text",
+						"text": "Transformations: A DARIAH Journal.",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "figure",
+				"attrs": {
+					"image": "screenshot-2025-12-08-at-12-10-51-eacdfc",
+					"alignment": "stretch"
+				}
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 3
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "PRC as a Model for Rethinking Scholarly Publishing in the Arts and Humanities"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Publish-Review-Curate "
+					},
+					{
+						"type": "text",
+						"text": "(",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "PRC) is emerging as a key point of convergence for diamond open access, open peer review, research-assessment reform, and public research infrastructures."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Even though PRC outputs still make up a relatively small portion of the overall scientific production, recent developments suggest that the policy landscape is increasingly ready for PRC-style reform:"
+					},
+					{
+						"type": "hardBreak"
+					},
+					{
+						"type": "hardBreak"
+					},
+					{
+						"type": "text",
+						"text": "→ 𝐜𝐎𝐀𝐥𝐢𝐭𝐢𝐨𝐧 𝐒 𝟐𝟎𝟐𝟔–𝟐𝟎𝟑𝟎 𝐒𝐭𝐫𝐚𝐭𝐞𝐠𝐲 ("
+					},
+					{
+						"type": "text",
+						"text": "https://lnkd.in/duMwxzQc",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://lnkd.in/duMwxzQc"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": ") highlights PRC, diamond OA and preprints as models to be strengthened for sustainability and equity."
+					},
+					{
+						"type": "hardBreak"
+					},
+					{
+						"type": "hardBreak"
+					},
+					{
+						"type": "text",
+						"text": "→ EUA’s 𝐑𝐞𝐜𝐥𝐚𝐢𝐦𝐢𝐧𝐠 𝐀𝐜𝐚𝐝𝐞𝐦𝐢𝐜 𝐎𝐰𝐧𝐞𝐫𝐬𝐡𝐢𝐩 𝐨𝐟 𝐭𝐡𝐞 𝐒𝐜𝐡𝐨𝐥𝐚𝐫𝐥𝐲 𝐂𝐨𝐦𝐦𝐮𝐧𝐢𝐜𝐚𝐭𝐢𝐨𝐧 𝐒𝐲𝐬𝐭𝐞𝐦 ("
+					},
+					{
+						"type": "text",
+						"text": "https://lnkd.in/df-nWgxS",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://lnkd.in/df-nWgxS"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": ") documents rising APC costs and positions PRC as a way to decouple registration, review and curation."
+					},
+					{
+						"type": "hardBreak"
+					},
+					{
+						"type": "hardBreak"
+					},
+					{
+						"type": "text",
+						"text": "→ 𝐈𝐌𝐏𝐀𝐂𝐓-𝐑𝐄𝐏𝐎 (COAR, "
+					},
+					{
+						"type": "text",
+						"text": "LIBER Europe",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://www.linkedin.com/company/libereurope/"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": ", "
+					},
+					{
+						"type": "text",
+						"text": "OpenAIRE AMKE",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://www.linkedin.com/company/openaire-eu/"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": ", "
+					},
+					{
+						"type": "text",
+						"text": "SPARC Europe",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://www.linkedin.com/company/sparc-europe/"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": ", "
+					},
+					{
+						"type": "text",
+						"text": "https://lnkd.in/dKwZAren",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://lnkd.in/dKwZAren"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": ") identifies repositories as strategic components of scholarly communication and points to PRC as a transparent, cost-effective workflow."
+					}
+				]
+			},
+			{
+				"type": "linkButton",
+				"attrs": {
+					"label": "Presentation on Zenodo",
+					"link": [
+						{
+							"id": "section-1",
+							"type": "url",
+							"data": {
+								"href": "https://zenodo.org/records/17831896"
+							}
+						}
+					]
+				}
+			}
+		]
+	}
+}
