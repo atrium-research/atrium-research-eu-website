@@ -47,7 +47,7 @@ export const env = createEnv({
 				CMS_GITHUB_APP_ID: v.optional(v.pipe(v.string(), v.nonEmpty())),
 				CMS_GITHUB_APP_INSTALLATION_ID: v.optional(v.pipe(v.string(), v.nonEmpty())),
 				CMS_GITHUB_APP_PRIVATE_KEY: v.optional(v.pipe(v.string(), v.nonEmpty())),
-				CMS_GITHUB_BRANCH: v.optional(v.pipe(v.string(), v.nonEmpty()), "main"),
+				CMS_GITHUB_BRANCH: v.optional(v.pipe(v.string(), v.nonEmpty())),
 				CMS_GITHUB_CLIENT_ID: v.optional(v.pipe(v.string(), v.nonEmpty())),
 				CMS_GITHUB_CLIENT_SECRET: v.optional(v.pipe(v.string(), v.nonEmpty())),
 				CMS_GITHUB_REPOSITORY: v.optional(v.pipe(v.string(), v.regex(/^[^/]+\/[^/]+$/))),

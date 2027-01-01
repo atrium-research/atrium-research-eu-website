@@ -46,16 +46,16 @@ function createClient() {
  */
 const client = env.CMS_STORAGE === "github" ? createClient() : undefined;
 
+/** Not a default in the schema, because private variables are not validated in docker builds. */
+const branch = env.CMS_GITHUB_BRANCH ?? "main";
+
 const storage =
 	client != null
 		? createGitHubStorage({
 				client,
-				branch: env.CMS_GITHUB_BRANCH,
+				branch,
 				/** Drafts are in branches too, and must not be shared with the public website when testing another branch. */
-				branchPrefix:
-					env.CMS_GITHUB_BRANCH === "main"
-						? undefined
-						: `cms-${env.CMS_GITHUB_BRANCH.replaceAll("/", "-")}/`,
+				branchPrefix: branch === "main" ? undefined : `cms-${branch.replaceAll("/", "-")}/`,
 			})
 		: createFilesystemStorage({ root: process.cwd() });
 
