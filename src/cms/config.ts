@@ -213,13 +213,12 @@ const navigationPage = block({
 const navigationSeparator = block({ label: "Separator", fields: {} });
 
 export const config = defineConfig({
-	/** Public pages are prerendered, so they have another version in `src/pages/preview`, which shows drafts. */
-	previewPath: "/preview",
-	/** Every push to `main` starts a deployment, which uploads do not need: the cms serves new files itself. */
+	/**
+	 * Pages are rendered on request, and show published changes right away, so these do not need a deployment. Changes
+	 * which are pushed to github in another way do, because the server does not know which pages to remove from its cache.
+	 */
 	commitMessage({ action, label }) {
-		const message = `content: ${action} ${label}`;
-
-		return action === "upload" ? `${message} [skip ci]` : message;
+		return `content: ${action} ${label} [skip ci]`;
 	},
 	collections: {
 		blog: collection({

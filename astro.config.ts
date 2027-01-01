@@ -1,18 +1,31 @@
 import { fileURLToPath } from "node:url";
 
-import { cms } from "@acdh-oeaw/cms/astro";
+import { cacheKeyQueryParams, cms } from "@acdh-oeaw/cms/astro";
 import mdx from "@astrojs/mdx";
 import node from "@astrojs/node";
 import react from "@astrojs/react";
-import sitemap from "@astrojs/sitemap";
 import tailwindcss from "@tailwindcss/vite";
 import icon from "astro-icon";
-import { defineConfig } from "astro/config";
+import { defineConfig, memoryCache } from "astro/config";
 import { loadEnv } from "vite";
 
 // import { createConfig as createMdxConfig } from "./src/config/mdx.config";
 
+const day = 24 * 60 * 60;
+
 const env = loadEnv(import.meta.env.MODE, process.cwd(), "");
+
+/**
+ * Private variables are read from `process.env`, which astro does not populate from `.env` files.
+ * Public variables must not be added, because they would take precedence over changed `.env` files
+ * when the dev server restarts.
+ */
+for (const [key, value] of Object.entries(env)) {
+	if (!key.startsWith("PUBLIC_")) {
+		// oxlint-disable-next-line no-restricted-properties
+		process.env[key] = value;
+	}
+}
 
 export default defineConfig({
 	adapter: node({
@@ -21,6 +34,11 @@ export default defineConfig({
 		mode: "standalone",
 	}),
 	base: env.PUBLIC_APP_BASE_PATH,
+	/**
+	 * In memory, which is enough for a single replica. Other query parameters do not change pages, so they are not part of
+	 * the cache key.
+	 */
+	cache: { provider: memoryCache({ query: { include: [...cacheKeyQueryParams] } }) },
 	integrations: [
 		icon({
 			/** @see https://www.astroicon.dev/reference/configuration/#include */
@@ -61,12 +79,6 @@ export default defineConfig({
 			config: "./src/cms/config.ts",
 			server: "./src/cms/server.ts",
 		}),
-		sitemap({
-			/** The sitemap includes all static routes, i.e. also those the cms adds. */
-			filter(page) {
-				return !/^\/admin(?:\/|$)/.test(new URL(page).pathname);
-			},
-		}),
 	],
 	/** Use `@/lib/compile-mdx.ts` instead of astro's built-in markdown processor. */
 	// // @ts-expect-error Astro types are incomplete.
@@ -76,6 +88,7 @@ export default defineConfig({
 	// 	smartypants: false,
 	// 	syntaxHighlight: false,
 	// },
+	output: "server",
 	prefetch: {
 		defaultStrategy: "hover",
 		prefetchAll: true,
@@ -86,9 +99,19 @@ export default defineConfig({
 			status: 301,
 		},
 		"/events": {
-			destination: "/events/tag/all",
+			destination: "/events/tag/all/",
 			status: 307,
 		},
+	},
+	/**
+	 * Publishing removes the pages which show the changed content from the cache. `swr` keeps pages up while github is not
+	 * available.
+	 */
+	routeRules: {
+		"/[...path]": { maxAge: day, swr: 7 * day },
+		/** These depend on more than the path. */
+		"/_image": { maxAge: 0 },
+		"/api/[...path]": { maxAge: 0 },
 	},
 	scopedStyleStrategy: "where",
 	security: {
@@ -106,7 +129,18 @@ export default defineConfig({
 	},
 	site: env.PUBLIC_APP_BASE_URL,
 	vite: {
-		plugins: [tailwindcss()],
+		plugins: [
+			tailwindcss(),
+			{
+				name: "public-env",
+				/** Runs again when `.env` files change, unlike the rest of this file. */
+				config(_config, { mode }) {
+					const publicEnv = loadEnv(mode, process.cwd(), "PUBLIC_");
+
+					return { define: { __PUBLIC_ENV__: JSON.stringify(publicEnv) } };
+				},
+			},
+		],
 		resolve: {
 			/**
 			 * Mirrors `compilerOptions.paths` in `tsconfig.json`. Astro only reads those when

@@ -1,17 +1,11 @@
 ---
 interface Props {
 	class?: string;
-	search?: "exclude";
 }
 
-const { class: className, search } = Astro.props;
+const { class: className } = Astro.props;
 ---
 
-<main
-	class:list={["isolate", className]}
-	data-pagefind-body={search === "exclude" ? undefined : ""}
-	id="main-content"
-	tabindex={-1}
->
+<main class:list={["isolate", className]} id="main-content" tabindex={-1}>
 	<slot />
 </main>

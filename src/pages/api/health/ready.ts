@@ -1,6 +1,5 @@
 import { warmExternalData } from "@/lib/external-data";
-
-export const prerender = false;
+import { warmPages } from "@/lib/warm-pages";
 
 export function GET(): Response {
 	/**
@@ -8,6 +7,7 @@ export function GET(): Response {
 	 * wait, or fail.
 	 */
 	warmExternalData();
+	warmPages();
 
 	return Response.json({ status: "ok" }, { headers: { "Cache-Control": "no-store" } });
 }

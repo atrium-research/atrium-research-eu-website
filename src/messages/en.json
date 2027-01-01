@@ -50,6 +50,9 @@
 	},
 	"Search": {
 		"close-dialog": "Close dialog",
+		"error": "Search is not available. Please try again later.",
+		"no-results": "No results",
+		"results": "results",
 		"search": "Search"
 	},
 	"SkipLink": {

@@ -6,10 +6,8 @@ import { defaultLocale as locale } from "@/config/i18n.config";
 import SimplePageLayout from "@/layouts/simple-page-layout.astro";
 import { createI18n } from "@/lib/i18n";
 
-/**
- * Prerendered page works locally, but not on acdh-ch deployment.
- */
-export const prerender = false;
+/** Requests for random paths must not fill the cache. */
+Astro.cache.set(false);
 
 const { t } = await createI18n(locale);
 
@@ -18,7 +16,7 @@ const title = t("NotFoundPage.title");
 ---
 
 <SimplePageLayout locale={locale} title={documentTitle}>
-	<MainContent search="exclude">
+	<MainContent>
 		<PageSection class="grid min-h-full place-content-center place-items-center">
 			<PageTitle>{title}</PageTitle>
 		</PageSection>

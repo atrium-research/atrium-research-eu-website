@@ -1,5 +1,7 @@
 import { env } from "@/config/env.config";
 
+export const prerender = true;
+
 const allow = `
 User-Agent: *
 Allow: /

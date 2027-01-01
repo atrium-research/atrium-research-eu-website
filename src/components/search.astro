@@ -1,5 +1,4 @@
 ---
-import "@pagefind/default-ui/css/ui.css";
 import { Icon } from "astro-icon/components";
 
 import { defaultLocale as locale } from "@/config/i18n.config";
@@ -8,7 +7,7 @@ import { createI18n } from "@/lib/i18n";
 const { t } = await createI18n(locale);
 ---
 
-<site-search transition:persist>
+<site-search>
 	<button
 		class="inline-flex items-center gap-x-2 px-4 py-2 font-medium text-text uppercase transition hover:text-white"
 		data-search-open
@@ -27,8 +26,25 @@ const { t } = await createI18n(locale);
 				<Icon aria-hidden="true" class="size-4 shrink-0" name="lucide:x" />
 				<span class="sr-only">{t("Search.close-dialog")}</span>
 			</button>
-			<div class="relative mt-8">
-				<div data-search-results></div>
+			<div class="mt-8 grid content-start gap-y-4">
+				<input
+					aria-label={t("Search.search")}
+					autocomplete="off"
+					class="w-full rounded-md border bg-white px-4 py-3 focus:outline-2 focus:outline-focus-ring"
+					data-search-input
+					maxlength="100"
+					placeholder={t("Search.search")}
+					type="search"
+				/>
+				<p
+					class="text-sm"
+					data-message-empty={t("Search.no-results")}
+					data-message-error={t("Search.error")}
+					data-message-results={t("Search.results")}
+					data-search-status
+					role="status"
+				/>
+				<ul class="grid gap-y-3" data-search-results role="list"></ul>
 			</div>
 		</div>
 	</dialog>
@@ -37,18 +53,57 @@ const { t } = await createI18n(locale);
 <script>
 	import { assert } from "@acdh-oeaw/lib";
 
+	interface SearchResponse {
+		hits: Array<{
+			snippet: Array<{ highlight: boolean; text: string }>;
+			title: string;
+			url: string;
+		}>;
+		total: number;
+	}
+
+	function createResult({ snippet, title, url }: SearchResponse["hits"][number]) {
+		const item = document.createElement("li");
+		item.className = "grid gap-y-1 rounded-md bg-white px-4 py-3";
+
+		const link = document.createElement("a");
+		link.className = "font-semibold text-red-clay hover:underline";
+		link.href = url;
+		link.textContent = title;
+
+		const text = document.createElement("p");
+		text.className = "text-sm";
+		text.append(
+			...snippet.map((segment) => {
+				if (!segment.highlight) return segment.text;
+				const mark = document.createElement("mark");
+				mark.className = "bg-transparent font-semibold";
+				mark.textContent = segment.text;
+				return mark;
+			}),
+		);
+
+		item.append(link, text);
+
+		return item;
+	}
+
 	class SiteSearch extends HTMLElement {
 		connectedCallback() {
 			const openButton = this.querySelector<HTMLButtonElement>("button[data-search-open]");
 			const closeButton = this.querySelector<HTMLButtonElement>("button[data-search-close]");
 			const dialog = this.querySelector<HTMLDialogElement>("dialog");
 			const dialogContent = this.querySelector<HTMLDivElement>("div[data-dialog-content]");
-			const dialogSearchResults = this.querySelector<HTMLDivElement>("div[data-search-results]");
+			const dialogSearchResults = this.querySelector<HTMLUListElement>("ul[data-search-results]");
 			assert(openButton);
 			assert(closeButton);
 			assert(dialog);
 			assert(dialogContent);
+			const input = this.querySelector<HTMLInputElement>("input[data-search-input]");
+			const status = this.querySelector<HTMLParagraphElement>("p[data-search-status]");
 			assert(dialogSearchResults);
+			assert(input);
+			assert(status);
 
 			function closeDialog() {
 				dialog?.close();
@@ -78,27 +133,44 @@ const { t } = await createI18n(locale);
 			openButton.disabled = false;
 			closeButton.addEventListener("click", closeDialog);
 
-			window.addEventListener("DOMContentLoaded", () => {
-				/** Pagefind assets are only generated on build. */
-				if (import.meta.env.DEV) return;
+			let controller: AbortController | undefined;
+			let timer: ReturnType<typeof setTimeout> | undefined;
 
-				const onIdle =
-					window.requestIdleCallback ||
-					((cb) => {
-						return setTimeout(cb, 1);
-					});
+			async function search(query: string) {
+				controller?.abort();
 
-				onIdle(async () => {
-					// @ts-expect-error — Missing types for @pagefind/default-ui package.
-					const { PagefindUI } = await import("@pagefind/default-ui");
-					new PagefindUI({
-						element: dialogSearchResults,
-						baseUrl: import.meta.env.BASE_URL,
-						bundlePath: `${import.meta.env.BASE_URL.replace(/\/$/, "")}/pagefind/`,
-						showImages: false,
-						showSubResults: true,
-					});
-				});
+				if (query === "") {
+					dialogSearchResults!.replaceChildren();
+					status!.textContent = "";
+					return;
+				}
+
+				controller = new AbortController();
+				const { signal } = controller;
+
+				try {
+					const url = `${import.meta.env.BASE_URL.replace(/\/$/, "")}/api/search?${String(new URLSearchParams({ q: query }))}`;
+					const response = await fetch(url, { signal });
+					if (!response.ok) throw new Error(response.statusText);
+					const { hits, total } = (await response.json()) as SearchResponse;
+
+					dialogSearchResults!.replaceChildren(...hits.map(createResult));
+					status!.textContent =
+						total === 0
+							? status!.dataset.messageEmpty!
+							: `${String(total)} ${status!.dataset.messageResults!}`;
+				} catch {
+					if (signal.aborted) return;
+					dialogSearchResults!.replaceChildren();
+					status!.textContent = status!.dataset.messageError!;
+				}
+			}
+
+			input.addEventListener("input", () => {
+				clearTimeout(timer);
+				timer = setTimeout(() => {
+					void search(input.value.trim());
+				}, 200);
 			});
 		}
 	}
@@ -106,30 +178,8 @@ const { t } = await createI18n(locale);
 	customElements.define("site-search", SiteSearch);
 </script>
 
-<style is:global>
-	@reference "../styles/tailwind.css";
-
+<style>
 	site-search {
 		display: contents;
-	}
-
-	/* stylelint-disable-next-line selector-class-pattern */
-	.pagefind-ui .pagefind-ui__search-input:focus {
-		@apply outline outline-2 outline-focus-ring;
-	}
-
-	/* stylelint-disable-next-line selector-class-pattern */
-	.pagefind-ui .pagefind-ui__result {
-		@apply border-t-0! py-2!;
-	}
-
-	/* stylelint-disable-next-line selector-class-pattern */
-	.pagefind-ui .pagefind-ui__result-inner {
-		@apply rounded-md bg-white px-4 py-3;
-	}
-
-	/* stylelint-disable-next-line selector-class-pattern */
-	.pagefind-ui .pagefind-ui__result-inner mark {
-		@apply bg-transparent font-semibold;
 	}
 </style>

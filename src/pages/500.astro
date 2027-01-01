@@ -6,8 +6,6 @@ import { defaultLocale as locale } from "@/config/i18n.config";
 import SimplePageLayout from "@/layouts/simple-page-layout.astro";
 import { createI18n } from "@/lib/i18n";
 
-export const prerender = false;
-
 interface Props {
 	error: unknown;
 }
@@ -24,7 +22,7 @@ const title =
 ---
 
 <SimplePageLayout locale={locale} title={documentTitle}>
-	<MainContent search="exclude">
+	<MainContent>
 		<PageSection class="grid min-h-full place-content-center place-items-center">
 			<PageTitle>{title}</PageTitle>
 		</PageSection>

@@ -33,11 +33,5 @@ export function trackPageView(url: URL, locale: Locale): void {
 }
 
 export function initAnalytics(locale: Locale) {
-	function onPageLoad() {
-		const url = new URL(window.location.href);
-		trackPageView(url, locale);
-	}
-
-	/** Track page views with `ViewTransitions`. */
-	document.addEventListener("astro:page-load", onPageLoad);
+	trackPageView(new URL(window.location.href), locale);
 }

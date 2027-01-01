@@ -7,6 +7,7 @@ import {
 } from "@acdh-oeaw/cms/auth";
 import { createDevelopmentAuthProvider } from "@acdh-oeaw/cms/auth/development";
 import { createGitHubAuthProvider } from "@acdh-oeaw/cms/auth/github";
+import { createMemorySearchBackend } from "@acdh-oeaw/cms/search/memory";
 import { createFilesystemStorage } from "@acdh-oeaw/cms/storage/filesystem";
 import {
 	createAppTokenProvider,
@@ -16,6 +17,9 @@ import {
 import { assert } from "@acdh-oeaw/lib";
 
 import { config } from "@/cms/config";
+import { withLastKnownRevision } from "@/cms/fallback-storage";
+import { createImageService } from "@/cms/images";
+import { loadDocuments } from "@/cms/search";
 import { env } from "@/config/env.config";
 
 function createClient() {
@@ -51,12 +55,14 @@ const branch = env.CMS_GITHUB_BRANCH ?? "main";
 
 const storage =
 	client != null
-		? createGitHubStorage({
-				client,
-				branch,
-				/** Drafts are in branches too, and must not be shared with the public website when testing another branch. */
-				branchPrefix: branch === "main" ? undefined : `cms-${branch.replaceAll("/", "-")}/`,
-			})
+		? withLastKnownRevision(
+				createGitHubStorage({
+					client,
+					branch,
+					/** Drafts are in branches too, and must not be shared with the public website when testing another branch. */
+					branchPrefix: branch === "main" ? undefined : `cms-${branch.replaceAll("/", "-")}/`,
+				}),
+			)
 		: createFilesystemStorage({ root: process.cwd() });
 
 /** Called on first use, so that the build does not need the secrets. */
@@ -92,4 +98,6 @@ export const cms = createCms({
 	baseUrl: env.PUBLIC_APP_BASE_URL,
 	storage,
 	auth: createAuth,
+	images: createImageService(),
+	search: { backend: createMemorySearchBackend(), loadDocuments },
 });
