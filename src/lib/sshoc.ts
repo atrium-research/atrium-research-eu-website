@@ -72,6 +72,12 @@ interface ItemSearchResponse {
 	};
 }
 
+/** Responses are more than ten times larger than what is displayed, which is all that is kept in memory. */
+function pickDisplayedFields(item: ItemSearchResponse["items"][number]) {
+	const { category, description, label, persistentId } = item;
+	return { category, description, label, persistentId };
+}
+
 export async function getSshOpenMarketplaceToolsServices() {
 	const url = createUrl({
 		baseUrl: env.PUBLIC_SSHOC_API_BASE_URL,
@@ -86,7 +92,7 @@ export async function getSshOpenMarketplaceToolsServices() {
 
 	const data = (await request(url, { responseType: "json", timeout })) as ItemSearchResponse;
 
-	return { items: data.items, total: data.hits };
+	return { items: data.items.map(pickDisplayedFields), total: data.hits };
 }
 
 export async function getSshOpenMarketplaceWorkflows() {
@@ -103,7 +109,7 @@ export async function getSshOpenMarketplaceWorkflows() {
 
 	const data = (await request(url, { responseType: "json", timeout })) as ItemSearchResponse;
 
-	return { items: data.items, total: data.hits };
+	return { items: data.items.map(pickDisplayedFields), total: data.hits };
 }
 
 export function createSshOpenMarketplaceItemUrl(category: ItemCategory, persistentId: string): URL {
