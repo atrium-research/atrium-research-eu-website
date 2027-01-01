@@ -137,17 +137,17 @@
 	},
 	"latest": [
 		{
-			"id": "section-1",
-			"type": "news",
-			"data": {
-				"id": "atrium-in-czech-republic-ai-in-archaeology-archaeo-tag-and-community-outreach"
-			}
-		},
-		{
 			"id": "section-2",
 			"type": "news",
 			"data": {
 				"id": "first-demonstrator-video-released-on-use-of-iiif-in-the-portal"
+			}
+		},
+		{
+			"id": "section-1",
+			"type": "news",
+			"data": {
+				"id": "atrium-in-czech-republic-ai-in-archaeology-archaeo-tag-and-community-outreach"
 			}
 		},
 		{
