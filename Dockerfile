@@ -58,6 +58,7 @@ ENV NODE_ENV=production
 
 # secrets are only needed at runtime, so do not pass them here. the image is public.
 RUN pnpm run build
+RUN node ./scripts/generate-shipped-content.ts
 
 # in the assets cache, so that later builds only resize new images.
 RUN node ./scripts/generate-image-variants.ts
@@ -79,6 +80,7 @@ USER node
 COPY --from=base --chown=node:node /app/node_modules ./node_modules
 COPY --from=build --chown=node:node /app/dist ./
 COPY --from=build --chown=node:node /app/node_modules/.astro/media-variants ./media-variants
+COPY --from=build --chown=node:node /app/scripts/start-server.ts ./start-server.ts
 
 ENV NODE_ENV=production
 ENV HOST=0.0.0.0
@@ -86,4 +88,4 @@ ENV PORT=3000
 
 EXPOSE 3000
 
-CMD [ "node", "./server/entry.mjs" ]
+CMD [ "node", "./start-server.ts" ]

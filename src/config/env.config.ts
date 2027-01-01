@@ -64,6 +64,7 @@ export const env = createEnv({
 				CMS_GITHUB_CLIENT_ID: v.optional(v.pipe(v.string(), v.nonEmpty())),
 				CMS_GITHUB_CLIENT_SECRET: v.optional(v.pipe(v.string(), v.nonEmpty())),
 				CMS_GITHUB_REPOSITORY: v.optional(v.pipe(v.string(), v.regex(/^[^/]+\/[^/]+$/))),
+				CMS_GITHUB_WEBHOOK_SECRET: v.optional(v.pipe(v.string(), v.minLength(32))),
 				CMS_SESSION_SECRET: v.optional(v.pipe(v.string(), v.minLength(32))),
 				CMS_STORAGE: v.optional(v.picklist(["filesystem", "github"]), "filesystem"),
 				ZENODO_API_ACCESS_TOKEN: v.optional(v.pipe(v.string(), v.nonEmpty())),

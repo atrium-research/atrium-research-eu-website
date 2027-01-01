@@ -16,8 +16,3 @@ export const getPublications = createCachedLoader({
 	name: "publications from zenodo",
 	load: getZenodoPublications,
 });
-
-/** Does not wait, and does not fail. Does nothing while the data is fresh. */
-export function warmExternalData(): void {
-	void Promise.allSettled([getToolsServices(), getWorkflows(), getPublications()]);
-}
