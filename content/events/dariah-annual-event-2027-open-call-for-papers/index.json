@@ -140,13 +140,12 @@
 					{
 						"type": "text",
 						"text": "addressing the choices involved in sustaining infrastructures. We are interested in approaches that have worked, those that have proved difficult to maintain, and what others can learn from both."
-					},
-					{
-						"type": "hardBreak"
-					},
-					{
-						"type": "hardBreak"
-					},
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
 					{
 						"type": "text",
 						"text": "Conference tracks",

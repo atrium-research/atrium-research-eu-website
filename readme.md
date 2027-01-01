@@ -106,7 +106,9 @@ the server also needs the following environment variables at runtime:
 - `CMS_SESSION_SECRET`: at least 32 random characters.
 
 the deployment passes github actions secrets, and variables, to the server when their name has the
-prefix `K8S_SECRET_`, e.g. `K8S_SECRET_CMS_STORAGE`.
+prefix `K8S_SECRET_`, e.g. `K8S_SECRET_CMS_STORAGE`. `CMS_STORAGE` and `CMS_GITHUB_REPOSITORY` must
+be variables, not secrets: github removes job outputs which contain the value of a secret, e.g. the
+name of the docker image.
 
 users with the "maintain" or "admin" role in the repository can publish, users with the "write" role
 can only save drafts.

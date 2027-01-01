@@ -68,13 +68,12 @@
 					{
 						"type": "text",
 						"text": "The selection is also a meaningful recognition of ATRIUM itself: the project provided a fertile, collaborative environment in which AGLAIA could take shape, bringing together different expertise and enabling an innovative resource for more inclusive engagement with archaeological heritage."
-					},
-					{
-						"type": "hardBreak"
-					},
-					{
-						"type": "hardBreak"
-					},
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
 					{
 						"type": "text",
 						"text": "What’s Next?",

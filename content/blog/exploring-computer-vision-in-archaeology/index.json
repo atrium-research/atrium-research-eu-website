@@ -86,22 +86,22 @@
 				"type": "figure",
 				"attrs": {
 					"image": "20260919-111401-4a9283",
-					"alignment": "center"
-				}
-			},
-			{
-				"type": "paragraph",
-				"content": [
-					{
-						"type": "text",
-						"text": "Exploring Brno: Masaryk University",
-						"marks": [
+					"alignment": "center",
+					"caption": {
+						"type": "doc",
+						"content": [
 							{
-								"type": "italic"
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Exploring Brno: Masaryk University"
+									}
+								]
 							}
 						]
 					}
-				]
+				}
 			},
 			{
 				"type": "paragraph",
@@ -130,22 +130,22 @@
 				"type": "figure",
 				"attrs": {
 					"image": "img-7215-9ec195",
-					"alignment": "center"
-				}
-			},
-			{
-				"type": "paragraph",
-				"content": [
-					{
-						"type": "text",
-						"text": "Introduction by Petr Pajdla",
-						"marks": [
+					"alignment": "center",
+					"caption": {
+						"type": "doc",
+						"content": [
 							{
-								"type": "italic"
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Introduction by Petr Pajdla"
+									}
+								]
 							}
 						]
 					}
-				]
+				}
 			},
 			{
 				"type": "paragraph",
@@ -187,22 +187,22 @@
 				"type": "figure",
 				"attrs": {
 					"image": "img-7252-afa0e7",
-					"alignment": "center"
-				}
-			},
-			{
-				"type": "paragraph",
-				"content": [
-					{
-						"type": "text",
-						"text": "City tour at Old Town Hall",
-						"marks": [
+					"alignment": "center",
+					"caption": {
+						"type": "doc",
+						"content": [
 							{
-								"type": "italic"
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "City tour at Old Town Hall"
+									}
+								]
 							}
 						]
 					}
-				]
+				}
 			},
 			{
 				"type": "paragraph",
@@ -231,22 +231,22 @@
 				"type": "figure",
 				"attrs": {
 					"image": "img-20260916-wa-0035-c3d5e4",
-					"alignment": "center"
-				}
-			},
-			{
-				"type": "paragraph",
-				"content": [
-					{
-						"type": "text",
-						"text": "An evening of food, drinks and singing",
-						"marks": [
+					"alignment": "center",
+					"caption": {
+						"type": "doc",
+						"content": [
 							{
-								"type": "italic"
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "An evening of food, drinks and singing"
+									}
+								]
 							}
 						]
 					}
-				]
+				}
 			},
 			{
 				"type": "paragraph",
@@ -275,22 +275,22 @@
 				"type": "figure",
 				"attrs": {
 					"image": "img-7371-567eb2",
-					"alignment": "center"
-				}
-			},
-			{
-				"type": "paragraph",
-				"content": [
-					{
-						"type": "text",
-						"text": "Visualization and enhancement of satellite data",
-						"marks": [
+					"alignment": "center",
+					"caption": {
+						"type": "doc",
+						"content": [
 							{
-								"type": "italic"
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Visualization and enhancement of satellite data"
+									}
+								]
 							}
 						]
 					}
-				]
+				}
 			},
 			{
 				"type": "paragraph",
@@ -332,24 +332,26 @@
 				"type": "figure",
 				"attrs": {
 					"image": "whats-app-image-2026-09-28-at-11-04-01-d0716c",
-					"alignment": "center"
+					"alignment": "center",
+					"caption": {
+						"type": "doc",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Final goodbyes at Freedom Square"
+									}
+								]
+							}
+						]
+					}
 				}
 			},
 			{
 				"type": "paragraph",
 				"content": [
-					{
-						"type": "text",
-						"text": "Final goodbyes at Freedom Square",
-						"marks": [
-							{
-								"type": "italic"
-							}
-						]
-					},
-					{
-						"type": "hardBreak"
-					},
 					{
 						"type": "text",
 						"text": "Day 6: Bye, Brno!",
@@ -374,24 +376,26 @@
 				"type": "figure",
 				"attrs": {
 					"image": "20260919-113509-e99c5a",
-					"alignment": "center"
+					"alignment": "center",
+					"caption": {
+						"type": "doc",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Beautiful view of Brno from Špilberk Castle grounds"
+									}
+								]
+							}
+						]
+					}
 				}
 			},
 			{
 				"type": "paragraph",
 				"content": [
-					{
-						"type": "text",
-						"text": "Beautiful view of Brno from Špilberk Castle grounds",
-						"marks": [
-							{
-								"type": "italic"
-							}
-						]
-					},
-					{
-						"type": "hardBreak"
-					},
 					{
 						"type": "text",
 						"text": "Lessons Learned",
@@ -416,22 +420,22 @@
 				"type": "figure",
 				"attrs": {
 					"image": "img-7344-685090",
-					"alignment": "center"
-				}
-			},
-			{
-				"type": "paragraph",
-				"content": [
-					{
-						"type": "text",
-						"text": "Group photo of the participants",
-						"marks": [
+					"alignment": "center",
+					"caption": {
+						"type": "doc",
+						"content": [
 							{
-								"type": "italic"
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Group photo of the participants"
+									}
+								]
 							}
 						]
 					}
-				]
+				}
 			}
 		]
 	}

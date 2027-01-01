@@ -788,7 +788,79 @@ function createDocument(content: Array<ElementNode>): Document {
 async function toRichText(markdown: string): Promise<Document> {
 	const tree = (await processor.run(processor.parse(markdown))) as Root;
 
-	return createDocument(toBlocks(tree.children));
+	return createDocument(moveCaptions(separateHeadings(toBlocks(tree.children))));
+}
+
+function hasOnlyMark(block: ElementNode | undefined, type: string): boolean {
+	return (
+		block?.type === "paragraph" &&
+		block.content?.length === 1 &&
+		block.content.every((node) => {
+			return (
+				isText(node) &&
+				node.marks?.some((mark) => {
+					return mark.type === type;
+				}) === true
+			);
+		})
+	);
+}
+
+/** Bold text in the last line of a paragraph is the title of the next one. */
+function separateHeadings(blocks: Array<ElementNode>): Array<ElementNode> {
+	return blocks.flatMap((block) => {
+		const content = block.content ?? [];
+		const title = { type: "paragraph", content: content.slice(-1) };
+
+		if (
+			block.type !== "paragraph" ||
+			content.at(-2)?.type !== "hardBreak" ||
+			!hasOnlyMark(title, "bold")
+		) {
+			return [block];
+		}
+
+		const end = content.findLastIndex((node, index) => {
+			return index < content.length - 1 && node.type !== "hardBreak";
+		});
+
+		notes.push(`${current}: moved bold text in the last line to its own paragraph.`);
+
+		return [{ ...block, content: content.slice(0, end + 1) }, title];
+	});
+}
+
+/** In this entry, captions are paragraphs after the figures. */
+function moveCaptions(blocks: Array<ElementNode>): Array<ElementNode> {
+	if (current !== "blog/exploring-computer-vision-in-archaeology") {
+		return blocks;
+	}
+
+	return blocks.flatMap((block, index) => {
+		const next = blocks[index + 1];
+		const previous = blocks[index - 1];
+
+		if (isFigureWithoutCaption(block) && hasOnlyMark(next, "italic")) {
+			const content = (next!.content as Array<TextNode>).map(({ text }) => {
+				return { type: "text" as const, text };
+			});
+
+			notes.push(`${current}: moved caption into figure.`);
+
+			return [
+				{
+					...block,
+					attrs: { ...block.attrs, caption: createDocument([{ type: "paragraph", content }]) },
+				},
+			];
+		}
+
+		return isFigureWithoutCaption(previous) && hasOnlyMark(block, "italic") ? [] : [block];
+	});
+}
+
+function isFigureWithoutCaption(block: ElementNode | undefined): boolean {
+	return block?.type === "figure" && block.attrs?.caption == null;
 }
 
 /** Once all texts are known: only keep those which differ from the one in the media library. */
