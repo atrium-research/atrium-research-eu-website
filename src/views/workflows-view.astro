@@ -10,7 +10,8 @@ import PageTitle from "@/components/page-title.astro";
 import { defaultLocale as locale } from "@/config/i18n.config";
 import PageLayout from "@/layouts/page-layout.astro";
 import { compileMdx } from "@/lib/compile-mdx";
-import { createSshOpenMarketplaceItemUrl, getSshOpenMarketplaceWorkflows } from "@/lib/sshoc";
+import { getWorkflows } from "@/lib/external-data";
+import { createSshOpenMarketplaceItemUrl } from "@/lib/sshoc";
 
 const page = await Astro.locals.content.entry("pages", "workflows");
 assert(page, "Missing page `workflows`.");
@@ -18,7 +19,10 @@ assert(page, "Missing page `workflows`.");
 const { content, image, title } = page.data;
 const documentTitle = title;
 
-const { items, total } = await getSshOpenMarketplaceWorkflows();
+/** Errors are logged by the loader. */
+const result = await getWorkflows().catch(() => {
+	return null;
+});
 ---
 
 <PageLayout locale={locale} title={documentTitle}>
@@ -36,41 +40,47 @@ const { items, total } = await getSshOpenMarketplaceWorkflows();
 			<div class="prose">
 				<RichContent value={content} />
 			</div>
-			<div class="grid gap-y-12">
-				<h2 class="text-2xl font-semibold text-red-clay">{total} workflows</h2>
-				<ul class="grid gap-y-12" role="list">
-					{items.map(async (item) => {
-						const { default: Content } = await compileMdx(item.description, locale);
+			{result == null ? (
+				<p class="text-center text-[#374151]" role="alert">
+					Failed to load workflows. Please try again later.
+				</p>
+			) : (
+				<div class="grid gap-y-12">
+					<h2 class="text-2xl font-semibold text-red-clay">{result.total} workflows</h2>
+					<ul class="grid gap-y-12" role="list">
+						{result.items.map(async (item) => {
+							const { default: Content } = await compileMdx(item.description, locale);
 
-						return (
-							<li>
-								<details class="group" name="services">
-									<summary class="flex cursor-pointer items-center justify-between gap-x-8">
-										<h3 class="text-xl font-semibold text-red-clay underline underline-offset-2 hover:no-underline">
-											{item.label}
-										</h3>
-										<Icon
-											class="size-5 shrink-0 text-red-clay group-open:rotate-90"
-											name="lucide:chevron-right"
-										/>
-									</summary>
-									<div class="prose mt-6">
-										<Content />
-										<a
-											class="hover:no-underline"
-											href={String(
-												createSshOpenMarketplaceItemUrl(item.category, item.persistentId),
-											)}
-										>
-											More info
-										</a>
-									</div>
-								</details>
-							</li>
-						);
-					})}
-				</ul>
-			</div>
+							return (
+								<li>
+									<details class="group" name="services">
+										<summary class="flex cursor-pointer items-center justify-between gap-x-8">
+											<h3 class="text-xl font-semibold text-red-clay underline underline-offset-2 hover:no-underline">
+												{item.label}
+											</h3>
+											<Icon
+												class="size-5 shrink-0 text-red-clay group-open:rotate-90"
+												name="lucide:chevron-right"
+											/>
+										</summary>
+										<div class="prose mt-6">
+											<Content />
+											<a
+												class="hover:no-underline"
+												href={String(
+													createSshOpenMarketplaceItemUrl(item.category, item.persistentId),
+												)}
+											>
+												More info
+											</a>
+										</div>
+									</details>
+								</li>
+							);
+						})}
+					</ul>
+				</div>
+			)}
 		</PageSection>
 	</MainContent>
 </PageLayout>
