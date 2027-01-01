@@ -60,6 +60,9 @@ RUN --mount=type=secret,id=ZENODO_API_ACCESS_TOKEN,uid=1000 \
 			ZENODO_API_ACCESS_TOKEN=$(cat /run/secrets/ZENODO_API_ACCESS_TOKEN) \
 		pnpm run build
 
+# originals of optimised images are only needed during the build.
+RUN node ./scripts/prune-assets.ts
+
 # astro assets cache, exported in ci (`--target astro-cache --output type=local`) to persist it
 # between deployments.
 FROM scratch AS astro-cache

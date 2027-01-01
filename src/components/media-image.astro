@@ -2,9 +2,9 @@
 /**
  * An image in the media library.
  *
- * `<CmsImage>` always links to the `/media` route, which resizes images on request. Public pages are prerendered, so
- * they use images optimised at build time instead. Only images which were uploaded after the build, i.e. in previews,
- * are left to the cms.
+ * `<CmsImage>` always links to the `/media` route, which resizes images on request. Most public pages are prerendered,
+ * so they use images optimised at build time instead. Pages which are rendered on request, e.g. previews, leave images
+ * to the cms: these can be uploaded after the build, and `scripts/prune-assets.ts` removes originals from the build.
  */
 
 import CmsImage from "@acdh-oeaw/cms/astro/components/cms-image.astro";
@@ -28,7 +28,7 @@ const images = import.meta.glob<{ default: ImageMetadata }>(
 );
 
 const entry = await Astro.locals.content.entry("media", id);
-const image = entry != null ? images[`/${entry.data.key}`] : undefined;
+const image = entry != null && Astro.isPrerendered ? images[`/${entry.data.key}`] : undefined;
 ---
 
 {entry == null ? null : image != null ? (
