@@ -1,0 +1,55 @@
+{
+	"title": "Open Science Communities at UC 2025",
+	"tags": [
+		"presented-at"
+	],
+	"publicationDate": "2025-10-20",
+	"date": "2025-10-20",
+	"endDate": "2025-10-20",
+	"location": "Coimbra, Portugal",
+	"image": "lime-survey-1250x0-276236",
+	"bannerImage": "banner-image-cc0510",
+	"summary": "ATRIUM was presented at the Open Science Communities at the University of Coimbra event on 20th October 2025.",
+	"content": {
+		"type": "doc",
+		"content": [
+			{
+				"type": "figure",
+				"attrs": {
+					"image": "lime-survey-1250x0-276236",
+					"alignment": "center"
+				}
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "ATRIUM was presented at the Open Science Communities at the University of Coimbra event on 20th October 2025."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "More information here: "
+					},
+					{
+						"type": "text",
+						"text": "https://www.uc.pt/en/openscience/about/at-uc/open-science-communities-at-uc-2025/",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://www.uc.pt/en/openscience/about/at-uc/open-science-communities-at-uc-2025/"
+								}
+							}
+						]
+					}
+				]
+			}
+		]
+	}
+}

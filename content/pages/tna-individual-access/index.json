@@ -1,0 +1,697 @@
+{
+	"title": "TNA Individual Access",
+	"image": "banner-image-02d4dc",
+	"summary": "TNA Individual Access: design your own resarch stay.",
+	"content": {
+		"type": "doc",
+		"content": [
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 2
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Current Status",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Individual Access: open on a rolling basis.",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " A small number of host organisations are still accepting applications. There is no closing date: applications will remain open until each host has reached its target. All placements must be completed by 31st December 2027, so we recommend contacting a host as soon as possible."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Last updated: 3rd December 2026."
+					}
+				]
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 2
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Applications"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Do you have a research project in mind? Are you interested in learning from a specific host organisation? With the Individual Access travel grants, you can "
+					},
+					{
+						"type": "text",
+						"text": "design your own research",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " stay at international ATRIUM host organisations. Your travel, accommodation and subsistence will be fully funded by the Transnational Access (TNA) scheme."
+					}
+				]
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 3
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "How to apply"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "To apply for an Individual Access TNA, explore the host organizations listed below. If one aligns with your research interests, reach out to them to discuss your project or proposal. Once they confirm their interest, you can apply directly through our "
+					},
+					{
+						"type": "text",
+						"text": "online application form",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://docs.google.com/forms/d/e/1FAIpQLSctI5Dw7VhUmVKQxSj7lPwGWCvEKU3oI5YlRi0Y1MihDKTXGg/viewform"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "For more information on the application process, including eligibility and evaluation criteria, please see the "
+					},
+					{
+						"type": "text",
+						"text": "Application Process page",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://atrium-research.eu/transnational-access-scheme-application-process-indiviudal-access"
+								}
+							},
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "."
+					}
+				]
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 5
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Please Note:"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "It is a requirement that all applicants for Individual Access placements contact their proposed host organisation "
+					},
+					{
+						"type": "text",
+						"text": "before",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " applying. This will allow you to discuss your project and confirm whether the host organisation can provide the necessary support. Thank you."
+					}
+				]
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 2
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Deadlines"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The Individual Access travel grants are organised on a rolling basis, with application collection dates throughout the year. Please find an overview of the collection dates below:"
+					}
+				]
+			},
+			{
+				"type": "bulletList",
+				"content": [
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Call 1 - Collection date: 31st May 2024 (complete)"
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Call 2 - Collection date: 31st December 2024 (complete)"
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Call 3 - Collection date: 31st May 2025 (complete)"
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Call 4 - Collection date: 31st December 2025 (complete)"
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Call 5 - Collection date: 31st May 2026 (complete)"
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Call 6 - Collection date: 30th November 2026 (complete)"
+									}
+								]
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 2
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Host Organisations"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The hosts listed below are currently accepting Individual Access applications. Hosts are removed from this list, and from the application form, once they have reached their target for placements. "
+					},
+					{
+						"type": "text",
+						"text": "List last updated 3 December 2026.",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "bulletList",
+				"content": [
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "APAC – The Cyprus Institute, Andreas Pittas Art Characterization Laboratories,",
+										"marks": [
+											{
+												"type": "link",
+												"attrs": {
+													"href": "entry:pages/andreas-pittas-artcharacterization-laboratories-the-cyprus-institute"
+												}
+											}
+										]
+									},
+									{
+										"type": "text",
+										"text": " Nicosia, Cyprus – "
+									},
+									{
+										"type": "text",
+										"text": "3D documentation",
+										"marks": [
+											{
+												"type": "italic"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Archaeological Information System of The Czech Republic, Institute of Archaeology of the Czech Academy of Sciences,",
+										"marks": [
+											{
+												"type": "link",
+												"attrs": {
+													"href": "https://atrium-research.eu/archaeological-information-system-of-the-czech-republic-institute-of-archaeology-of-the-czech-academy-of-sciences-brno-institute-of-archaeology-of-the-czech-academy-of-sciences-ia"
+												}
+											}
+										]
+									},
+									{
+										"type": "text",
+										"text": " Prague & Brno, Czechia - "
+									},
+									{
+										"type": "text",
+										"text": "data archiving, re-use and interoperability of archaeological data",
+										"marks": [
+											{
+												"type": "italic"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Digital Research Infrastructure for Language Technologies, Arts and Humanities (LINDAT/CLARIAH-CZ), Charles University",
+										"marks": [
+											{
+												"type": "link",
+												"attrs": {
+													"href": "entry:pages/digital-research-infrastructure-for-language-technologies-arts-and-humanities-charles-university-prague-czechia"
+												}
+											}
+										]
+									},
+									{
+										"type": "text",
+										"text": ", Prague, Czechia – "
+									},
+									{
+										"type": "text",
+										"text": "access and experience in language technology tools",
+										"marks": [
+											{
+												"type": "italic"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "GATE, CLARIN UK (The University of Sheffield – USFD)",
+										"marks": [
+											{
+												"type": "link",
+												"attrs": {
+													"href": "entry:pages/gate-clarin-uk-sheffield-united-kingdom"
+												}
+											}
+										]
+									},
+									{
+										"type": "text",
+										"text": ", Sheffield, United Kingdom – "
+									},
+									{
+										"type": "text",
+										"text": "use and adaptation of language technologies",
+										"marks": [
+											{
+												"type": "italic"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Hypermedia Research Group (HRG), University of South Wales",
+										"marks": [
+											{
+												"type": "link",
+												"attrs": {
+													"href": "entry:pages/hrg-uni-south-wales"
+												}
+											}
+										]
+									},
+									{
+										"type": "text",
+										"text": ", Pontypridd, South Wales, UK - "
+									},
+									{
+										"type": "text",
+										"text": "Cultural heritage and the semantic interoperability of archaeological datasets.",
+										"marks": [
+											{
+												"type": "italic"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Polish Literary Bibliography/European Literary Bibliography (IBL–PAN), The Institute of Literary Research of the Polish Academy of Sciences,",
+										"marks": [
+											{
+												"type": "link",
+												"attrs": {
+													"href": "entry:pages/polish-literary-bibliography-european-literary-bibliography-pbl-elb-the-institute-of-literary-research-of-the-polish-academy-of-sciences-poznan-poland"
+												}
+											}
+										]
+									},
+									{
+										"type": "text",
+										"text": " Poznan, Poland – "
+									},
+									{
+										"type": "text",
+										"text": "bibliographic data",
+										"marks": [
+											{
+												"type": "italic"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "UNESCO Chair on Digital Methods for the Humanities and Social Sciences at the Athens University of Economics and Business",
+										"marks": [
+											{
+												"type": "link",
+												"attrs": {
+													"href": "entry:pages/unesco-chair-on-digital-methods-for-the-humanities-and-social-sciences-at-the-athens-university-of-economics-and-business-athens-greece"
+												}
+											}
+										]
+									},
+									{
+										"type": "text",
+										"text": ", Athens, Greece – "
+									},
+									{
+										"type": "text",
+										"text": "digital methods in the humanities, in particular: AI, natural language processing, machine learning, knowledge representation, information extraction and integration, digital curation, graphics and 3D visualisation",
+										"marks": [
+											{
+												"type": "italic"
+											}
+										]
+									}
+								]
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "horizontalRule"
+			},
+			{
+				"type": "grid",
+				"attrs": {
+					"layout": "one-two-columns",
+					"alignment": "stretch",
+					"items": [
+						{
+							"alignment": "stretch",
+							"content": {
+								"type": "doc",
+								"content": [
+									{
+										"type": "figure",
+										"attrs": {
+											"image": "screenshot-2024-10-31-at-08-47-56-81229c",
+											"alignment": "stretch",
+											"caption": {
+												"type": "doc",
+												"content": [
+													{
+														"type": "paragraph",
+														"content": [
+															{
+																"type": "text",
+																"text": "atRium Training School in Brno, 16 – 20.09.24"
+															}
+														]
+													}
+												]
+											}
+										}
+									}
+								]
+							}
+						},
+						{
+							"alignment": "center",
+							"content": {
+								"type": "doc",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Want to know what a TNA placement looks like? Have a read of testimonials from former TNA recipients through the "
+											},
+											{
+												"type": "text",
+												"text": "TNA blog",
+												"marks": [
+													{
+														"type": "link",
+														"attrs": {
+															"href": "entry:pages/blog"
+														}
+													},
+													{
+														"type": "bold"
+													}
+												]
+											},
+											{
+												"type": "text",
+												"text": "."
+											}
+										]
+									},
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Want to apply to a TNA summer school? Find out more "
+											},
+											{
+												"type": "text",
+												"text": "about the summer schools",
+												"marks": [
+													{
+														"type": "link",
+														"attrs": {
+															"href": "entry:pages/tna-summer-schools"
+														}
+													},
+													{
+														"type": "bold"
+													}
+												]
+											},
+											{
+												"type": "text",
+												"text": "."
+											}
+										]
+									}
+								]
+							}
+						}
+					]
+				}
+			},
+			{
+				"type": "linkButton",
+				"attrs": {
+					"label": "Apply Now",
+					"link": [
+						{
+							"id": "section-1",
+							"type": "url",
+							"data": {
+								"href": "https://atrium-research.eu/transnational-access-scheme-application-process-indiviudal-access"
+							}
+						}
+					]
+				}
+			}
+		]
+	}
+}

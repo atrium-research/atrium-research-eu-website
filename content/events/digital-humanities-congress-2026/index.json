@@ -1,0 +1,345 @@
+{
+	"title": "Digital Humanities Congress 2026",
+	"tags": [
+		"presented-at"
+	],
+	"publicationDate": "2026-05-06",
+	"date": "2026-09-02",
+	"endDate": "2026-09-03",
+	"location": "Sheffield, UK",
+	"image": "digital-humanities-congress-2026-cc2603",
+	"bannerImage": "banner-image-3ef284",
+	"summary": "ATRIUM will present a paper 'Enhancing the ARIADNE Portal through European\ncollaboration' at the Digital Humanities Congress in Sheffield.",
+	"content": {
+		"type": "doc",
+		"content": [
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "ATRIUM has the pleasure to present two papers at the Digital Humanities Congress in Sheffield, UK."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Sarah Middle and Émilie Pagé-Perron will present ‘Enhancing the ARIADNE Portal through European collaboration’ and Diana Maynard will present ‘Archaeologists Only Need Small Maps: A Geometric Approach to Geoparsing’."
+					}
+				]
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 2
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "About the Digital Humanities Congress"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The "
+					},
+					{
+						"type": "text",
+						"text": "Digital Humanities Congress",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://www.dhi.ac.uk/congress"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " is a conference held in Sheffield every two years. Its purpose is to promote the sharing of knowledge, ideas and techniques within the digital humanities."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The University of Sheffield’s "
+					},
+					{
+						"type": "text",
+						"text": "Digital Humanities Institute",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " is delighted to announce that its two-day conference will be held in Sheffield on Wednesday 2nd and Thursday 3rd September 2026."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Digital humanities",
+						"marks": [
+							{
+								"type": "italic"
+							},
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " is understood by Sheffield to mean the use of technology within arts, heritage and humanities research as both a method of inquiry and a means of dissemination. As such, proposals related to all disciplines within the arts, humanities and heritage domains are welcome."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The conference will take place at the University’s refurbished conference facility, The Edge."
+					}
+				]
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 2
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Presented Papers"
+					}
+				]
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 3
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Abstract: Enhancing the ARIADNE Portal through European collaboration"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "By Sarah Middle (presenting), Émilie Pagé-Perron (presenting) and Julian Richards (Archaeology Data Service, University of York)"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The ARIADNE RI is a not-for-profit archaeological Research Infrastructure founded in 2022 with more than 30 international member research institutions, including the Archaeology Data Service (UK), the Swedish National Data Service, the Institutes of Archaeology in Czechia (Brno and Prague), the Foundation for Research and Technology – Hellas, and many others. Its main service is the ARIADNE Portal, which has been developed for over a decade, with funding from the European Commission. The Portal is the main hub for discovering archaeological and related datasets provided by partners and now curates metadata for more than 4 million records. Recent enhancements to the Portal have been prompted by our involvement in European infrastructure projects, while also providing further-reaching benefits to the wider user community."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Advancing fronTier Research In the arts and hUManities (ATRIUM) is a European Union- funded project with the objective to bridge Research Infrastructures (DARIAH, ARIADNE, CLARIN, and OPERAS). As part of the research, enhancements to the ARIADNE Portal are implemented to improve the findability of archaeological and other disciplines’ datasets for researchers and a wider public, in particular for citizen science practitioners. The main enhancements pertain to AO-Cat, the ontology that drives the organisation of metadata in the portal, and the Portal’s web interface itself. On the ontological front, the two main changes enabled the cataloguing of data types and the handling of new media. On the Portal side, we have seen the implementation of viewers to augment the comprehension of datasets at a glance, with a particular focus on 3D viewers (3D-Hop and Xeokit). Based on user feedback, additional features and enhancements were implemented to improve search and filtering capabilities."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Applying Reactive Twins to Enhance Monument Information Systems (ARTEMIS) is also funded by the European Union, and seeks to apply digital twins to facilitate conservation, engagement and research. A digital twin is an exact digital replica of a physical object, building or site (for example); in ARTEMIS, the Reactive Heritage Digital Twin (RHDT) takes this concept further by enabling responsive decision-making in real-time, based on sensor measurements. RHDTs are underpinned by data about the physical object, obtained through sources such as reports and scholarly publications, and modelled using the ARTEMIS ontology. Part of this work involves the use of open-source Large Language Models (LLMs) to extract relevant terminology from unstructured texts and semantically model the resulting relationships. We are additionally investigating the capability for entering natural language queries and translating them to SPARQL via an LLM, allowing for more nuanced and specialised searching. As the ARTEMIS database uses the same infrastructure as ARIADNE, these developments are planned for future integration with this more persistent resource, beyond the project’s lifespan."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "In our presentation, we will start by providing some background information on ARIADNE. We will then present our case studies from ATRIUM and ARTEMIS, as well as demonstrating enhancements that are already available. To close, we will reflect on how such developments have facilitated discoverability and improved the user experience in the ARIADNE Portal, before outlining some of our future plans."
+					}
+				]
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 2
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Archaeologists Only Need Small Maps: A Geometric Approach to Geoparsing",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "By Diana Maynard (University of Sheffield)",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Wednesday 15:00 - 16:30"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "In the Digital Humanities, the extraction of geographic data from unstructured text and its conversion to precise geographic coordinates (known as geoparsing) remains a bottleneck for spatial analysis, particularly when dealing with “grey literature” (fieldwork reports, site assessments, and niche journals). Standard geoparsing pipelines, built for global news or social media, often fail when applied to archaeological corpora. These tools typically rely on general-purpose Named Entity Recognition (NER) models (such as spaCy or NameTag) before linking the entity to global gazetteers such as GeoNames. However, these models lack the granular detail required for archaeological research and often fail to recognise historical or micro-local place names. If the NER fails to identify a place name, it can never be linked to a gazetteer and plotted on a map."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "This paper proposes a shift in methodology, grounded in the observation that archaeological reports typically focus on “small maps”: a single site or a cluster of closely related locations. While standard tools struggle with the extreme ambiguity of descriptive local names (e.g., “Church Street” or “Mill Pond”), we argue that the local nature of archaeological discourse provides a geometric constraint that can be leveraged for highly accurate disambiguation."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Our approach “flips” the traditional geoparsing pipeline. Rather than starting with an error-prone NER stage, we use a gazetteer-first approach to ensure high recall. By harvesting all possible candidate locations from relevant georeferenced datasets, including historical gazetteers like Pleiades and the Digital Survey of English Place-Names, as well as GeoNames, we identify every potential spatial mention within a text. To address the resulting drop in precision (where a place name is also a common word or refers to one of a thousand identical UK street names), we implement a dataset-agnostic, geometric disambiguation algorithm using axis-aligned bounding boxes."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "While an exhaustive search of every possible combination of points would theoretically yield the best fit, the combinatorial complexity of documents with even a modest number of locations makes this computationally prohibitive. Instead, we employ an iterative heuristic: an initial selection of candidates is made, followed by successive refinements where each point is checked in turn for a better fit within the bounding box. This process continues until the system settles on a stable set of points for which no better solution can be found. For example, while there are over 1,000 “Church Streets” in the UK, the presence of a single unique anchor point like “Penistone” allows the system to minimise the map area and correctly disambiguate the surrounding local features."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "This methodology is inherently scale-agnostic and global. For example, a sentence describing an army marching “from Alexandria to Memphis, moving South along the Nile to Thebes” contains three highly ambiguous toponyms with counterparts across the globe. By minimising the geographic area of the resulting bounding box, the system naturally prioritises the Egyptian cluster over contemporary outliers in the United States or Greece. In this paper, we present results from experiments using GeoNames, Pleiades, and the Digital Survey of English Place-Names, demonstrating how this iterative geometric approach transforms “hidden” grey literature into structured, mappable Linked Open Data that is interoperable with wider heritage infrastructures. We make our toolkit freely available on GitHub [1] as well as demo versions on GATE Cloud [2]."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Read the full paper: "
+					},
+					{
+						"type": "text",
+						"text": "https://www.dhi.ac.uk/dhc/2026/paper/325",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://www.dhi.ac.uk/dhc/2026/paper/325"
+								}
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "horizontalRule"
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "1. "
+					},
+					{
+						"type": "text",
+						"text": "https://github.com/GateNLP/atrium-geoparsing",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://github.com/GateNLP/atrium-geoparsing"
+								}
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "2. "
+					},
+					{
+						"type": "text",
+						"text": "https://cloud.gate.ac.uk/shopfront#tagged=ATRIUM",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://cloud.gate.ac.uk/shopfront#tagged=ATRIUM"
+								}
+							}
+						]
+					}
+				]
+			}
+		]
+	}
+}

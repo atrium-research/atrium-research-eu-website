@@ -1,0 +1,124 @@
+{
+	"title": "DHNB 2025: Digital Dreams and Practices",
+	"publicationDate": "2025-04-15",
+	"image": "image-e4fad9",
+	"bannerImage": "banner-image-0eaf24",
+	"summary": "ATRIUM had the pleasure to be presented at DHNB 2025 ‘Digital Dreams and Practices’ by Iulianna van der Lek (CLARIN).",
+	"content": {
+		"type": "doc",
+		"content": [
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "ATRIUM had the pleasure to be presented at "
+					},
+					{
+						"type": "text",
+						"text": "The Digital Humanities in the Nordic & Baltic Countries (DHNB2025)",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://dhnb.eu/conferences/dhnb2025/"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " conference, “Digital Dreams and Practices”, held on 5-7 March 2025 at the Estonian National Museum."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The conference brought together approximately 230 DH scholars, computational linguists, and cultural heritage professionals from Estonia, Sweden, Finland, Latvia, Denmark, Norway, and 16 other countries, including Japan. Featuring a vibrant mix of presentations, workshops, and panel discussions, key themes of the conference included (1) integration of computational techniques and humanities, (2) the transition of DH research into societal practice, and (3) the practical applications of AI in the humanities. "
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "CLARIN ERIC",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://www.clarin.eu/content/about-clarin"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": ", one of the consortium partners in ATRIUM, participated in the conference with two presentations related to training and upskilling needs in the age of AI. Iulianna van der Lek, Training and Education Officer at CLARIN, also took the opportunity to promote the ATRIUM project at the CLARIN booth. "
+					}
+				]
+			},
+			{
+				"type": "grid",
+				"attrs": {
+					"layout": "two-columns",
+					"alignment": "stretch",
+					"items": [
+						{
+							"alignment": "stretch",
+							"content": {
+								"type": "doc",
+								"content": [
+									{
+										"type": "figure",
+										"attrs": {
+											"image": "tartu-27c992",
+											"alignment": "stretch"
+										}
+									}
+								]
+							}
+						},
+						{
+							"alignment": "stretch",
+							"content": {
+								"type": "doc",
+								"content": [
+									{
+										"type": "figure",
+										"attrs": {
+											"image": "img-3664-95be6f",
+											"alignment": "stretch"
+										}
+									}
+								]
+							}
+						}
+					]
+				}
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The event underscored the growing importance of digital methods and research infrastructures in addressing complex cultural and historical questions and reinforced the role of regional collaboration in advancing digital humanities research."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The next DHNB conference in 2026 will be organised by the Centre for Digital Textual Heritage and Centre for Humanities Computing at Aarhus University."
+					}
+				]
+			}
+		]
+	}
+}

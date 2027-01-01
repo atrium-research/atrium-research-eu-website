@@ -1,0 +1,193 @@
+{
+	"title": "Horizon Europe Programme Committee",
+	"tags": [
+		"presented-at"
+	],
+	"publicationDate": "2026-06-16",
+	"date": "2026-07-09",
+	"endDate": "2026-07-09",
+	"location": "Brussels, Belgium",
+	"image": "horizon-europe-programme-committee-72d899",
+	"bannerImage": "banner-image-3ef284",
+	"summary": "ATRIUM has been Invited to present at Horizon Europe Programme Committee 2026.",
+	"content": {
+		"type": "doc",
+		"content": [
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "We are delighted to share that ATRIUM was invited by the European Commission to present at the 26th meeting of the Horizon Europe Programme Committee, which took place on 9th July 2026 in Brussels."
+					}
+				]
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 2
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Who Needs the Humanities in the Age of AI? Integrating the Humanities into Europe’s Research and Innovation Landscape"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "ATRIUM’s Project Manager, Megan Black, addressed the committee of EU policymakers and national delegates with a presentation titled "
+					},
+					{
+						"type": "text",
+						"text": "Who Needs the Humanities in the Age of AI?",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " "
+					},
+					{
+						"type": "text",
+						"text": "Integrating the Humanities into Europe’s Research and Innovation Landscape",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": ". The presentation was prepared by ATRIUM’s Principal Investigator, Toma Tasovac, who could not attend due to medical reasons."
+					}
+				]
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 2
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Digital humanities as a bridge",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "ATRIUM made the case for why humanities research infrastructure deserves a central place in Europe’s research and innovation agenda. A central argument of the presentation was a reframing of how we think about the humanities and integration. Rather than asking how the humanities might be brought into interdisciplinary research, ATRIUM argued that the humanities are already interdisciplinary by design – working across texts, images, archives, sound, objects and computational methods as a matter of course. The real question is whether our funding systems, infrastructures and assessment models recognise and support this at the scale Europe needs."
+					}
+				]
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 2
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "ATRIUM: integration at European scale",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "ATRIUM serves as a concrete model for what integration at infrastructure level looks like. Bringing together 30 partners from 12 countries and four major European research infrastructures – DARIAH, ARIADNE, CLARIN and OPERAS – ATRIUM works to make humanities research more findable, reusable, reproducible, equitable and visible. Through interoperable metadata, linked archives and reusable workflows, it addresses a fundamental challenge: that a historian studying twentieth-century migration, for instance, may need to draw on digitised newspapers, passenger lists, oral histories and census data – each held in different repositories, using different vocabularies, languages and access rules."
+					}
+				]
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 2
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Why AI makes this urgent",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "AI makes this work more urgent, not less. Building responsible, human-centric AI requires curated cultural data, rights clarity, multilingual resources and interpretive judgement – areas where humanities research infrastructures have deep expertise. The humanities are not a decorative afterthought to the AI agenda; they provide the knowledge needed to ask what data means, whose voices are represented, and what has been excluded."
+					}
+				]
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 2
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Three policy asks for funders",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The presentation closed with three concrete policy asks for European funders: to continue supporting curiosity-driven humanities research as foundational research; to recognise reusable workflows, data and training as legitimate research outputs, in line with CoARA and DORA; and to invest in the human capacity – data stewards, curators, trainers, rights experts – without which open science remains an aspiration rather than a daily reality. Being invited to present at the Programme Committee is a meaningful recognition of the work our community has been doing, and a welcome opportunity to bring the voice of humanities research infrastructure into a policy-level conversation about the future of European science."
+					}
+				]
+			},
+			{
+				"type": "linkButton",
+				"attrs": {
+					"label": "View the Presentation",
+					"link": [
+						{
+							"id": "section-1",
+							"type": "url",
+							"data": {
+								"href": "https://zenodo.org/records/21469103"
+							}
+						}
+					]
+				}
+			}
+		]
+	}
+}

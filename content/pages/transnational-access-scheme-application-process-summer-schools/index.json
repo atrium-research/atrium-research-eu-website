@@ -1,0 +1,944 @@
+{
+	"title": "Transnational Access Scheme Application Process – Summer Schools",
+	"image": "image-7b4052",
+	"summary": "Transnational Access Scheme Application Process",
+	"content": {
+		"type": "doc",
+		"content": [
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 2
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Eligibility criteria"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "To be eligible for sponsorship, researchers must:"
+					}
+				]
+			},
+			{
+				"type": "bulletList",
+				"content": [
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Work, study, or research in one of the EU Member States or Associated States."
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Apply to a host organisation that is "
+									},
+									{
+										"type": "text",
+										"text": "NOT",
+										"marks": [
+											{
+												"type": "bold"
+											}
+										]
+									},
+									{
+										"type": "text",
+										"text": " within the country that you currently reside."
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "NOT",
+										"marks": [
+											{
+												"type": "bold"
+											}
+										]
+									},
+									{
+										"type": "text",
+										"text": " be involved in the ATRIUM project or be part of the same group/department participating in the project."
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Submit an application through the "
+									},
+									{
+										"type": "text",
+										"text": "online form",
+										"marks": [
+											{
+												"type": "link",
+												"attrs": {
+													"href": "https://docs.google.com/forms/d/e/1FAIpQLSctI5Dw7VhUmVKQxSj7lPwGWCvEKU3oI5YlRi0Y1MihDKTXGg/viewform"
+												}
+											}
+										]
+									},
+									{
+										"type": "text",
+										"text": "."
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Agree to provide feedback on the summer school after your visit (see below)."
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Provide ATRIUM with the details of the dissemination of outputs resulting from the TNA scheme."
+									}
+								]
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Where appropriate, publications and other outputs resulting from this research period should include the following acknowledgement: “The research leading to these results has received funding from the European Commission HORIZON Research and Innovation Actions under grant agreement GAP-101132163 — ATRIUM —",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " HORIZON-INFRA-2023-SERV-01-02"
+					},
+					{
+						"type": "text",
+						"text": "”",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "horizontalRule"
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 2
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Evaluation criteria"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "After applications are submitted and reviewed by host organisations for eligibility they will be assessed by the TNA Program Committee. The Committee consists of international experts in arts and humanities research and includes members of ATRIUM organisations and independent experts outside the project."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Applications will be assessed and ranked on the basis of the following criteria:"
+					}
+				]
+			},
+			{
+				"type": "bulletList",
+				"content": [
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "quality of fit between the applicant and the proposed host."
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "impact on the applicant’s research to their home institution or community."
+									}
+								]
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "On request, unsuccessful applicants wishing to re-apply may receive feedback on their application."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Applicants will be informed of the outcome of their application within six months of the submission of their application via the online form."
+					}
+				]
+			},
+			{
+				"type": "horizontalRule"
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 2
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Conflict of Interest"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "ATRIUM will take all measures to ensure impartial and objective implementation of the TNA scheme and reduce the prospect that the application process is compromised for reasons involving economic interest, political or national affinity, family or emotional ties or any other shared interest (‘conflict of interests’). Any potential Program Committee members who feel they have a conflict of interest will be asked to recuse themselves from the selection process. In cases where applicants would receive the same weighted score, scholars from regions and communities with less training and education opportunities will be given preference."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The ATRIUM project will provide equal opportunities with regards to Transnational Access. While the selection process will be based solely on the scientific merit, we will collect demographic information for applicants for each call and, if required, adjust the target audience to address imbalances in gender, geographical location or the participation of early career researchers."
+					}
+				]
+			},
+			{
+				"type": "horizontalRule"
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 2
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Information Required"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The application form will ask you to submit the following information:"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Applicant Details:",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "bulletList",
+				"content": [
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Name"
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Date of Birth"
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Gender"
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Nationality/Nationalities"
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Short Biography (Please provide details of your academic qualifications and experience in archaeological research – 1000 characters maximum)."
+									}
+								]
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Current organisation:",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "bulletList",
+				"content": [
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Name"
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Location"
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Position"
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Are you an early career researcher? (A PhD student or a researcher with fewer than seven years, full time equivalent, experience since completing a PhD)."
+									}
+								]
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "TNA Placement:",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "bulletList",
+				"content": [
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Type of Transnational Access Scheme applied for (Individual Access or Summer School Access)"
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Name of Summer School (Location and date of Summer School to which you are applying for)"
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Supporting Statement (Outline the reasons why you would find the training beneficial and how you could apply these lessons to your own organisation and research – 2500 characters maximum)."
+									}
+								]
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "All information collected via the online application form is subject to the General Data Protection Regulations (GDPR) and can be removed from our database at any time. Further information is provided in the online form. If you have any questions please contact us by emailing "
+					},
+					{
+						"type": "text",
+						"text": "tna@atrium-research.eu",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "mailto:tna@atrium-research.eu"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Please follow "
+					},
+					{
+						"type": "text",
+						"text": "this link",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://docs.google.com/forms/d/e/1FAIpQLSctI5Dw7VhUmVKQxSj7lPwGWCvEKU3oI5YlRi0Y1MihDKTXGg/viewform"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " to submit your application to the scheme."
+					}
+				]
+			},
+			{
+				"type": "horizontalRule"
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 2
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "User Feedback"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Feedback from the TNA user group is essential for improving our training programme and documenting the importance of the ATRIUM project to the European Commission. All successful participants are required to complete a survey about the application process and visit the host organisation. A link to this survey form will be sent after your visit is complete."
+					}
+				]
+			},
+			{
+				"type": "horizontalRule"
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 2
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Report"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Successful applicants will be required to submit a report about their placement. Please note that a completed report is required from participants before any expenses will be reimbursed."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The report can take any format that the participants wishes as long as it details the following information:"
+					}
+				]
+			},
+			{
+				"type": "bulletList",
+				"content": [
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Some biographical information about who they are (e.g. research area, affiliation, career stage)"
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Some details of the host institution that they visited, including the duration of stay, type of work undertaken and how the TNA supported their research."
+									}
+								]
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "horizontalRule"
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 2
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Sharing Application Details with the European Commission"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Please note that if your application is successful some of your application data will be collected for reporting purposes by the Funding Body of the European Commission. This data request is a standard requirement to ensure compliance with reporting obligations and to facilitate the funder’s impact assessment. The following data will be posted on the secure EU Funding and Tenders Portal, which is visible only to the Funder and Project Consortium: First name, last name, gender, nationality, country of residence, employing organisation name, legal status of organisation."
+					}
+				]
+			},
+			{
+				"type": "horizontalRule"
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 2
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Frequently Asked Questions"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Q. Can I apply to visit an organisation in the country in which I currently work/study?",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "hardBreak"
+					},
+					{
+						"type": "text",
+						"text": "A. No. Only applications that are made to organisations that are outside of the country that you currently work/study will be considered."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Q. Should I contact my proposed host organisation ahead of my application?",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "hardBreak"
+					},
+					{
+						"type": "text",
+						"text": "A. If you are applying for a place at a Summer School it is not necessary to contact your host organisation in advance."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Q. What does the grant cover and what is its value?",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "hardBreak"
+					},
+					{
+						"type": "text",
+						"text": "A: The grants will cover travel, accommodation, and subsistence expenses as deemed necessary for each specific location. Each hosting organisation has been allocated a budget for providing transnational access grants. Therefore, we recommend that applicants reach out to prospective hosting organizations beforehand to determine the extent of funding available."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Q. Where do I submit my application?",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "hardBreak"
+					},
+					{
+						"type": "text",
+						"text": "A. You must use the online application form to apply for the TNA scheme."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Q. What expenses can be incurred as part of my successful TNA application?",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "hardBreak"
+					},
+					{
+						"type": "text",
+						"text": "A. All travel and accommodation expenses incurred through your placement can be claimed back via your host organisation."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Q. Can I apply if I am not a European citizen?",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "hardBreak"
+					},
+					{
+						"type": "text",
+						"text": "A. Yes, however, you must currently work or study in an organisation that is located in an EU Member State or Associated State. A full list of participation countries can be downloaded from the European Commission website."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Q. In regards to the reliability criteria, what is considered as being involved in the ATRIUM project or being part of the same group/department participating in the project?",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "A. This statement regards any individual who has any role in the ATRIUM project (either past or present), or is part of an organisation that is affiliated with the ATRIUM project. For a full list please see the"
+					},
+					{
+						"type": "text",
+						"text": " ATRIUM partners",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://atrium-research.eu/partners/"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " page. If you are affiliated with an ATRIUM partner but are working in a different department, you may still be eligible to apply. If you are unsure whether you fall into this category please contact the TNA scheme organisers by emailing "
+					},
+					{
+						"type": "text",
+						"text": "tna@atrium-research.eu",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "mailto:tna@atrium-research.eu"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " providing as much information about your position as possible."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Q. I have a question that you have not addressed. Who should I contact?",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "hardBreak"
+					},
+					{
+						"type": "text",
+						"text": "A. Please contact the TNA scheme organisers by emailing "
+					},
+					{
+						"type": "text",
+						"text": "tna@atrium-research.eu",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "mailto:tna@atrium-research.eu"
+								}
+							}
+						]
+					}
+				]
+			}
+		]
+	}
+}

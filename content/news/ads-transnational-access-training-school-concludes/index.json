@@ -1,0 +1,153 @@
+{
+	"title": "ADS Transnational Access Training School Concludes in York",
+	"publicationDate": "2026-11-03",
+	"image": "ads-transnational-access-training-school-b085c9",
+	"bannerImage": "banner-image-0eaf24",
+	"summary": "The Archaeology Data Service (ADS) hosted a five-day Transnational Access training school on Linked Open Data and Semantic Mapping, held at the Guildhall in York, October 12 – 16, 2026.",
+	"content": {
+		"type": "doc",
+		"content": [
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The "
+					},
+					{
+						"type": "text",
+						"text": "Archaeology Data Service (ADS)",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://archaeologydataservice.ac.uk/"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " hosted a five-day Transnational Access training school on Linked Open Data and Semantic Mapping, held at the Guildhall in York, October 12 – 16, 2026."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "9 participants took part in the week-long programme, which gave them the understanding and practical skills needed to map archaeological and heritage data semantically and to publish it to the ARIADNE portal."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The "
+					},
+					{
+						"type": "text",
+						"text": "ARIADNE portal",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://portal.ariadne-infrastructure.eu/"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " is a central point of access to digital archives and online resources related to archaeology and heritage from throughout Europe. By mapping their data to shared semantic standards, researchers and data holders can make their datasets more discoverable and more easily connected with related resources across the continent. The training school focused on how to carry out this mapping and how to aggregate the resulting data into the portal."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The programme also benefited from the expertise and teaching of "
+					},
+					{
+						"type": "text",
+						"text": "Maria Theodoridou",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://www.ics.forth.gr/isl/person/theodoridou/maria"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": ", Research and Development Engineer at the Foundation for Research and Technology – Hellas, Institute of Computer Science (FORTH-ICS), working in the Information Systems Laboratory and the Centre for Cultural Informatics (CCI). We are grateful to Maria for sharing her knowledge with the group."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The training school has already supported collaboration with new audiences, and we hope that some of the participants’ datasets will go on to be aggregated into the ARIADNE portal, helping to broaden the range of archaeological and heritage resources available through the infrastructure."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "For more information about the training school, including the programme and materials, please visit the "
+					},
+					{
+						"type": "text",
+						"text": "training school website",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://nickyjgarland.github.io/tna-training-school-2026/"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "."
+					}
+				]
+			},
+			{
+				"type": "figure",
+				"attrs": {
+					"image": "pxl-20261014-151025300-2-8ea6a1",
+					"alignment": "center"
+				}
+			},
+			{
+				"type": "figure",
+				"attrs": {
+					"image": "img-0457-2-eae447",
+					"alignment": "center"
+				}
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Photo credits: ADS team"
+					}
+				]
+			}
+		]
+	}
+}

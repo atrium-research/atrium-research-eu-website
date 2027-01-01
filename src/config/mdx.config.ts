@@ -22,7 +22,6 @@ export async function createMdxConfig(locale: Locale): Promise<MdxProcessorOptio
 	const { t } = await createI18n(locale);
 
 	const config: MdxProcessorOptions = {
-		/** Keystatic will always save assets to the public folder. */
 		baseUrl: pathToFileURL(join(process.cwd(), "public")),
 		elementAttributeNameCase: "html",
 		jsxImportSource: "astro",

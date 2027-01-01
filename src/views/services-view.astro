@@ -1,0 +1,76 @@
+---
+import { assert } from "@acdh-oeaw/lib";
+import { Icon } from "astro-icon/components";
+
+import RichContent from "@/components/content/rich-content.astro";
+import MainContent from "@/components/main-content.astro";
+import MediaImage from "@/components/media-image.astro";
+import PageSection from "@/components/page-section.astro";
+import PageTitle from "@/components/page-title.astro";
+import { defaultLocale as locale } from "@/config/i18n.config";
+import PageLayout from "@/layouts/page-layout.astro";
+import { compileMdx } from "@/lib/compile-mdx";
+import { createSshOpenMarketplaceItemUrl, getSshOpenMarketplaceToolsServices } from "@/lib/sshoc";
+
+const page = await Astro.locals.content.entry("pages", "services");
+assert(page, "Missing page `services`.");
+
+const { content, image, title } = page.data;
+const documentTitle = title;
+
+const { items, total } = await getSshOpenMarketplaceToolsServices();
+---
+
+<PageLayout locale={locale} title={documentTitle}>
+	<MainContent>
+		<div class="relative h-56">
+			<MediaImage
+				alt=""
+				class="absolute inset-0 size-full object-cover"
+				loading="eager"
+				id={image}
+			/>
+		</div>
+		<PageSection class="my-4 md:my-12">
+			<PageTitle>{title}</PageTitle>
+			<div class="prose">
+				<RichContent value={content} />
+			</div>
+			<div class="grid gap-y-12">
+				<h2 class="text-2xl font-semibold text-red-clay">{total} software & services</h2>
+				<ul class="grid gap-y-12" role="list">
+					{items.map(async (item) => {
+						const { default: Content } = await compileMdx(item.description, locale);
+
+						return (
+							<li>
+								<details class="group" name="services">
+									<summary class="flex cursor-pointer items-center justify-between gap-x-8">
+										<h3 class="text-xl font-semibold text-red-clay underline underline-offset-2 hover:no-underline">
+											{item.label}
+										</h3>
+										<Icon
+											class="size-5 shrink-0 text-red-clay group-open:rotate-90"
+											name="lucide:chevron-right"
+										/>
+									</summary>
+									<div class="prose mt-6">
+										<Content />
+										<a
+											class="hover:no-underline"
+											href={String(
+												createSshOpenMarketplaceItemUrl(item.category, item.persistentId),
+											)}
+										>
+											More info
+										</a>
+									</div>
+								</details>
+							</li>
+						);
+					})}
+				</ul>
+			</div>
+		</PageSection>
+	</MainContent>
+</PageLayout>

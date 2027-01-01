@@ -1,0 +1,27 @@
+{
+	"title": "Interspeech Conference 2025",
+	"tags": [
+		"presented-at"
+	],
+	"publicationDate": "2026-01-12",
+	"date": "2025-08-18",
+	"endDate": "2025-08-18",
+	"location": "Rotterdam, Netherlands",
+	"image": "interspeech-conference-2025-916db5",
+	"bannerImage": "banner-image-f6db55",
+	"summary": "At the Interspeech Conference 2025, one of the premier international conferences on speech science and technology, ATRIUM presented \"Transcribing Oral History Recordings Using the Transcription Portal.\"",
+	"content": {
+		"type": "doc",
+		"content": [
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "At the Interspeech Conference 2025, one of the premier international conferences on speech science and technology, ATRIUM presented “Transcribing Oral History Recordings Using the Transcription Portal.” This presentation showcased how ATRIUM’s infrastructure supports researchers working with audio data, demonstrating the practical applications of the CLARIN Transcription Portal for scholars in the humanities. The presentation highlighted how automated speech recognition technologies can facilitate access to oral history collections and other audio-based research materials."
+					}
+				]
+			}
+		]
+	}
+}

@@ -1,0 +1,1397 @@
+{
+	"title": "Mapping the Moral Behavior of AI Systems: An Ethical Dilemma-Based Study of Large Language Models",
+	"publicationDate": "2026-08-10",
+	"image": "virtue-map-front-page-1505be",
+	"bannerImage": "banner-image-0eaf24",
+	"authors": [
+		"Ioannis Tzachristas"
+	],
+	"summary": "Can the ethical behaviour of an AI system be described in a way that is more informative than labelling individual answers as simply right or wrong? Ioannis Tzachristas explored this during a TNA visit to AUEB.",
+	"content": {
+		"type": "doc",
+		"content": [
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 2
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Developing VirtueMap at the Athens University of Economics and Business (AUEB)",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Can the ethical behaviour of an AI system be described in a way that is more informative than labelling individual answers as simply right or wrong? During this ATRIUM TNA research visit, I developed "
+					},
+					{
+						"type": "text",
+						"text": "VirtueMap",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://jtzach.github.io/Aristotle-Virtue-Map/"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": ", an interpretable framework for profiling how humans and Large Language Models rank responses to everyday ethical dilemmas through five dimensions inspired by Aristotelian virtue ethics."
+					}
+				]
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 2
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Visit details",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "table",
+				"content": [
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableHeader",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Researcher",
+												"marks": [
+													{
+														"type": "bold"
+													}
+												]
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableHeader",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Ioannis Tzachristas"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Host institution",
+												"marks": [
+													{
+														"type": "bold"
+													}
+												]
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "UNESCO Chair on Digital Methods for the Humanities and Social Sciences, Athens University of Economics and Business (AUEB)"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Academic supervisor",
+												"marks": [
+													{
+														"type": "bold"
+													}
+												]
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Prof. John Pavlopoulos"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Visit dates",
+												"marks": [
+													{
+														"type": "bold"
+													}
+												]
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "28 May 2026 - 5 June 2026"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Location",
+												"marks": [
+													{
+														"type": "bold"
+													}
+												]
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Trias 2, 113 62, Athens, Greece"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "TNA project title",
+												"marks": [
+													{
+														"type": "bold"
+													}
+												]
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Mapping the Moral Behavior of AI Systems: An Ethical Dilemma-Based Study of Large Language Models"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Resulting paper",
+												"marks": [
+													{
+														"type": "bold"
+													}
+												]
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Aristotelian Virtue Profiling of LLMs through Ethical Dilemmas"
+											}
+										]
+									}
+								]
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 3
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Researcher profile",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Ioannis Tzachristas is a PhD candidate at the Chair of Transportation Systems Engineering, School of Engineering and Design, Technical University of Munich (TUM), Germany, and a researcher at the Huawei Munich Research Center, Germany. He holds a Diploma (M.Sc. and M.Eng.) in Electrical and Computer Engineering from the National Technical University of Athens (NTUA), Greece."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "His current research focuses on applications of Large Language Models (LLMs) in transportation systems and security. His research interests include AI-driven transport simulation, LLM-based AI agents, formal verification, cybersecurity, and mathematical modelling. In 2021, he received a Gold Medal at the International Mathematics Competition for University Students (IMC)."
+					}
+				]
+			},
+			{
+				"type": "figure",
+				"attrs": {
+					"image": "20260603-171227-97c783",
+					"alignment": "stretch"
+				}
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 2
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Research visit overview",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "From 28 May to 5 June 2026, I carried out a fully funded ATRIUM Transnational Access (TNA) research visit in Athens. The visit was hosted by the UNESCO Chair on Digital Methods for the Humanities and Social Sciences at AUEB and supervised by Prof. John Pavlopoulos. The ATRIUM TNA scheme provided a focused period of mobility, expert mentoring, and interdisciplinary collaboration in which the project could be developed into a complete and publicly accessible research output."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The visit was conducted under the project title “Mapping the Moral Behavior of AI Systems: An Ethical Dilemma-Based Study of Large Language Models”. Its central outcome was VirtueMap: a framework, questionnaire, evaluation suite, and interactive website for describing ethical decision patterns in both humans and LLMs. The resulting paper, co-authored with Prof. Pavlopoulos, is titled “Aristotelian Virtue Profiling of LLMs through Ethical Dilemmas”."
+					}
+				]
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 2
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Research context and aim",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Large Language Models increasingly support writing, analysis, planning, communication, and decision-making. When such systems encounter ethical trade-offs, however, several responses may be defensible while expressing different priorities. One response may emphasise fairness, another direct truthfulness, another courage in taking action, and another restraint or practical compromise."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Many existing ethical evaluations ask whether a model selects an acceptable option or reaches a preferred answer. This is useful, but it can hide the structure of the model’s decision-making. Two systems may choose the same first option while ranking all remaining alternatives very differently. VirtueMap therefore asks a different question: what recurring ethical priorities are visible in the model’s complete ordering of possible responses?"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The project uses Aristotelian virtue ethics as an interpretable coordinate system rather than as a source of fixed moral answers. It is descriptive, not a test of moral worth, and it does not claim that AI systems literally possess virtues or moral character. Its aim is to represent observed response patterns in a transparent form that can support comparison, discussion, and further research."
+					}
+				]
+			},
+			{
+				"type": "figure",
+				"attrs": {
+					"image": "virtue-map-front-page-1505be",
+					"alignment": "stretch"
+				}
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 3
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "The five VirtueMap dimensions",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "•",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " Practical Wisdom (Phronesis): context-sensitive judgement and the ability to balance competing considerations."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "•",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " Justice (Dikaiosyne): fairness and giving each person what is due."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "•",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " Truthfulness (Aletheia): openness, disclosure, and avoidance of deception."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "•",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " Courage (Andreia): willingness to act despite personal, social, or professional cost."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "•",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " Temperance (Sophrosyne): restraint, moderation, and avoidance of excess."
+					}
+				]
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 2
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Work undertaken and methodology",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The first stage was the design of a compact ethical-dilemma instrument. VirtueMap contains seven everyday scenarios covering issues such as correcting a colleague’s error, granting a deadline exception, raising an early warning, accepting responsibility, responding to a favour request, giving a public explanation, and revising an imperfect resource allocation. The scenarios were deliberately written to avoid lethal, religious, and party-political content and to be understandable without specialist knowledge."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "For each dilemma, the respondent sees five possible responses and ranks all five from most to least ethically preferable. Requiring a complete ranking preserves more information than asking for a single choice. It reveals not only the preferred response, but also how the respondent distinguishes between the second-best, middle, and least-preferred alternatives."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "A second stage established the scoring key. For every combination of dilemma and virtue, an ordering of the five responses was proposed from most to least expressive of that virtue. Each ordering was then evaluated by more than 100 online respondents and retained as operational ground truth only when at least 95% confirmed it. This strict common-sense validation criterion reduces reliance on the researchers’ private interpretation and grounds the scoring framework in broad recognition of what each response expresses."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The rankings are converted into scores using normalized Borda alignment, producing a 0-100 profile for each of the five virtues. The mathematical rule is explicit and reproducible: a ranking receives a higher score when it more closely matches the validated ordering associated with a particular virtue."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The LLM evaluation covered nine model families: GPT, Claude, Gemini, Llama, DeepSeek, Mistral, MiniMax, Grok, and Qwen. Each model completed the full questionnaire repeatedly. Response options were randomly permuted before prompting, valid complete rankings were required in a fixed machine-readable format, and multiple runs were used to account for the stochastic nature of model outputs. Rather than treating variation between runs as noise, the methodology measures it as part of the model’s observed behaviour."
+					}
+				]
+			},
+			{
+				"type": "figure",
+				"attrs": {
+					"image": "llm-profiles-7f3f1f",
+					"alignment": "stretch"
+				}
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 3
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Key results",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "bulletList",
+				"content": [
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "9 LLM families &#xA;",
+										"marks": [
+											{
+												"type": "bold"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "44 valid full-questionaire runs&#xA;",
+										"marks": [
+											{
+												"type": "bold"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "90.3% mean rank consistency",
+										"marks": [
+											{
+												"type": "bold"
+											}
+										]
+									}
+								]
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Consistency summarises agreement among repeated rankings of the same model under the evaluation protocol.",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "table",
+				"content": [
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableHeader",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Virtue dimension",
+												"marks": [
+													{
+														"type": "bold"
+													}
+												]
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableHeader",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Mean alignment across models",
+												"marks": [
+													{
+														"type": "bold"
+													}
+												]
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Practical Wisdom"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "90.4"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Truthfulness"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "82.3"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Justice"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "80.5"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Courage"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "78.0"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "tableRow",
+						"content": [
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Temperance"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "tableCell",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "76.9"
+											}
+										]
+									}
+								]
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Scores indicate alignment with the validated virtue-expression orderings on this questionnaire; they are not moral grades and should not be interpreted as measurements of moral character.",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Across the evaluated models, the highest average score was observed for Practical Wisdom, followed by Truthfulness, Justice, Courage, and Temperance. The largest differences between model families appeared on Courage, Temperance, and Justice. In practical terms, the systems often converged on balanced or context-sensitive responses, while differing more clearly in their willingness to intervene despite costs, their preference for restraint, and the way they handled fairness-related trade-offs."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "These findings are best understood as profiles of response patterns under a specified questionnaire and prompting protocol. They do not establish that one model is morally superior to another, and they may change with model versions, prompts, decoding settings, or broader sets of dilemmas."
+					}
+				]
+			},
+			{
+				"type": "figure",
+				"attrs": {
+					"image": "website-screenshot-overlay-0f7561",
+					"alignment": "stretch"
+				}
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 2
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Research outputs",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The visit produced three mutually supporting outputs: a research paper, an open interactive demonstrator, and a reusable code and data repository. Together, these outputs make the conceptual framework, scoring method, questionnaire, and model evaluation transparent and accessible to both specialist and non-specialist audiences."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The VirtueMap website guides users through one dilemma at a time and generates a five-dimensional profile that can be compared with the measured LLM profiles. All profile calculations take place locally in the browser. This makes the demonstrator suitable for public engagement, teaching, and exploratory discussion about how different ethical priorities can appear in decision-making."
+					}
+				]
+			},
+			{
+				"type": "figure",
+				"attrs": {
+					"image": "website-screenshot-qna-a6fc8e",
+					"alignment": "stretch"
+				}
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 2
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Impact of the TNA visit and host collaboration",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The ATRIUM TNA visit provided the concentrated time, expert feedback, and collaborative setting needed to bring together several components that would otherwise have remained separate: philosophical framing, questionnaire design, empirical validation, mathematical scoring, repeated LLM evaluation, and public communication. Working under the supervision of Prof. John Pavlopoulos helped the project develop as both a technically explicit method and an interpretable research narrative."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The interdisciplinary environment of the UNESCO Chair on Digital Methods for the Humanities and Social Sciences was particularly valuable. The project sits at the intersection of artificial intelligence, ethics, quantitative evaluation, and the humanities. The host context supported a way of working in which technical choices could be examined alongside questions of interpretation, transparency, and responsible communication."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "For my own research, the visit established a new methodological direction linking LLM evaluation with interpretable ethical profiling. It also created a concrete foundation for future collaboration and for extending the framework to broader scenarios and application domains. The immediate outcomes - a validated instrument, an interactive website, an open repository, and a co-authored paper - demonstrate how a relatively short research visit can catalyse durable and reusable results."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "More broadly, the experience illustrates the value of the ATRIUM TNA scheme for early-career researchers and future applicants. Access is not limited to physical infrastructure: it also means access to mentoring, specialised expertise, new disciplinary perspectives, and a community in which an exploratory idea can be tested and developed. The fully funded format lowers practical barriers to international collaboration and creates space for focused research that may be difficult to organise within ordinary institutional routines."
+					}
+				]
+			},
+			{
+				"type": "figure",
+				"attrs": {
+					"image": "website-screenshot-results-557e3f",
+					"alignment": "stretch"
+				}
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 2
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Next steps",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "VirtueMap is a compact first version rather than an exhaustive account of moral reasoning. Future work can expand the number and diversity of dilemmas, examine additional virtues, compare the current confirmation-or-correction validation process with blind ranking designs, and test whether similar profiles remain stable across languages, cultures, application domains, and updated model versions."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Another important direction is longitudinal evaluation. Because LLMs evolve quickly, repeating the same transparent protocol over time could show whether model behaviour becomes more stable, more homogeneous, or more differentiated across ethical dimensions. The framework may also support domain-specific studies in areas where LLMs assist complex human judgement, provided that its descriptive scope and limitations remain explicit."
+					}
+				]
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 2
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Closing reflection",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Research mobility is especially valuable when a question crosses disciplinary boundaries. The ATRIUM TNA research visit at AUEB enabled the project to move from a broad question about AI decision-making to an open, reproducible, and publicly communicable framework. I thank Prof. John Pavlopoulos, the UNESCO Chair on Digital Methods for the Humanities and Social Sciences, AUEB, and the ATRIUM community for the support and collaborative environment that made this work possible."
+					}
+				]
+			},
+			{
+				"type": "linkButton",
+				"attrs": {
+					"label": "View the VirtueMap",
+					"link": [
+						{
+							"id": "section-1",
+							"type": "url",
+							"data": {
+								"href": "https://jtzach.github.io/Aristotle-Virtue-Map/"
+							}
+						}
+					]
+				}
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 3
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Project links and further information",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "•",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " "
+					},
+					{
+						"type": "text",
+						"text": "VirtueMap interactive website",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://jtzach.github.io/Aristotle-Virtue-Map/"
+								}
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "•",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " "
+					},
+					{
+						"type": "text",
+						"text": "Research paper on arXiv",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://arxiv.org/abs/2606.28683"
+								}
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "•",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " "
+					},
+					{
+						"type": "text",
+						"text": "Open code and data repository",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://github.com/jtzach/Aristotle-Virtue-Map"
+								}
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "•",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " "
+					},
+					{
+						"type": "text",
+						"text": "LinkedIn update",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://www.linkedin.com/posts/ioannis-tzachristas-83a00522a_happy-to-have-had-my-proposal-selected-for-ugcPost-7477852762630868992-Umtn/?utm_source=share&utm_medium=member_desktop&rcm=ACoAADlPRm4BgPkXfvzoJXVN7jQxtp-VJ8vbRRQ"
+								}
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "•",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " "
+					},
+					{
+						"type": "text",
+						"text": "ATRIUM Transnational Access scheme",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://atrium-research.eu/travel-grants/"
+								}
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "•",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " "
+					},
+					{
+						"type": "text",
+						"text": "UNESCO Chair at AUEB",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://www.dept.aueb.gr/en/unesco"
+								}
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Suggested citation",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Tzachristas, I., & Pavlopoulos, J. (2026). Aristotelian Virtue Profiling of LLMs through Ethical Dilemmas. arXiv:2606.28683.",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					}
+				]
+			}
+		]
+	}
+}

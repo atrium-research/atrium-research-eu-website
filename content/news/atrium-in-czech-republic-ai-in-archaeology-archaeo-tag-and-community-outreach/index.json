@@ -1,0 +1,185 @@
+{
+	"title": "ATRIUM in Czech Republic: AI in Archaeology, ArchaeoTag and Community Outreach",
+	"publicationDate": "2026-12-29",
+	"image": "atrium-in-czech-republic-ai-in-archaeolo-94b94d",
+	"bannerImage": "banner-image-0eaf24",
+	"summary": "Recent closed workshops and a public livestream in Prague highlighted how ATRIUM’s workflows and tools support archaeological research, museum practice, and digital engagement, with new Zenodo records now available.",
+	"content": {
+		"type": "doc",
+		"content": [
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Recent closed workshops and a public livestream in Prague highlighted how ATRIUM’s workflows and tools support archaeological research, museum practice, and digital engagement, with new Zenodo records now available."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Over recent closed meetings and a public broadcast in Czechia, ATRIUM contributors shared how the project’s work translates into day-to-day archaeology. While event photography isn’t available for these sessions, the underlying materials and recording are open for exploration."
+					}
+				]
+			},
+			{
+				"type": "bulletList",
+				"content": [
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Matchm-AI-king (A New Era of Archaeology): Hosted within the Czech Academy of Sciences alongside several Czech universities, this gathering of roughly 70 participants focused on AI in archaeology. Ronald introduced ATRIUM’s work and what the project can offer the discipline—a format planned to run twice a year."
+									}
+								]
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Zenodo record is available "
+					},
+					{
+						"type": "text",
+						"text": "here",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://zenodo.org/records/24588778"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "."
+					}
+				]
+			},
+			{
+				"type": "bulletList",
+				"content": [
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "ArchaeoTag at the Museum of Prague: Around 40 archaeologists and museum professionals joined this focused workshop, where Ronald presented the ArchaeoTag game alongside ATRIUM’s broader activities as a practical tool for the sector."
+									}
+								]
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Zenodo record (event) is available "
+					},
+					{
+						"type": "text",
+						"text": "here",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://zenodo.org/records/24585135"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "."
+					},
+					{
+						"type": "hardBreak"
+					},
+					{
+						"type": "text",
+						"text": "Zenodo record (game) is available "
+					},
+					{
+						"type": "text",
+						"text": "here",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://zenodo.org/records/24976454"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "."
+					}
+				]
+			},
+			{
+				"type": "bulletList",
+				"content": [
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "David Novák’s Presentation (Livestream): For readers who follow Czech-language broadcasts, David Novák’s talk is available via a timestamped YouTube recording."
+									}
+								]
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Recording (in Czech): Watch on YouTube "
+					},
+					{
+						"type": "text",
+						"text": "here",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://www.youtube.com/watch?si=HFzkAdiI-QY0Z_vf&t=10514&v=0GeN_5YlbMU&feature=youtu.be"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "."
+					}
+				]
+			}
+		]
+	}
+}

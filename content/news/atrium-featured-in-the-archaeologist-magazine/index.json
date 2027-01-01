@@ -1,0 +1,79 @@
+{
+	"title": "ATRIUM featured in The Archaeologist Magazine",
+	"publicationDate": "2026-02-09",
+	"image": "screenshot-2026-02-09-at-10-45-24-9b343a",
+	"bannerImage": "banner-image-0eaf24",
+	"summary": "ATRIUM is pleased to be featured in the latest edition of *The Archaeologist*, with the article \"Advanced Digital Workflows for Archaeology\", written by Émilie Pagé-Perron and Julian Richards.",
+	"content": {
+		"type": "doc",
+		"content": [
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "ATRIUM is pleased to be featured in the latest edition of "
+					},
+					{
+						"type": "text",
+						"text": "The Archaeologist",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": ", with the article “Advanced Digital Workflows for Archaeology”, written by Émilie Pagé-Perron (Archaeology Data Service) and Julian Richards (Archaeology Data Service and Heritage Science Data Service). "
+					},
+					{
+						"type": "text",
+						"text": "The Archaeologist,",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " CIfA’s magazine, covers important topics for professional archaeologists in the UK and anyone interested in professional archaeology. Published three times a year in full colour, the magazine includes feature articles covering new research, techniques and practice about different parts of the profession, member news celebrating the successes and achievements of members and their work short articles updating on the work of the Institute through our committees, volunteers and strategic aims."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Visit the "
+					},
+					{
+						"type": "text",
+						"text": "website for the Chartered Institute of Archaeologists",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://www.archaeologists.net/publications/the-archaeologist"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " to learn more."
+					}
+				]
+			},
+			{
+				"type": "figure",
+				"attrs": {
+					"image": "screenshot-2026-02-09-at-10-45-24-9b343a",
+					"alignment": "stretch"
+				}
+			}
+		]
+	}
+}

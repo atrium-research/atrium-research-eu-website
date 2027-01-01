@@ -1,0 +1,1628 @@
+{
+	"title": "Work Packages",
+	"image": "work-packages-a28367",
+	"summary": "A summary of the ATRIUM Work Packages and task descriptions.",
+	"content": {
+		"type": "doc",
+		"content": [
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "ATRIUM is an EU-funded project that unites 4 research infrastructures and 30 partners from 14 countries. The four-year project is divided into eight Work Packages (WP). "
+					}
+				]
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 2
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Work Package 1: Coordination and Project Management "
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Lead: DARIAH"
+					},
+					{
+						"type": "hardBreak"
+					},
+					{
+						"type": "text",
+						"text": "Contact: Megan Black "
+					},
+					{
+						"type": "hardBreak"
+					},
+					{
+						"type": "text",
+						"text": "Duration: January 2024 – December 2027"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "WP1 focuses on project management by implementing financial and administrative procedures, monitoring overall project progress, and ensuring efficient scientific and administrative collaboration."
+					}
+				]
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 3
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Objectives:"
+					}
+				]
+			},
+			{
+				"type": "bulletList",
+				"content": [
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "To monitor and coordinate the overall project with respect to administrative, financial and technical cooperation and acting as the single point of contact for the Commission for the project"
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "To maintain communication flow between partners"
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "To provide strategic direction for the project, monitor and manage the overall project progress"
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "To ensure effective and sustainable data management for the project as a whole"
+									}
+								]
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 2
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Work Package 2: Communication, Dissemination and Impact Evaluation"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Lead: ARIADNE"
+					},
+					{
+						"type": "hardBreak"
+					},
+					{
+						"type": "text",
+						"text": "Contact: Claudio Prandoni "
+					},
+					{
+						"type": "hardBreak"
+					},
+					{
+						"type": "text",
+						"text": "Duration: January 2024 – December 2027"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The overarching objective of WP2 is to enhance the visibility, accessibility, and engagement with the ATRIUM project among a diverse array of stakeholders, including researchers, educators, GLAM institutions, policymakers, and non-professional communities. By leveraging a variety of communication channels, events, and participatory research initiatives, WP2 aims to disseminate knowledge, foster collaboration, and drive the uptake of ATRIUM’s tools and services. For an overview of upcoming ATRIUM events, see the "
+					},
+					{
+						"type": "text",
+						"text": "Events page",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://atrium-research.eu/events/tag/all"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": ". The ATRIUM communications kit, including the Brand guidelines, can also be found on the "
+					},
+					{
+						"type": "text",
+						"text": "dedicated page here",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://atrium-research.eu/communications-kit/"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "."
+					}
+				]
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 3
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Target groups:"
+					}
+				]
+			},
+			{
+				"type": "bulletList",
+				"content": [
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Internal stakeholders, i.e. the Research Infrastructures and their members who are part of the ATRIUM consortium"
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Research institutions, international networks and individual researchers at varying career levels active in the Arts and Humanities"
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Support staff who provide and maintain services used by researchers"
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Non-professional communities, with a particular collaboration and engagement with metal detectorists in the UK and Czech Republic, the Sardinian Nuraghe Network, the Swedish Rock Art community, citizens with diverse needs, and the Pelagios Network."
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Galleries, libraries, archives and museums operating in these fields"
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Educators and students in the related subject areas"
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Non-academic professionals working in fields related to the Arts and Humanities such as tourism, the cultural and creative industries, etc."
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Non-professional participants such as amateur archaeologists, detectorists and similar interested parties"
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Relevant politicians, policy makers and funding bodies"
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "The media and the general public"
+									}
+								]
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 2
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Work Package 3: Facilitating Discoverability of and Access to Humanities Resources"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Lead: OEAW"
+					},
+					{
+						"type": "hardBreak"
+					},
+					{
+						"type": "text",
+						"text": "Contact: Matej Ďurco & Massimiliano Carloni "
+					},
+					{
+						"type": "hardBreak"
+					},
+					{
+						"type": "text",
+						"text": "Duration: January 2024 – December 2026"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "WP3 aims to enable researchers (and the wider public) to easily find, access and reuse resources in the Arts and Humanities (such as datasets, services, publications etc.). This objective aligns with the FAIR principles and can be approached through analysis and action on at least three levels: (1) the quality of the resources’ metadata (e.g. its completeness and consistency); (2) the data formats of the resources and the models according to which their metadata are expressed; (3) the data catalogues themselves, with their characteristics, underlying semantic artefacts and curation pipelines. While each task of WP3 focuses on one level of analysis, the tasks collaborate with each other, aided by the use of common data models (based on Linked Open Data standards) that allow easy exchange of information."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "For an overview of the ATRIUM services and tools, please see the "
+					},
+					{
+						"type": "text",
+						"text": "dedicated catalogue",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://atrium-research.eu/services/"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "."
+					}
+				]
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 3
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Objectives:"
+					}
+				]
+			},
+			{
+				"type": "bulletList",
+				"content": [
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Task 3.1 ‘Semantic interoperability’",
+										"marks": [
+											{
+												"type": "bold"
+											}
+										]
+									},
+									{
+										"type": "text",
+										"text": " fosters semantic interoperability through the harmonisation of models, schemas, vocabularies and ontologies. This also ensures the availability of resources (data and tools) to the research workflows and improves permeability of data between services for hosting, processing and visualising."
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Task 3.2 ‘Metadata harmonisation and enrichment’",
+										"marks": [
+											{
+												"type": "bold"
+											}
+										]
+									},
+									{
+										"type": "text",
+										"text": " improves the findability and discoverability of resources by enhancing metadata quality in the catalogues of the research infrastructures participating in ATRIUM. This will also involve analysis of the wider repository landscape in terms of resource coverage and curation pipelines, including catalogues such as Europeana and OpenAIRE."
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Task 3.3 ‘Fostering data interoperability through use of standards’",
+										"marks": [
+											{
+												"type": "bold"
+											}
+										]
+									},
+									{
+										"type": "text",
+										"text": " makes data available in standard formats and models to make them more readily available for use and processing by other applications in new research contexts. "
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Task 3.4 ‘Multilinguality’",
+										"marks": [
+											{
+												"type": "bold"
+											}
+										]
+									},
+									{
+										"type": "text",
+										"text": " improves the discoverability of resources by translating both metadata (especially keywords) and data (in particular the textual content of resources) to support a wide range of languages and automated processing tools."
+									}
+								]
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 4
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Related to: "
+					}
+				]
+			},
+			{
+				"type": "bulletList",
+				"content": [
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "WP3’s focus on interoperability for data, metadata and semantics collaborates with WP6’s focus on service interoperability."
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "The improved interoperability and findability in WP3 will support the workflows in WP4, as WP4 will link datasets and chains of tools and services in workflows. Consequently, the workflow-based demonstrators developed in WP5 will also benefit from the work of WP3."
+									}
+								]
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 2
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Work Package 4: Providing Enhanced Workflows for Frontier Research in the Humanities"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Lead: DARIAH"
+					},
+					{
+						"type": "hardBreak"
+					},
+					{
+						"type": "text",
+						"text": "Contact: Anne Baillot"
+					},
+					{
+						"type": "hardBreak"
+					},
+					{
+						"type": "text",
+						"text": "Duration: January 2024 – April 2027"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Workflows are key to research processes, yet they lack appropriate recognition. So that researchers can best apply digital methods to their work, WP4 will create and disseminate reusable workflows. These step-by-step guides describe how to perform a task within the research data lifecycle by combining digital tools, datasets and methods into meaningful and reproducible research processes. ATRIUM workflow descriptions will be hosted on the "
+					},
+					{
+						"type": "text",
+						"text": "SSH Open Marketplace",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://marketplace.sshopencloud.eu/"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " and aggregated to the "
+					},
+					{
+						"type": "text",
+						"text": "Workflow Catalogue on the website",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://atrium-research.eu/workflows/"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "."
+					}
+				]
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 3
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Objectives:"
+					}
+				]
+			},
+			{
+				"type": "bulletList",
+				"content": [
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Task 4.1 Text-Based Workflows",
+										"marks": [
+											{
+												"type": "bold"
+											}
+										]
+									},
+									{
+										"type": "text",
+										"text": " enable researchers to extract and process textual content from scanned documents and manuscripts through common OCR/HTR tools. "
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Task 4.2 Image-Based Workflows",
+										"marks": [
+											{
+												"type": "bold"
+											}
+										]
+									},
+									{
+										"type": "text",
+										"text": " improve access to images by integrating visual data into platforms for critical editions and catalogues through tools such as IIIF. "
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Task 4.3 3D-Based Workflows",
+										"marks": [
+											{
+												"type": "bold"
+											}
+										]
+									},
+									{
+										"type": "text",
+										"text": " enhance the capabilities of 3D data presentation, including interactive tools for heritage studies such as 3DHOP and Heritage BIM. "
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Task 4.4 Sound-Based Workflows",
+										"marks": [
+											{
+												"type": "bold"
+											}
+										]
+									},
+									{
+										"type": "text",
+										"text": " focus on the automatic transcription and information extraction of audio field notes from archaeological sites. This workflow supports oral history projects and fieldwork documentation."
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Task 4.5 Geospatial Workflows",
+										"marks": [
+											{
+												"type": "bold"
+											}
+										]
+									},
+									{
+										"type": "text",
+										"text": " leverage tools like Recogito to annotate maps collaboratively, enriching metadata, enabling geospatial analyses and linking locations to gazetteers for interdisciplinary research."
+									}
+								]
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 4
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Related to:"
+					}
+				]
+			},
+			{
+				"type": "bulletList",
+				"content": [
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "The demonstrators in WP5 will test the workflow pipelines from WP4."
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "The workflows from WP4 will support the creation of an open peer review assessment for workflows in Task 7.4. "
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "The workflows will link a chain of tools and services, drawing on the improved  interoperability from WP3 (data/metadata) and WP6 (service interoperability)."
+									}
+								]
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 2
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Work Package 5: Curiosity-driven Demonstrators "
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Lead: University of York, Archaeology Data Service"
+					},
+					{
+						"type": "hardBreak"
+					},
+					{
+						"type": "text",
+						"text": "Contact: Julian Richards & Émilie Page-Perron"
+					},
+					{
+						"type": "hardBreak"
+					},
+					{
+						"type": "text",
+						"text": "Duration: January 2024 – September 2027"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "In order to bring the workflows in WP4 to life, the demonstrators in WP5 will provide real-life examples using archaeological data. These demonstrators showcase how advanced workflows and technologies can address challenges in digitizing, analyzing, and interpreting complex datasets, of which the metadata will be aggregated into the"
+					},
+					{
+						"type": "text",
+						"text": " ARIADNE portal.",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://portal.ariadne-infrastructure.eu/"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " "
+					}
+				]
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 3
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Objectives:"
+					}
+				]
+			},
+			{
+				"type": "bulletList",
+				"content": [
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Task 5.1",
+										"marks": [
+											{
+												"type": "bold"
+											}
+										]
+									},
+									{
+										"type": "text",
+										"text": " "
+									},
+									{
+										"type": "text",
+										"text": "Text-Based Demonstrators",
+										"marks": [
+											{
+												"type": "bold"
+											}
+										]
+									},
+									{
+										"type": "text",
+										"text": " will show the potential of image segmentation, text recognition, named entity recognition, and entity linking on articles, archaeological fieldwork reports and context sheets in English and Czech. The enriched metadata will also be extended into knowledge graphs for research."
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Task 5.2 Image-Based Demonstrators",
+										"marks": [
+											{
+												"type": "bold"
+											}
+										]
+									},
+									{
+										"type": "text",
+										"text": " will allow researchers to annotate image data sets from different sources and websites. Leveraging the  IIIF framework, images that were previously distributed across museums, galleries and archives across Europe can be brought together for the first time. For example, through Rock Art and sculpture case studies, researchers can compare motifs in early medieval sculpture with those found on illuminated manuscripts of the same period. "
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Task 5.3 3D-Based Demonstrators",
+										"marks": [
+											{
+												"type": "bold"
+											}
+										]
+									},
+									{
+										"type": "text",
+										"text": " implement 3D viewers in the ARIADNE portal and at providers’ repositories to showcase a research environment combining aggregated datasets from various sources. This allows a multi-disciplinary 3D rendering of built heritage sites, such as the endangered site of the Kampanopetra basilica in Cyprus."
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Task 5.4 Sound-Based Demonstrators",
+										"marks": [
+											{
+												"type": "bold"
+											}
+										]
+									},
+									{
+										"type": "text",
+										"text": " develop a tool and application to automatically transcribe archaeological field note recordings to aid in completing context sheets. The context sheets’ metadata can then easily be enriched with information from those fields. "
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Task 5.5 Geospatial Demonstrators",
+										"marks": [
+											{
+												"type": "bold"
+											}
+										]
+									},
+									{
+										"type": "text",
+										"text": " annotate historical maps such as the Charta of Greece and maps of Serbia to generate geo-located lists of places for reuse. Place is used to connect multiple disciplines by georeferencing historical data. For example, historical data regarding population, land ownership and agriculture is plotted on maps of Sweden from 1570–1810. "
+									}
+								]
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 4
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Related to: "
+					}
+				]
+			},
+			{
+				"type": "bulletList",
+				"content": [
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "WP5 is closely related to WP4, as it provides tests for the workflows and integrated services developed in WP4. "
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "The demonstrators in WP5 also take into account the new audiences explored in WP2. "
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "The sound-based data developed in T5.4 is also related to the oral history portal in T6.4. "
+									}
+								]
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 2
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Work Package 6: Service Interoperability and EOSC Integration "
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Lead: CLARIN"
+					},
+					{
+						"type": "hardBreak"
+					},
+					{
+						"type": "text",
+						"text": "Contact: Dieter Van Uytvanck"
+					},
+					{
+						"type": "hardBreak"
+					},
+					{
+						"type": "text",
+						"text": "Duration: January 2024 – June 2027"
+					}
+				]
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 3
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Objectives:"
+					}
+				]
+			},
+			{
+				"type": "bulletList",
+				"content": [
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Task 6.1 Service interoperability enhances interoperability",
+										"marks": [
+											{
+												"type": "bold"
+											}
+										]
+									},
+									{
+										"type": "text",
+										"text": " between services of the ATRIUM portfolio by inventing repository-specific APIs (e.g. the Archeology Data Service and the GoTriple platform) and registering these in the Digital Object Gateway (DOG)."
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Task 6.2 Connect national repositories to Episciences",
+										"marks": [
+											{
+												"type": "bold"
+											}
+										]
+									},
+									{
+										"type": "text",
+										"text": " connects repositories from the ATRIUM portfolio of services with the innovative Diamond Open Access scientific publishing platform Episciences.org."
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Task 6.3 EOSC community integration and evaluation",
+										"marks": [
+											{
+												"type": "bold"
+											}
+										]
+									},
+									{
+										"type": "text",
+										"text": " establishes a community-centred testing space for EOSC services and integration. "
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Task 6.4 Connecting the oral history transcription portal to the EOSC",
+										"marks": [
+											{
+												"type": "bold"
+											}
+										]
+									},
+									{
+										"type": "text",
+										"text": " improves an existing oral history transcription portal by connecting it to the EOSC. This upgrade will enhance the portal’s automatic speech recognition capabilities, making it a valuable tool for researchers working with spoken data."
+									}
+								]
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 4
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Related to:"
+					}
+				]
+			},
+			{
+				"type": "bulletList",
+				"content": [
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Service interoperability is closely working with WP3 focusing on semantic, metadata and data interoperability."
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "WP6 will integrate the results from WP4 & WP5."
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Task 6.4 is related to 4.4 and 5.4. "
+									}
+								]
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 2
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Work Package 7: Fostering Cross-Disciplinary Research through Training and Open Science"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Lead: OPERAS"
+					},
+					{
+						"type": "hardBreak"
+					},
+					{
+						"type": "text",
+						"text": "Contact: Carol Delmazo "
+					},
+					{
+						"type": "hardBreak"
+					},
+					{
+						"type": "text",
+						"text": "Duration: January 2024 – December 2027"
+					}
+				]
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 3
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Objectives:"
+					}
+				]
+			},
+			{
+				"type": "bulletList",
+				"content": [
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Task 7.1 The ATRIUM Skillset Assessment",
+										"marks": [
+											{
+												"type": "bold"
+											}
+										]
+									},
+									{
+										"type": "text",
+										"text": " assesses the skills required by the Arts and Humanities community for the active use of services provided by ATRIUM Research Infrastructures and the researchers’ training needs. Based on this assessment, a set of recommendations will be provided for the ATRIUM Curriculum (Task 7.3), with particular attention to the issues of the digital gap. "
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Task 7.2: The ATRIUM Bridge",
+										"marks": [
+											{
+												"type": "bold"
+											}
+										]
+									},
+									{
+										"type": "text",
+										"text": " connects end-users (researchers) and both service and data providers, contributing to service improvement. This involves mainly two workshop formats, the ‘Researcher Forum’, fostering closer interactions between researchers and research infrastructures, and the ‘Mutual Learning Exercise’, addressing (meta)data interoperability and quality challenges impacting dissemination and reuse of research outputs."
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Task 7.3 The ATRIUM Curriculum",
+										"marks": [
+											{
+												"type": "bold"
+											}
+										]
+									},
+									{
+										"type": "text",
+										"text": " develops an integrated and comprehensive set of courses hosted on "
+									},
+									{
+										"type": "text",
+										"text": "DARIAH-Campus",
+										"marks": [
+											{
+												"type": "link",
+												"attrs": {
+													"href": "https://campus.dariah.eu/"
+												}
+											}
+										]
+									},
+									{
+										"type": "text",
+										"text": ", articulating training materials into online course curricula and coordinating both formal and informal training."
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Task 7.4 The ATRIUM Peer Review Framework",
+										"marks": [
+											{
+												"type": "bold"
+											}
+										]
+									},
+									{
+										"type": "text",
+										"text": " creates a robust framework for open peer review assessment of different research outputs (data papers, training materials, workflows and others). This aims to counter the bias in academia that privileges certain types of research outputs like journal articles. "
+									}
+								]
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 4
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Related to:"
+					}
+				]
+			},
+			{
+				"type": "bulletList",
+				"content": [
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Closely working with WP2 for training events."
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "T7.4 related with WP4 ‘workflows’."
+									}
+								]
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 2
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Work Package 8: Transnational Access "
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Lead: University of York, Archaeology Data Service"
+					},
+					{
+						"type": "hardBreak"
+					},
+					{
+						"type": "text",
+						"text": "Contact: Nicky Garland"
+					},
+					{
+						"type": "hardBreak"
+					},
+					{
+						"type": "text",
+						"text": "Duration: January 2024 – December 2027"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "WP8 manages opportunities for Arts and Humanities researchers to undertake Transnational Access placements at ATRIUM-funded institutions. ATRIUM’s Transnational Access (TNA) scheme offers researchers the possibility to apply for a fully funded placement at 16 Digital Humanities & Data Management organisations across Europe. With over €470,000 budget, the TNA travel grants will support around 200 Arts and Humanities researchers to gain access to expert knowledge and advice. "
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Find out more information on the "
+					},
+					{
+						"type": "text",
+						"text": "dedicated TNA page",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://atrium-research.eu/travel-grants/"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Want to know what a TNA placement looks like? Have a read of testimonials from former TNA recipients through the "
+					},
+					{
+						"type": "text",
+						"text": "TNA blog",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://atrium-research.eu/blog/"
+								}
+							},
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "."
+					}
+				]
+			}
+		]
+	}
+}

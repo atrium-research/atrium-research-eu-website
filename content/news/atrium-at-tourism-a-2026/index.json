@@ -1,0 +1,416 @@
+{
+	"title": "ATRIUM at tourismA 2026",
+	"publicationDate": "2026-01-28",
+	"image": "atrium-at-tourism-a-2026-890c5f",
+	"bannerImage": "banner-image-ddd686",
+	"summary": "ATRIUM will take part in tourismA 2026, one of Italy’s most important international events dedicated to archaeology, cultural heritage, and the communication of the ancient world",
+	"content": {
+		"type": "doc",
+		"content": [
+			{
+				"type": "figure",
+				"attrs": {
+					"image": "pdc-limonaia-esterno-8-df3339",
+					"alignment": "stretch",
+					"caption": {
+						"type": "doc",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Palazzo dei Congressi, Piazza Adua 1, Florence – "
+									},
+									{
+										"type": "text",
+										"text": "Limonaia",
+										"marks": [
+											{
+												"type": "italic"
+											}
+										]
+									},
+									{
+										"type": "text",
+										"text": " "
+									},
+									{
+										"type": "text",
+										"text": "Hall",
+										"marks": [
+											{
+												"type": "italic"
+											}
+										]
+									}
+								]
+							}
+						]
+					}
+				}
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "ATRIUM will take part in "
+					},
+					{
+						"type": "text",
+						"text": "tourismA 2026",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": ", one of Italy’s most important international events dedicated to archaeology, cultural heritage, and the communication of the ancient world. Held every year in Florence at the prestigious "
+					},
+					{
+						"type": "text",
+						"text": "Palazzo dei Congressi",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": ", tourismA is a three-day event that brings together museums, research institutions, universities, cultural associations, heritage professionals, tourism operators, and innovators. With around 13,000 visitors, tourismA offers a unique space for dialogue, visibility, and exchange on the enhancement and communication of cultural heritage."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "As part of the programme, ATRIUM will organise a dedicated conference session and will also be present with a joint stand together with "
+					},
+					{
+						"type": "text",
+						"text": "the ARTEMIS project",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://www.artemis-twin.eu/"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " offering visitors the opportunity to explore ongoing research activities, digital workflows, and concrete use cases developed within both European initiatives."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Please find the conference schedule below.",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "ATRIUM Conference at tourismA",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Friday, 27 February 2026 Palazzo dei Congressi, Piazza Adua 1, Florence – "
+					},
+					{
+						"type": "text",
+						"text": "Limonaia",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " "
+					},
+					{
+						"type": "text",
+						"text": "Hall",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "ATRIUM: digital workflows, community engagement and new research practices for the future of cultural heritage"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "15:00",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " Welcome and opening remarks F. Niccolucci (ARIADNE RI)"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "15:10",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " ATRIUM: a new digital ecosystem for cultural heritage T. Tasovac (DARIAH)"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "15:30",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " Digital workflows and demonstrators: new tools for archaeology and cultural heritage A. Baillot (DARIAH), E. Page-Perron (University of York)"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "16:00",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " Unpacking digital competences and recommendations for online training C. Delmazo (OPERAS)"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "16:15",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " Q&A Session"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "16:30",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " Short break"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Engaging non-professional communities: experiences from ATRIUM’s participatory approaches Chair: C. Prandoni (ARIADNE RI)"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "16:45",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " Metal detectorists and archaeological discovery workflows O. Lečbychová (ARUB)"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "17:00",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " Scandinavian Rock Art: integrating practitioners and communities with digital methods U. Jakobsson (SND)"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "17:15",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " The NURNET community and the archaeological heritage of Sardinia A. Gregorini (NURNET)"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "17:30",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " How to engage people with special needs: the ARIADNE Glossary in LIS and International Sign for Archaeology G. Niccolucci (PRISMA)"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "17:45",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " Open discussion and closing remarks"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The conference will be fully accessible, with simultaneous interpretation from English into Italian and into Italian Sign Language (LIS)."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Link to Eventbrite here.",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://ATRIUM_il_futuro_del_patrimonio_culturale.eventbrite.it"
+								}
+							}
+						]
+					}
+				]
+			}
+		]
+	}
+}

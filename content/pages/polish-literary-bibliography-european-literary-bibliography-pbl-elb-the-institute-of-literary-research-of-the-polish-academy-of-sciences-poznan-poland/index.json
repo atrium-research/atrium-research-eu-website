@@ -1,0 +1,398 @@
+{
+	"title": "IBL-PAN (Polish Literary Bibliography/European Literary Bibliography, The Institute of Literary Research of the Polish Academy of Sciences)",
+	"image": "image-7b4052",
+	"summary": "IBL-PAN (Polish Literary Bibliography/European Literary Bibliography, The Institute of Literary Research of the Polish Academy of Sciences)",
+	"content": {
+		"type": "doc",
+		"content": [
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Location:",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " Poznan, Poland"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Contact:",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " Cezary Rosiński ("
+					},
+					{
+						"type": "text",
+						"text": "cezary.rosinski@ibl.waw.pl",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "mailto:cezary.rosinski@ibl.waw.pl"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": ")"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The PBL/ELB infrastructure is used to collect, describe, organise and make available bibliographic data. The infrastructure works at the intersection of digital humanities, social sciences and computer science. The infrastructure offers access to the team of experienced and enthusiastic data scientists/analysts, developers and project managers ("
+					},
+					{
+						"type": "text",
+						"text": "https://computations.eu/people/",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://computations.eu/people/"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "). The infrastructure is particularly interested in supporting humanist researchers, the development of tools and analysis of literary data, the creation of international bibliographic resources, and the improvement of data and publication quality. We are looking for literary scholars to support data and metadata driven research activities (papers, projects) and data scientists to share knowledge, workflows and experience."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "A new addition to the infrastructure is the portfolio of sevices developed within the Dariah.lab project available on "
+					},
+					{
+						"type": "text",
+						"text": "Github",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://github.com/CHC-Computations"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": ". It features for example Harmonize, an open source discovery system and Corpus of Literary Discourse, a collection of texts covering Polish literary discourse from 1822 to 2022."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The infrastructure maintains two services:"
+					}
+				]
+			},
+			{
+				"type": "bulletList",
+				"content": [
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "The Polish Literary Bibliography (PBL) which is a bibliography of Polish literature, theatre and feature films and is a widely accessible, free service used by researchers, pupils, students, journalists, cultural animators or librarians. Already a bibliographic database, PBL is equipped with a ‘generous’ interface and an extensive data in accordance with Semantic Web methodology."
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "ELB (European Literary Bibliography) is a joint project of Czech Literary Bibliography and Polish Literary Bibliography, started in 2020. Its goal is to integrate the data of both bibliographies through automated data harmonisation and LOD technologies. It is ultimately intended to be the infrastructure for open literary bibliographic data at the European level that is currently dispersed in many places. The ELB currently has so far aggregated Czech, Finnish, Spanish and Polish datasets."
+									}
+								]
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 2
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Services currently offered by the infrastructure"
+					}
+				]
+			},
+			{
+				"type": "orderedList",
+				"content": [
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "European Literary Bibliography",
+										"marks": [
+											{
+												"type": "link",
+												"attrs": {
+													"href": "http://literarybibliography.eu"
+												}
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "The European Literary Bibliography offers:"
+									}
+								]
+							},
+							{
+								"type": "bulletList",
+								"content": [
+									{
+										"type": "listItem",
+										"content": [
+											{
+												"type": "paragraph",
+												"content": [
+													{
+														"type": "text",
+														"text": "collecting bibliographical data on literature and literary science from existing sources, unifying them based on joint descriptive system (LiBRI thesaurus),"
+													}
+												]
+											}
+										]
+									},
+									{
+										"type": "listItem",
+										"content": [
+											{
+												"type": "paragraph",
+												"content": [
+													{
+														"type": "text",
+														"text": "data enrichment (persistent identifiers – VIAF, Geonames, LOC subject headings etc.),"
+													}
+												]
+											}
+										]
+									},
+									{
+										"type": "listItem",
+										"content": [
+											{
+												"type": "paragraph",
+												"content": [
+													{
+														"type": "text",
+														"text": "data LOD-ification (interconnection to Wikidata),"
+													}
+												]
+											}
+										]
+									},
+									{
+										"type": "listItem",
+										"content": [
+											{
+												"type": "paragraph",
+												"content": [
+													{
+														"type": "text",
+														"text": "development of an infrastructure for data-driven research on bibliodata."
+													}
+												]
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Polish Literary Bibliography",
+										"marks": [
+											{
+												"type": "link",
+												"attrs": {
+													"href": "https://pbl.ibl.waw.pl"
+												}
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "The PBL service allows users to browse bibliographic documentation both through text searches and through a structure of subject headwords reproducing a map of Polish literary, theatrical and film culture. The data collected in the service is open research data. PBL offers queries for research/projects, support in data processing and bibliographic methodological consultations. The resource is developed through both automated data processing and the manual work of more than 10 full-time cataloguers."
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Support for researchers to use digital humanities tools and adapt them to the specificities of academic inquiry."
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Portfolio of services",
+										"marks": [
+											{
+												"type": "link",
+												"attrs": {
+													"href": "https://github.com/CHC-Computations"
+												}
+											}
+										]
+									}
+								]
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 2
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "What this TNA offers"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "PBL/ELB infrastructure will offer individualised access on the topic of interest of applicants which will be aligned with PBL/ELB’s expertise and offered services."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "For more information on the Applications Process, please see the application page for "
+					},
+					{
+						"type": "text",
+						"text": "Individual Access",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://atrium-research.eu/transnational-access-scheme-application-process-indiviudal-access"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "."
+					}
+				]
+			},
+			{
+				"type": "linkButton",
+				"attrs": {
+					"label": "Apply Now",
+					"link": [
+						{
+							"id": "section-1",
+							"type": "url",
+							"data": {
+								"href": "https://docs.google.com/forms/d/e/1FAIpQLSctI5Dw7VhUmVKQxSj7lPwGWCvEKU3oI5YlRi0Y1MihDKTXGg/viewform"
+							}
+						}
+					]
+				}
+			},
+			{
+				"type": "figure",
+				"attrs": {
+					"image": "polish-literary-bibliography-european-li-31c3e7",
+					"alignment": "stretch"
+				}
+			}
+		]
+	}
+}

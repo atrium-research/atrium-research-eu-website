@@ -12,11 +12,10 @@ import Navigation from "@/components/navigation/navigation.astro";
 import Search from "@/components/search.astro";
 import { defaultLocale as locale } from "@/config/i18n.config";
 import { createI18n } from "@/lib/i18n";
-import { createSingletonResource } from "@/lib/keystatic/resources";
 import logo from "~/public/assets/images/atrium-logo-with-text.png";
 
 const { t } = await createI18n(locale);
-const navigation = await createSingletonResource("navigation", locale).read();
+const navigation = await Astro.locals.content.singleton("navigation");
 
 const home = t("WebsiteHeader.links.home");
 ---
@@ -40,63 +39,73 @@ const home = t("WebsiteHeader.links.home");
 			</NavMenuLink>
 
 			<ul class="hidden flex-1 flex-wrap items-center justify-end gap-x-2 lg:flex" role="list">
-				{navigation.data.links.map((item) => {
-					switch (item.discriminant) {
+				{navigation?.links.map((item) => {
+					switch (item.type) {
 						case "link": {
-							const { label, href } = item.value;
+							const { label, href } = item.data;
 
-							return <li>
-								<NavMenuLink href={href}>{label}</NavMenuLink>
-							</li>;
+							return (
+								<li>
+									<NavMenuLink href={href}>{label}</NavMenuLink>
+								</li>
+							);
 						}
 
 						case "page": {
-							const { label, id } = item.value;
+							const { label, id } = item.data;
 
-							return <li>
-								<NavMenuLink href={`/${id}`}>{label}</NavMenuLink>
-							</li>;
+							return (
+								<li>
+									<NavMenuLink href={`/${id}`}>{label}</NavMenuLink>
+								</li>
+							);
 						}
 
 						case "menu": {
-							const { label, links } = item.value;
+							const { label, links } = item.data;
 
-							return <li>
-								<NavMenu>
-									<NavMenuTrigger>{label}</NavMenuTrigger>
-									<NavMenuPopover>
-										<ul role="list">
-											{links.map((link) => {
-												switch (link.discriminant) {
-													case "link": {
-														const { label, href } = link.value;
+							return (
+								<li>
+									<NavMenu>
+										<NavMenuTrigger>{label}</NavMenuTrigger>
+										<NavMenuPopover>
+											<ul role="list">
+												{links.map((link) => {
+													switch (link.type) {
+														case "link": {
+															const { label, href } = link.data;
 
-														return <li>
-															<NavMenuItem href={href}>{label}</NavMenuItem>
-														</li>;
+															return (
+																<li>
+																	<NavMenuItem href={href}>{label}</NavMenuItem>
+																</li>
+															);
+														}
+
+														case "page": {
+															const { label, id } = link.data;
+
+															return (
+																<li>
+																	<NavMenuItem href={`/${id}`}>{label}</NavMenuItem>
+																</li>
+															);
+														}
+
+														case "separator": {
+															return <hr />;
+														}
+
+														default: {
+															return null;
+														}
 													}
-
-													case "page": {
-														const { label, id } = link.value;
-
-														return <li>
-															<NavMenuItem href={`/${id}`}>{label}</NavMenuItem>
-														</li>;
-													}
-
-													case "separator": {
-														return <hr />;
-													}
-
-													default: {
-														return null;
-													}
-												}
-											})}
-										</ul>
-									</NavMenuPopover>
-								</NavMenu>
-							</li>;
+												})}
+											</ul>
+										</NavMenuPopover>
+									</NavMenu>
+								</li>
+							);
 						}
 
 						default: {

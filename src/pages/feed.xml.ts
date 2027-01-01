@@ -4,7 +4,6 @@ import type { APIContext } from "astro";
 
 import { defaultLocale } from "@/config/i18n.config";
 import { createI18n } from "@/lib/i18n";
-import { createCollectionResource } from "@/lib/keystatic/resources";
 
 export async function GET(context: APIContext) {
 	const locale = defaultLocale;
@@ -13,8 +12,8 @@ export async function GET(context: APIContext) {
 
 	const metadata = t("metadata");
 
-	const events = await createCollectionResource("events", locale).all();
-	const news = await createCollectionResource("news", locale).all();
+	const events = await context.locals.content.list("events");
+	const news = await context.locals.content.list("news");
 
 	return rss({
 		title: metadata.title,

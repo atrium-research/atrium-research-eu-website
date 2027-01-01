@@ -441,11 +441,7 @@
 			}
 		},
 		{
-			"files": [
-				"keystatic.config.{ts,tsx}",
-				"**/content/**/*.{ts,tsx}",
-				"**/keystatic/**/*.{ts,tsx}"
-			],
+			"files": ["src/cms/**/*.{ts,tsx}"],
 			"plugins": ["react"],
 			"rules": {
 				"react/display-name": "error",

@@ -1,0 +1,141 @@
+{
+	"title": "Theory in Action TAG 2025",
+	"tags": [
+		"presented-at"
+	],
+	"publicationDate": "2025-05-26",
+	"date": "2025-12-15",
+	"endDate": "2025-12-17",
+	"location": "York, UK",
+	"image": "image-203c67",
+	"bannerImage": "banner-image-3ef284",
+	"summary": "ATRIUM is delighted to be hosting a session 'Towards adaptation: environmental sustainability in archeological workflows' at the TAG conference in York.",
+	"content": {
+		"type": "doc",
+		"content": [
+			{
+				"type": "figure",
+				"attrs": {
+					"image": "screenshot-2025-05-26-at-14-14-14-e59275",
+					"alignment": "stretch"
+				}
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "ATRIUM is delighted to be hosting a session at the upcoming "
+					},
+					{
+						"type": "text",
+						"text": "TAG conference",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://tag2025.hosted.york.ac.uk/en/"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " at the University of York. This year’s TAG theme is ‘theory in action’, encouraging us to ask questions such as how can we challenge systems of power and oppression and promote care, compassion, and social justice together? How can we celebrate our diverse communities and contributions to interpreting our shared pasts? Theory in action pushes us to take this step, to think about action and to perform our theories."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Anne Baillot and Émilie Pagé-Perron will explore these questions through the ATRIUM session ‘"
+					},
+					{
+						"type": "text",
+						"text": "Towards adaptation: environmental sustainability in archeological workflows’.",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " This session will focus on how humanities disciplines generally minimize the environmental impact of their activities by comparing them with natural sciences fields that rely on equipment or heavy computing. By doing so, they discard the systemic character of the environmental impact of scientific activities – the first issue tackled in this session. To what extent should scientists concern themselves with the environmental footprint of their research activities? Can this lead to epistemological shifts?"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Our session ‘Towards Adaptation: Environmental sustainability in Archaeological Workflows’ will be on Wednesday, December 17, and will be held at the Theatre, Film & Television Building (Heslington East), 1st Floor, room 111. "
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "You can see the full programme here: "
+					},
+					{
+						"type": "text",
+						"text": "https://tag2025.hosted.york.ac.uk/en/programme/",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://tag2025.hosted.york.ac.uk/en/programme/"
+								}
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Call for papers: 1 June – 1 August",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "More info about the "
+					},
+					{
+						"type": "text",
+						"text": "Call for Papers here",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://atrium-research.eu/call-for-papers-for-tag-2025-york-uk"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "."
+					}
+				]
+			}
+		]
+	}
+}

@@ -1,0 +1,130 @@
+{
+	"title": "MDTT 2025: 4th International Conference on Multilingual Digital Terminology Today",
+	"tags": [
+		"presented-at"
+	],
+	"publicationDate": "2025-03-05",
+	"date": "2025-06-19",
+	"endDate": "2025-06-20",
+	"location": "Thessaloniki, Greece",
+	"image": "mdtt-2025-4th-international-conference-o-935b2a",
+	"bannerImage": "banner-image-3ef284",
+	"summary": "ATRIUM is delighted to be presented at MDTT 2025 for a paper on multilinguality and interoperability.",
+	"content": {
+		"type": "doc",
+		"content": [
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 3
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Design, representation formats and management systems"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "ATRIUM is delighted to be presented at MDTT 2025 for a paper on multilinguality and interoperability."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The fourth international conference on “Digital terminology today. Design, representation formats and management systems” aims to bring together specialists in the disciplines of terminology, terminography, computational terminology, specialized lexicography, computational linguistics, Machine Learning, NLP and Knowledge Representation in order to share methodological reflections on design approaches, representation formats and management systems of the digital terminology collected in the terminological resources. In particular, the conference is organized around the following areas:"
+					}
+				]
+			},
+			{
+				"type": "bulletList",
+				"content": [
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Analysis of the information needs of the future user of the resource;"
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Assessment of structural design approaches for terminological data collections;"
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Study of terminological metadata and data representation formats;"
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Methods of validating the ergonomics of a resource; Methods for populating a resource."
+									}
+								]
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Read the full paper on Zenodo",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://zenodo.org/records/15911826"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "."
+					}
+				]
+			}
+		]
+	}
+}

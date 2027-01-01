@@ -1,0 +1,138 @@
+{
+	"title": "2nd ATRIUM Researcher Forum: Transcription Portal",
+	"tags": [
+		"organised"
+	],
+	"publicationDate": "2025-09-22",
+	"date": "2025-11-25",
+	"endDate": "2025-11-25",
+	"location": "Munich, Germany",
+	"image": "2nd-atrium-researcher-forum-transcriptio-0395bc",
+	"bannerImage": "banner-image-3ef284",
+	"summary": "The second ATRIUM Researcher Forum will take place on November 25, 2025, at the Ludwig Maximilian University of Munich (LMU).",
+	"content": {
+		"type": "doc",
+		"content": [
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The 2nd ATRIUM Researcher Forum focused on the CLARIN "
+					},
+					{
+						"type": "text",
+						"text": "Transcription Portal ",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://speechandtech.eu/transcription-portal"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": ". The event took place on "
+					},
+					{
+						"type": "text",
+						"text": "November 25, 2025",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": ", at the Ludwig Maximilian University of Munich (LMU). You can read the summary of the event "
+					},
+					{
+						"type": "text",
+						"text": "here.",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://atrium-research.eu/news/2nd-atrium-researcher-forum-valuable-user-feedback-and-expert-advice-for-the-clarin-transcription-portal/"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " It followed the "
+					},
+					{
+						"type": "text",
+						"text": "first edition held in Poznań",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://atrium-research.eu/news/atrium-first-researcher-forum/"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": ", Poland, in 2024, working on OPERAS "
+					},
+					{
+						"type": "text",
+						"text": "GoTriple platform",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://gotriple.eu/"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The ATRIUM Researcher Forum aims at fostering closer interactions between researchers active in and around research infrastructures with service providers. The event is twofold: users are invited to perform a usability test and help improve the service, while experts are gathered to discuss current features and possible new developments."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The Transcription Portal is an easy-to-use web service that scholars from any domain can use to transcribe, summarise, and translate audio files produced in Dutch, German, Italian, and English. The service is hosted by LMU in München and made discoverable through the "
+					},
+					{
+						"type": "text",
+						"text": "CLARIN Language Resource Switchboard",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://switchboard.clarin.eu/"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": ", one of the ATRIUM Services."
+					}
+				]
+			}
+		]
+	}
+}

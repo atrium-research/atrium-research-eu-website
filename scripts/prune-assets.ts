@@ -1,97 +1,82 @@
 /**
- * Removes original images uploaded via keystatic from the build output, which are not linked
- * directly.
+ * Removes originals of images in the media library from the build output.
  *
- * Images in `public/assets/content/` are imported via `import.meta.glob` (see
- * `@/lib/get-image-import`), so astro emits optimised versions (and hashed copies for on-demand
- * rendered routes) to `dist/client/_astro/`. The verbatim copies of `public/` are therefore only
- * needed for files which are linked to directly, e.g. downloads.
+ * Astro keeps the originals of all images which pages rendered on request could use. These pages get images from the
+ * `/media` route of the cms instead, see `@/components/media-image.astro`. Files which are linked to are kept.
  *
  * Only run this after `astro build`, for the production docker image.
  */
 
+import { createHash } from "node:crypto";
 import { readdir, readFile, rm, stat } from "node:fs/promises";
-import { extname, join, relative, sep } from "node:path";
+import { basename, extname, join } from "node:path";
+
+import { log } from "@acdh-oeaw/lib";
 
 const clientFolder = join("dist", "client");
-const contentAssetsFolder = join(clientFolder, "assets", "content");
-const contentFolder = "content";
+const assetsFolder = join(clientFolder, "_astro");
+const mediaFolder = join("content", "media");
 
-const imageExtensions = new Set([
-	".avif",
-	".bmp",
-	".gif",
-	".jpeg",
-	".jpg",
-	".png",
-	".svg",
-	".webp",
-]);
-const outputExtensions = new Set([".html", ".json", ".txt", ".webmanifest", ".xml"]);
-const sourceExtensions = new Set([".json", ".mdx"]);
+const textExtensions = new Set([".css", ".html", ".js", ".json", ".txt", ".webmanifest", ".xml"]);
 
-/** Any reference in the build output, e.g. `href`, `src`, `og:image`. */
-const outputReferenceRegex = /\/assets\/content\/[^"'\s()<>?#]+/g;
-/** Only direct links in content, not image fields, which are rendered via `astro:assets`. */
-const sourceReferenceRegexes = [
-	/"discriminant":"download","value":"(\/assets\/content\/[^"]+)"/g,
-	/\]\((\/assets\/content\/[^)\s]+)\)/g,
-	/href="(\/assets\/content\/[^"]+)"/g,
-];
+async function getFilePaths(folder: string): Promise<Array<string>> {
+	const entries = await readdir(folder, { recursive: true, withFileTypes: true });
 
-async function* walk(folder: string): AsyncGenerator<string> {
-	for (const entry of await readdir(folder, { withFileTypes: true })) {
-		const path = join(folder, entry.name);
-		if (entry.isDirectory()) {
-			yield* walk(path);
-		} else {
-			yield path;
+	return entries
+		.filter((entry) => {
+			return entry.isFile();
+		})
+		.map((entry) => {
+			return join(entry.parentPath, entry.name);
+		});
+}
+
+async function getHash(path: string): Promise<string> {
+	return createHash("sha256")
+		.update(await readFile(path))
+		.digest("hex");
+}
+
+const originals = new Set<string>();
+
+for (const path of await getFilePaths(mediaFolder)) {
+	if (basename(path) !== "index.json") {
+		originals.add(await getHash(path));
+	}
+}
+
+/** The website itself uses some images which are in the media library as well, e.g. logos. */
+for (const path of [...(await getFilePaths("public")), ...(await getFilePaths("src"))]) {
+	originals.delete(await getHash(path));
+}
+
+const candidates = new Map<string, string>();
+
+for (const path of await getFilePaths(assetsFolder)) {
+	if (!textExtensions.has(extname(path)) && originals.has(await getHash(path))) {
+		candidates.set(basename(path), path);
+	}
+}
+
+for (const path of await getFilePaths(clientFolder)) {
+	if (textExtensions.has(extname(path))) {
+		const content = await readFile(path, "utf-8");
+
+		for (const name of candidates.keys()) {
+			if (content.includes(name)) {
+				candidates.delete(name);
+			}
 		}
 	}
 }
 
-function normalize(reference: string): string {
-	try {
-		return decodeURI(reference);
-	} catch {
-		return reference;
-	}
-}
+let size = 0;
 
-const references = new Set<string>();
-
-for await (const path of walk(clientFolder)) {
-	if (path.startsWith(contentAssetsFolder + sep)) continue;
-	if (!outputExtensions.has(extname(path))) continue;
-	const text = await readFile(path, { encoding: "utf-8" });
-	for (const match of text.matchAll(outputReferenceRegex)) {
-		references.add(normalize(match[0]));
-	}
-}
-
-for await (const path of walk(contentFolder)) {
-	if (!sourceExtensions.has(extname(path))) continue;
-	const text = await readFile(path, { encoding: "utf-8" });
-	for (const regex of sourceReferenceRegexes) {
-		for (const match of text.matchAll(regex)) {
-			references.add(normalize(match[1]!));
-		}
-	}
-}
-
-let count = 0;
-let bytes = 0;
-
-for await (const path of walk(contentAssetsFolder)) {
-	if (!imageExtensions.has(extname(path).toLowerCase())) continue;
-	const publicPath = `/${relative(clientFolder, path).split(sep).join("/")}`;
-	if (references.has(publicPath)) continue;
-	bytes += (await stat(path)).size;
+for (const path of candidates.values()) {
+	size += (await stat(path)).size;
 	await rm(path);
-	count++;
 }
 
-// oxlint-disable-next-line no-console
-console.log(
-	`Removed ${String(count)} unreferenced original images (${String(Math.round(bytes / 1024 / 1024))} MB) from "${contentAssetsFolder}", kept ${String(references.size)} referenced files.`,
+log.success(
+	`Removed ${String(candidates.size)} originals of images (${String(Math.round(size / 1e6))} MB).`,
 );

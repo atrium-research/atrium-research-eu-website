@@ -1,0 +1,300 @@
+{
+	"title": "Transcription Portal Presented at CLARIN Café: Speech-to-Text Made Accessible for Researchers",
+	"publicationDate": "2026-11-02",
+	"image": "image-9632c1",
+	"bannerImage": "banner-image-0eaf24",
+	"summary": "The CLARIN Café hosted an online session dedicated to the TranscriptionPortal, a web service that turns spoken language into text. The event was marked by lively discussion and active exchange throughout.",
+	"content": {
+		"type": "doc",
+		"content": [
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Online session on 29 October drew 35 participants and showcased improvements shaped by the ",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "2nd ATRIUM Research Forum: Transcription Portal",
+						"marks": [
+							{
+								"type": "bold"
+							},
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://atrium-research.eu/news/2nd-atrium-researcher-forum-valuable-user-feedback-and-expert-advice-for-the-clarin-transcription-portal/"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": ".",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The "
+					},
+					{
+						"type": "text",
+						"text": "CLARIN Café",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://www.clarin.eu/event/2026/clarin-cafe-transcriptionportal-user-friendly-speech-recognition-translation-and-summary"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " hosted an online session dedicated to the "
+					},
+					{
+						"type": "text",
+						"text": "TranscriptionPortal",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://clarin.phonetik.uni-muenchen.de/TranscriptionPortal/"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": ", a web service that turns spoken language into text. The event was marked by lively discussion and active exchange throughout."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Making spoken data usable",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Spoken language is a key source of information in many research areas, in fieldwork and in everyday life. The TranscriptionPortal makes this information accessible through a simple three-step process: users upload their audio, select the input and output languages, and start processing. The platform currently supports five languages: English, Dutch, Italian, German and Greek."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The typical workflow combines automatic speech recognition with optional manual validation, translation and summarization. The services are preconfigured, so that only a small number of options need to be set, which makes the tool well suited to non-technical users. Results are provided as downloadable text files containing the transcribed and translated text, either in full length or as a summary."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The TranscriptionPortal is free for academic institutions. Privacy is a core design principle: data is stored only during processing, all communication is encrypted, and only trusted academic service providers are accessed."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Improvements driven by community feedback",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "A highlight of the session was the presentation of recent modifications and enhancements to the portal, which build directly on input gathered at the ATRIUM Research Forum on 25 November 2025. The Café offered participants the opportunity to see how this feedback has been translated into concrete improvements, and to contribute their own ideas for future development."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The session was led by "
+					},
+					{
+						"type": "text",
+						"text": "Christoph Draxler",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": ", head of the Bavarian Archive for Speech Signals at LMU Munich, and "
+					},
+					{
+						"type": "text",
+						"text": "Henk van den Heuvel",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": ", senior researcher and Head of the Humanities Lab at Radboud University and member of CLARIN’s Board of Directors. The programme included an introduction, a live demonstration, an overview of new features, a discussion of use cases, a collection of ideas for new features and improvements, and a closing comparison with other available solutions."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "About the TranscriptionPortal",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The TranscriptionPortal is operated by the "
+					},
+					{
+						"type": "text",
+						"text": "Bavarian Archive for Speech Signals (BAS)",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://www.bas.uni-muenchen.de/Bas/BasHomeeng.html"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " in close collaboration with the "
+					},
+					{
+						"type": "text",
+						"text": "Centre for Language and Speech Technology (CLST)",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://www.ru.nl/en/cls/clst"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": ", Radboud University and is supported by "
+					},
+					{
+						"type": "text",
+						"text": "CLARIN",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://www.clarin.eu/"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": ". It was successfully evaluated in a usability test in November 2025."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "About the CLARIN Café",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The CLARIN Café is a series of online sessions on tools, resources and topics relevant to researchers in linguistics and language sciences, digital humanities, language technology and NLP, social sciences, speech technology, and language teaching. A full overview of planned and previous sessions is available on the "
+					},
+					{
+						"type": "text",
+						"text": "CLARIN Café page",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://www.clarin.eu/content/clarin-cafe"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "."
+					}
+				]
+			}
+		]
+	}
+}

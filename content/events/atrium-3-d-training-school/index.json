@@ -1,0 +1,130 @@
+{
+	"title": "ATRIUM 3D Training School",
+	"tags": [
+		"organised"
+	],
+	"publicationDate": "2025-03-26",
+	"date": "2025-09-15",
+	"endDate": "2025-09-19",
+	"location": "Brno, Czech Republic",
+	"image": "3dmodelsin-archaeo-88a131",
+	"bannerImage": "banner-image-0f5c72",
+	"summary": "Training School on 3D Models in Archaeology",
+	"content": {
+		"type": "doc",
+		"content": [
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "ATRIUM 3D Training School",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "figure",
+				"attrs": {
+					"image": "3dmodelsin-archaeo-88a131",
+					"alignment": "stretch"
+				}
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Join us for an intensive one-week summer school at the Institute of Archaeology of the Czech Academy of Sciences, Brno, where you will learn how to create 3D models of archaeological artefacts and historic monuments through photogrammetry and laser scanning, as well as how to process and manage them. The technologies for 3D documentation are becoming increasingly prevalent in archaeological research and monument protection. These techniques not only serve to preserve archaeological heritage in the form of a digital twin, they are also very well suited for example for popularisation purposes. Our schedule combines engaging theoretical lectures with practical workshops, ensuring you gain both essential knowledge and real-world experience. We are excited to assist you in mastering cutting-edge techniques that will enhance your archaeological research and practice! The summer school is ideal for beginners, offering introductory courses and hands-on learning opportunities to help participants gain confidence in the subject."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The training school is part of a trans-national access scheme provided by the "
+					},
+					{
+						"type": "text",
+						"text": "ATRIUM Project",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://atrium-research.eu/"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": ", hosted by the "
+					},
+					{
+						"type": "text",
+						"text": "Archaeological Information System of the Czech Republic (AIS CR)",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://aiscr.cz/"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " research infrastructure at the "
+					},
+					{
+						"type": "text",
+						"text": "Institute of Archaeology, Czech Academy of Sciences, Brno",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://arub.cz/"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "To apply and learn more about TNA, visit the "
+					},
+					{
+						"type": "text",
+						"text": "ATRIUM TNA Application website",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://atrium-research.eu/transnational-access-scheme-application-process-summer-schools"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "."
+					}
+				]
+			}
+		]
+	}
+}

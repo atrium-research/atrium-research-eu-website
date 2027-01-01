@@ -1,0 +1,274 @@
+{
+	"title": "ATRIUM Peer Review Framework",
+	"image": "banner-image-3ef284",
+	"summary": "The ATRIUM Peer Review Framework supports high-quality, cross-disciplinary research by improving how diverse research outputs are evaluated, recognised, and rewarded.",
+	"content": {
+		"type": "doc",
+		"content": [
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "A central objective of ATRIUM is to support high-quality, cross-disciplinary research by improving how diverse research outputs are evaluated, recognised, and rewarded."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "This is achieved through the "
+					},
+					{
+						"type": "text",
+						"text": "ATRIUM Peer Review Framework",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": ", a qualitative, criteria-based assessment model designed to address structural biases in traditional research evaluation systems that privilege journal articles and citation-based metrics, while undervaluing critical research contributions such as datasets, models, workflows or software. ATRIUM aims to maximise the quality and impact of arts and humanities research in Europe and to recognise a wide variety of research outputs and "
+					},
+					{
+						"type": "text",
+						"text": "assess the context and process of research",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://dariahopen.hypotheses.org/2113"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " that are necessary for building and maintaining innovative research infrastructures.  "
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Grounded in Open Science principles and aligned with international reform initiatives, including, most notably, the Coalition for Advancing Research Assessment ("
+					},
+					{
+						"type": "text",
+						"text": "CoARA",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://coara.eu/"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "), the framework prioritises contextualised qualitative judgement over metric-driven evaluation. It supports reviewers and editors through a structured combination of narrative assessment and transparent scoring, while explicitly embedding accessibility, reusability, and sustainability as core evaluation dimensions. "
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The framework is already being piloted in practice through "
+					},
+					{
+						"type": "text",
+						"text": "Transformations: A DARIAH Journal",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://transformations.episciences.org/"
+								}
+							},
+							{
+								"type": "italic"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": ", a Diamond Open Access overlay journal launched in 2024 and hosted on the "
+					},
+					{
+						"type": "text",
+						"text": "Episciences",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://www.episciences.org/publishing-model/"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " platform. This practical implementation demonstrates the feasibility of the framework within real "
+					},
+					{
+						"type": "text",
+						"text": "editorial workflows",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://dariahopen.hypotheses.org/2199"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " and open peer-review environments."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The first version of the framework defines three sets of evaluation criteria:"
+					}
+				]
+			},
+			{
+				"type": "orderedList",
+				"content": [
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Data Papers"
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Workflow Papers"
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Training Materials"
+									}
+								]
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Looking ahead, the ATRIUM Peer Review Framework will be expanded with additional evaluation criteria for 3D scholarly assets, textual scholarly editions, and software and code."
+					}
+				]
+			},
+			{
+				"type": "linkButton",
+				"attrs": {
+					"label": "View the full Framework",
+					"link": [
+						{
+							"id": "section-1",
+							"type": "url",
+							"data": {
+								"href": "https://zenodo.org/records/17787916"
+							}
+						}
+					]
+				}
+			},
+			{
+				"type": "figure",
+				"attrs": {
+					"image": "atrium-t7-4-poster-7785c5",
+					"alignment": "stretch",
+					"caption": {
+						"type": "doc",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Poster ‘Building a Peer Review Evaluation Framework for Non-Traditional Research Outputs’ on "
+									},
+									{
+										"type": "text",
+										"text": "Zenodo",
+										"marks": [
+											{
+												"type": "link",
+												"attrs": {
+													"href": "https://zenodo.org/records/15967748"
+												}
+											}
+										]
+									},
+									{
+										"type": "text",
+										"text": "."
+									}
+								]
+							}
+						]
+					}
+				}
+			},
+			{
+				"type": "linkButton",
+				"attrs": {
+					"label": "View the full Framework",
+					"link": [
+						{
+							"id": "section-2",
+							"type": "url",
+							"data": {
+								"href": "https://zenodo.org/records/17787916"
+							}
+						}
+					]
+				}
+			}
+		]
+	}
+}

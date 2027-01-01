@@ -1,0 +1,356 @@
+{
+	"title": "Belgrade Center for Digital Humanities",
+	"image": "image-7b4052",
+	"summary": "Belgrade Center for Digital Humanities",
+	"content": {
+		"type": "doc",
+		"content": [
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Location:",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " Belgrade, Serbia"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Contact:",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " Irena Marinski ("
+					},
+					{
+						"type": "text",
+						"text": "irenamarinski@humanistika.org",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "mailto:irenamarinski@humanistika.org"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": ")"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The Belgrade Center for Digital Humanities (BCDH) is a leading Serbian research centre, exploring the use of computational methods in the study of traditional humanities disciplines. Founded in 2008 with a strong focus on data modelling, digital editions, standards-compliant lexicographic resources and the development of training materials, BCDH is forging an infrastructural approach to humanities computing with the goal of making historical, literary and cultural heritage as well as contemporary artistic production accessible, reusable, and open to creative computational interventions."
+					}
+				]
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 2
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Services currently offered by the infrastructure"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Based on years of national and international collaborations, BCDH has built an impressive portfolio of tools, services and datasets for exploring, processing and preserving cultural heritage objects. These include, for instance:"
+					}
+				]
+			},
+			{
+				"type": "bulletList",
+				"content": [
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Raskovnik.org: An advanced platform for querying historical and dialectological dictionaries of the Serbian language"
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Prepis.org: A platform for the transcription and display of Serbian handwritten textual heritage"
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "TEI Completer: customizable plugin for setting up and activating remote-driven autocompletions of attribute values in the oXygen XML Editor."
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "TEI Authorizer: Customizable plugin for working with authority files from within oXygen XML Editor"
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "eXist Indexer for Algolia: create, upload and incrementally sync local eXist XML indexes with Algolia’s cloud services."
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Cql-module: provides a CQL (Corpus Query Language) to XML parser for eXist DB"
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Spacy-serbian-pipeline: A pipeline for creating a language model for Serbian in spaCy"
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Cadet: a GUI application for simplifying the workflow to collect assets and train new language models using the spaCy framework"
+									}
+								]
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "BCDH has experience successfully hosting short-term scientific missions in the COST framework, as well as, more recently, TNA visits in the context of the European Lexicographic Infrastructure (ELEXIS)."
+					}
+				]
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 2
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "What this TNA offers"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Individualised access on the topic of interest of applicants which are aligned with BCDH’s expertise and offered services. Considering the importance of workflows in ATRIUM, BCDH will specifically offer TNAs with a focus on TEI and XML workflows:"
+					}
+				]
+			},
+			{
+				"type": "bulletList",
+				"content": [
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Conceptualising and modelling TEI editions with a particular focus on lexicographic datasets"
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Setting up working environments for editing digital editions, including customising XML editors for maximum efficiency and contextualised help"
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Transforming XML data with XSLT, including multi-step XProc-based workflows"
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Publication workflows with TEI Publisher"
+									}
+								]
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Selected TNA fellows will be able to interact with experts, study workflows developed and deployed at BCDH, work on their own projects, or conceptualise new projects."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "For more information on the Applications Process, please see the page for "
+					},
+					{
+						"type": "text",
+						"text": "Individual Access",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://atrium-research.eu/transnational-access-scheme-application-process-indiviudal-access"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "."
+					}
+				]
+			},
+			{
+				"type": "linkButton",
+				"attrs": {
+					"label": "Apply Now",
+					"link": [
+						{
+							"id": "section-1",
+							"type": "url",
+							"data": {
+								"href": "https://docs.google.com/forms/d/e/1FAIpQLSctI5Dw7VhUmVKQxSj7lPwGWCvEKU3oI5YlRi0Y1MihDKTXGg/viewform"
+							}
+						}
+					]
+				}
+			},
+			{
+				"type": "figure",
+				"attrs": {
+					"image": "belgrade-center-for-digital-humanities-b-ac582e",
+					"alignment": "stretch"
+				}
+			}
+		]
+	}
+}

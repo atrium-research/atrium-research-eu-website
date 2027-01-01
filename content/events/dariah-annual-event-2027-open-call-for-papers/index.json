@@ -1,0 +1,250 @@
+{
+	"title": "DARIAH Annual Event 2027: Open Call for Papers",
+	"tags": [
+		"organised"
+	],
+	"publicationDate": "2026-12-14",
+	"date": "2027-05-25",
+	"endDate": "2027-05-27",
+	"location": "Aranjuez, Spain",
+	"image": "screenshot-2026-12-14-at-12-56-32-0ab41f",
+	"bannerImage": "banner-image-3ef284",
+	"summary": "The call for papers for the DARIAH Annual Event 2027 is now open! This year's event will take place on 25-27 May, 2027 at the Universidad Rey Juan Carlos Campus de Aranjuez in Spain.",
+	"content": {
+		"type": "doc",
+		"content": [
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The call for papers for the "
+					},
+					{
+						"type": "text",
+						"text": "DARIAH Annual Event 2027",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://annualevent.dariah.eu/call-for-papers/"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " is now open! This year’s event will take place on 25-27 May, 2027 at the Universidad Rey Juan Carlos Campus de Aranjuez in Spain."
+					},
+					{
+						"type": "hardBreak"
+					},
+					{
+						"type": "hardBreak"
+					},
+					{
+						"type": "text",
+						"text": "The theme of the DARIAH Annual Event 2027 is "
+					},
+					{
+						"type": "text",
+						"text": "Infrastructural sustainability in challenging times: people, policy and practice",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": ". In this year’s conference we explore what infrastructural sustainability means for the DARIAH community at local, national, European and international level through the lens of DARIAH’s four strategic pillars: Communities, Policy, Knowledge and Technology."
+					},
+					{
+						"type": "hardBreak"
+					},
+					{
+						"type": "hardBreak"
+					},
+					{
+						"type": "text",
+						"text": "What does it take to sustain the digital infrastructures that arts and humanities research depends on? Financial pressures, technological change and environmental concerns pose challenges not only to data, software and services, but also to the communities that build, share and use them."
+					},
+					{
+						"type": "hardBreak"
+					},
+					{
+						"type": "hardBreak"
+					},
+					{
+						"type": "text",
+						"text": "The DARIAH Annual Event 2027 invites contributions exploring how infrastructures can remain accessible, dependable and responsive to research needs over time. We welcome perspectives from researchers, cultural heritage professionals, educators, infrastructure providers, technical staff and policy makers, within and beyond the DARIAH community. No formal connection to DARIAH is required."
+					},
+					{
+						"type": "hardBreak"
+					},
+					{
+						"type": "hardBreak"
+					},
+					{
+						"type": "text",
+						"text": "Across three tracks, we invite proposals for papers including research "
+					},
+					{
+						"type": "text",
+						"text": "papers",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": ", case studies, critical reflections and policy analysis, "
+					},
+					{
+						"type": "text",
+						"text": "panels",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": ", "
+					},
+					{
+						"type": "text",
+						"text": "workshops",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " and "
+					},
+					{
+						"type": "text",
+						"text": "posters & demos",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "addressing the choices involved in sustaining infrastructures. We are interested in approaches that have worked, those that have proved difficult to maintain, and what others can learn from both."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Conference tracks",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "orderedList",
+				"content": [
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Communities and research practices"
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Policy, funding and scholarly recognition"
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Data, tools and workflows"
+									}
+								]
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Deadline for submissions: 25 January 2027 (no extension will be given)",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Submit your contributions here",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://www.conftool.pro/dariah2027/"
+								}
+							},
+							{
+								"type": "bold"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "figure",
+				"attrs": {
+					"image": "screenshot-2026-12-14-at-12-56-32-0ab41f",
+					"alignment": "center"
+				}
+			}
+		]
+	}
+}

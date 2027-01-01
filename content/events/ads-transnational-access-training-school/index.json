@@ -1,0 +1,217 @@
+{
+	"title": "ADS Transnational Access Training School",
+	"tags": [
+		"organised"
+	],
+	"publicationDate": "2026-09-17",
+	"date": "2026-10-12",
+	"endDate": "2026-10-16",
+	"location": "York, UK",
+	"image": "ads-transnational-access-training-school-a57f8c",
+	"bannerImage": "banner-image-3ef284",
+	"summary": "ADS Transnational Access Training School**",
+	"content": {
+		"type": "doc",
+		"content": [
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Linked Open Data and Semantic Mapping: Publishing your archaeological data to ARIADNE."
+					},
+					{
+						"type": "hardBreak"
+					},
+					{
+						"type": "hardBreak"
+					},
+					{
+						"type": "text",
+						"text": "This five day training school will instruct participants with the understanding and practical skills needed for semantic data mapping of archaeological and heritage data. This training school will focus on how to map data and aggregate it to the ARIADNE portal, a central point of access to digital archives and online resources related to archaeology and heritage from throughout Europe."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "No previous experience is necessary, however, participants will be required to have a real-world dataset that they would like to map to the ARIADNE Portal."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Topics covered in this training school will include:"
+					}
+				]
+			},
+			{
+				"type": "bulletList",
+				"content": [
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "An Introduction to Linked Open Data"
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "The principles of semantic data integration"
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "The ARIADNE Portal, CIDOC-CRM and the AO-Cat Ontology"
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Preparing your data to map to the ARIADNE Portal"
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "How to use ARIADNE’s mapping tools and resources\\"
+									}
+								]
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Please see the "
+					},
+					{
+						"type": "text",
+						"text": "Information",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://nickyjgarland.github.io/tna-training-school-2026/info.html"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " page for more details."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The training school is provided as part of the "
+					},
+					{
+						"type": "text",
+						"text": "ATRIUM",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://atrium-research.eu/travel-grants/"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " Project’s Transnational Access scheme and is hosted by the "
+					},
+					{
+						"type": "text",
+						"text": "Archaeology Data Service,",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://archaeologydataservice.ac.uk/"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " a digital repository hosted by the "
+					},
+					{
+						"type": "text",
+						"text": "Department of Archaeology at the University of York.",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://www.york.ac.uk/archaeology/"
+								}
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "This annual program will run from 2024 through 2026, welcoming up to 10 participants each year for an intensive one-week training experience."
+					}
+				]
+			}
+		]
+	}
+}

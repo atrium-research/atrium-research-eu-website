@@ -1,0 +1,405 @@
+{
+	"title": "Archaeological Information System of The Czech Republic, Institute of Archaeology of the Czech Academy of Sciences",
+	"image": "image-7b4052",
+	"summary": "Archaeological Information System of The Czech Republic, Institute of Archaeology of the Czech Academy of Sciences",
+	"content": {
+		"type": "doc",
+		"content": [
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Location:",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " Institute of Archaeology of the Czech Academy of Sciences, Brno, Czechia"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Contact:",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " Petr Pajdla ("
+					},
+					{
+						"type": "text",
+						"text": "pajdla@arub.cz",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "mailto:pajdla@arub.cz"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": ")"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "AIS CR serves as a central public service dedicated to securely managing archaeological data at the national level in the Czech Republic. It actively promotes the dissemination, synergistic utilisation, and accessibility of this data for both scientific and general purposes. By integrating various components of the archaeological information collection and distribution process, AIS CR addresses legal aspects related to fieldwork, supports education, and manages the preservation and availability of primary research data. These records are crucial as they represent the sole remaining documentation of archaeological contexts, many of which have been irreversibly impacted by construction activities. The main objective is to implement a universal information system within the practices of archaeological institutions, enrich it with additional data and facilitate its integration with other sources. Currently, AMCR contains essential information on all planned, ongoing, and completed fieldwork in the Czech Republic, along with their outcomes. AIS CR has established a dedicated team of data experts advocating for substantial changes in archaeological research approaches and archive management. Their efforts have significantly contributed to increasing the accessibility of Czech archaeological data through an open access regime. Furthermore, AIS CR actively participates in international research projects and initiatives, fostering data integration, promoting sharing standards, eliminating barriers to international data use, and disseminating best practices based on FAIR data principles in archaeological data archiving."
+					}
+				]
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 2
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Services currently offered by the infrastructure"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "AIS CR is an umbrella platform encompassing tools and services designed for recording and managing archaeological fieldwork. It facilitates the publication of fieldwork-related data and documents, and offers a formal framework for citizen science operations and result recording. Additionally, AIS CR supports education, promotes data sharing, and advocates for best practices in the discipline. This unique set of services and information provided by AIS CR is valuable for research, teaching historical fields, and heritage care. It grants access to cultural heritage for conservation and tourism, aids in land-use planning, reduces costs associated with construction and industrial interventions, and advances digital humanities technologies. AIS CR offers linked and accessible information on archaeological heritage and the historical landscape, contributing to the formation of cultural identity. Centralised collection and provision of information on archaeological projects, fieldworks, and sites, including project documentation, fieldwork reports, photographs, maps, plans, and expert reports, empower public administration bodies and professional archaeologists to fulfil their obligations under the State Heritage Care Act."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "AIS CR also assists development companies and investors in planning and assessing risks in areas of interest. The AIS CR team provides training and lectures to the archaeological community, the citizen science community and the public, and offers expertise in archival processing of documents and in data stewardship in general."
+					}
+				]
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 2
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "What can you work on during your TNA visit?"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "A one-week TNA visit to AIS CR in Brno can be tailored to the visitor’s research interests, professional background and specific needs. Rather than following a fixed training programme, visitors can work directly with AIS CR experts on a selected topic or on a concrete data-management or digital research challenge related to their own research or institution."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Possible areas of work include:"
+					}
+				]
+			},
+			{
+				"type": "bulletList",
+				"content": [
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Archaeological data management and FAIRification",
+										"marks": [
+											{
+												"type": "bold"
+											}
+										]
+									},
+									{
+										"type": "text",
+										"text": " – exploring workflows for organising, documenting, preserving and publishing archaeological research data according to FAIR principles."
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Digital archaeological archives and repositories",
+										"marks": [
+											{
+												"type": "bold"
+											}
+										]
+									},
+									{
+										"type": "text",
+										"text": " – hands-on introduction to the Archaeological Map of the Czech Republic (AMCR) and the AMCR Digital Archive, including workflows for managing fieldwork documentation, legacy data and born-digital records."
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Data stewardship and institutional RDM",
+										"marks": [
+											{
+												"type": "bold"
+											}
+										]
+									},
+									{
+										"type": "text",
+										"text": " – discussing practical approaches to research data management, data policies, responsibilities, metadata, licensing, repository selection and long-term preservation."
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "FAIR and open archaeological data",
+										"marks": [
+											{
+												"type": "bold"
+											}
+										]
+									},
+									{
+										"type": "text",
+										"text": " – working with metadata standards, persistent identifiers, data licensing, interoperability and approaches to making archaeological datasets findable, accessible and reusable."
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Citizen science and archaeological data",
+										"marks": [
+											{
+												"type": "bold"
+											}
+										]
+									},
+									{
+										"type": "text",
+										"text": " – exploring AMCR-PAS as a case study of integrating data created through cooperation between professional archaeology and the public into a national archaeological information infrastructure."
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Digital processing and enrichment of archaeological archives",
+										"marks": [
+											{
+												"type": "bold"
+											}
+										]
+									},
+									{
+										"type": "text",
+										"text": " – exploring approaches to digitisation, OCR/HTR, structuring and automated enrichment of archaeological documentation and legacy collections, including methods supporting advanced search and reuse."
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Computer vision and machine learning for archaeological images",
+										"marks": [
+											{
+												"type": "bold"
+											}
+										]
+									},
+									{
+										"type": "text",
+										"text": " – exploring the use of computer vision and machine-learning methods for the analysis, classification and retrieval of archaeological images. Visitors can experiment with workflows for preparing and annotating image datasets, training and evaluating image-classification models, and applying AI-assisted approaches to large archaeological image collections. Depending on their interests and experience, they may work with AIS CR data or bring their own image dataset and use case."
+									}
+								]
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Where appropriate, visitors are encouraged to bring "
+					},
+					{
+						"type": "text",
+						"text": "their own dataset, workflow, institutional policy or data-management problem",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " and use the stay to develop a practical solution together with AIS CR specialists."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "A typical visit may combine individual consultations, hands-on work with AIS CR tools and workflows, discussions with data specialists and archaeologists, and focused work on the visitor’s own use case. The precise programme is agreed in advance according to the visitor’s objectives."
+					}
+				]
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 3
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Who is the visit for?"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The TNA is particularly suitable for archaeologists, digital humanities researchers, data stewards, repository and archive professionals, heritage specialists, and researchers or research-support staff interested in archaeological data management, digital archives, FAIR data, and computational methods for archaeological research."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "No previous experience with AIS CR is required. The content of the visit can be adapted to different levels of technical expertise."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "For more information on the Applications Process, please see the page for "
+					},
+					{
+						"type": "text",
+						"text": "Individual Access",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://atrium-research.eu/transnational-access-scheme-application-process-indiviudal-access"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "."
+					}
+				]
+			},
+			{
+				"type": "linkButton",
+				"attrs": {
+					"label": "Apply Now",
+					"link": [
+						{
+							"id": "section-1",
+							"type": "url",
+							"data": {
+								"href": "https://docs.google.com/forms/d/e/1FAIpQLSctI5Dw7VhUmVKQxSj7lPwGWCvEKU3oI5YlRi0Y1MihDKTXGg/viewform"
+							}
+						}
+					]
+				}
+			},
+			{
+				"type": "figure",
+				"attrs": {
+					"image": "image-10cf80",
+					"alignment": "stretch"
+				}
+			}
+		]
+	}
+}

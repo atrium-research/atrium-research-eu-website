@@ -1,0 +1,13 @@
+{
+	"title": "News",
+	"image": "banner-image-0eaf24",
+	"summary": "News",
+	"content": {
+		"type": "doc",
+		"content": [
+			{
+				"type": "paragraph"
+			}
+		]
+	}
+}

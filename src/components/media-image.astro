@@ -1,0 +1,45 @@
+---
+/**
+ * An image in the media library.
+ *
+ * `<CmsImage>` always links to the `/media` route, which resizes images on request. Most public pages are prerendered,
+ * so they use images optimised at build time instead. Pages which are rendered on request, e.g. previews, leave images
+ * to the cms: these can be uploaded after the build, and `scripts/prune-assets.ts` removes originals from the build.
+ */
+
+import CmsImage from "@acdh-oeaw/cms/astro/components/cms-image.astro";
+import type { ImageMetadata } from "astro";
+import { Image } from "astro:assets";
+
+interface Props {
+	/** Defaults to the alternative text in the media library. */
+	alt?: string;
+	class?: string;
+	id: string;
+	loading?: "eager" | "lazy";
+	sizes?: string;
+	widths?: Array<number>;
+}
+
+const { alt, class: className, id, loading, sizes, widths } = Astro.props;
+
+const images = import.meta.glob<{ default: ImageMetadata }>(
+	"/content/media/*/*.{avif,gif,jpg,png,svg,webp}",
+);
+
+const entry = await Astro.locals.content.entry("media", id);
+const image = entry != null && Astro.isPrerendered ? images[`/${entry.data.key}`] : undefined;
+---
+
+{entry == null ? null : image != null ? (
+	<Image
+		alt={alt ?? entry.data.alt}
+		class={className}
+		loading={loading}
+		sizes={sizes}
+		src={image()}
+		widths={widths}
+	/>
+) : (
+	<CmsImage alt={alt} class={className} id={id} loading={loading} sizes={sizes} />
+)}

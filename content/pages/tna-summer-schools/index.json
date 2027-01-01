@@ -1,0 +1,763 @@
+{
+	"title": "TNA Summer Schools",
+	"image": "banner-image-02d4dc",
+	"summary": "Apply for grants to ATRIUM summer schools with the TNA scheme",
+	"content": {
+		"type": "doc",
+		"content": [
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "ATRIUM offers fully funded placements at summer schools run by ATRIUM host organisations through the Transnational Access (TNA) scheme."
+					}
+				]
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 2
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Deadlines"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The sixth and final Call for TNA Summer School Applications is now closed. No further applications will be accepted under this scheme.",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Applications for the 2027 Summer Schools are currently being assessed, and applicants will be notified of decisions directly."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Applications to Individual Access placements are available on a rolling basis - please see "
+					},
+					{
+						"type": "text",
+						"text": "the information pages for more details",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://atrium-research.eu/tna-individual-access/"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "For more information on the application process, including eligibility and evaluation criteria, please see the "
+					},
+					{
+						"type": "text",
+						"text": "Application Process page",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://atrium-research.eu/transnational-access-scheme-application-process-summer-schools"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "."
+					}
+				]
+			},
+			{
+				"type": "horizontalRule"
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 2
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Upcoming Summer Schools"
+					}
+				]
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 3
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Summer Schools 2027 (applications closed, decisions pending)"
+					}
+				]
+			},
+			{
+				"type": "bulletList",
+				"content": [
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "CLARIN:EL, Greek National Infrastructure for Language Resources & Technologies, ATHENA RC",
+										"marks": [
+											{
+												"type": "link",
+												"attrs": {
+													"href": "https://atrium-research.eu/clarinel-greek-national-infrastructure-for-language-resources-technologies-hosted-by-institute-for-language-and-speech-processing-athena-rc-athens-greece-summerschool-2027"
+												}
+											}
+										]
+									},
+									{
+										"type": "text",
+										"text": " – Athens, Greece – 14th to 18th June 2027 – "
+									},
+									{
+										"type": "text",
+										"text": "Language Technology and Artificial Intelligence for Digital Humanities",
+										"marks": [
+											{
+												"type": "bold"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Digital Research Infrastructure for Language Technologies, Arts and Humanities (LINDAT/CLARIAH-CZ), Charles University",
+										"marks": [
+											{
+												"type": "link",
+												"attrs": {
+													"href": "entry:pages/digital-research-infrastructure-for-language-technologies-arts-and-humanities-charles-university-prague-czechia-summer-school-2027"
+												}
+											}
+										]
+									},
+									{
+										"type": "text",
+										"text": " - Prague, Czechia – 12th to 23rd July 2027 - "
+									},
+									{
+										"type": "text",
+										"text": "Data Artificial Intelligence for the Humanities",
+										"marks": [
+											{
+												"type": "link",
+												"attrs": {
+													"href": "https://ufal.mff.cuni.cz/events/atrium-summer-school-2027-artificial-intelligence-humanities"
+												}
+											},
+											{
+												"type": "bold"
+											}
+										]
+									}
+								]
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 2
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Past Summer Schools"
+					}
+				]
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 3
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Summer Schools 2026"
+					}
+				]
+			},
+			{
+				"type": "bulletList",
+				"content": [
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Archaeological Information System of the Czech Republic (AIS CR)",
+										"marks": [
+											{
+												"type": "link",
+												"attrs": {
+													"href": "entry:pages/archaeological-information-system-of-the-czech-republic-institute-of-archaeology-of-the-czech-academy-of-sciences-brno-institute-of-archaeology-of-the-czech-academy-of-sciences-brno-czech-machine-learning"
+												}
+											}
+										]
+									},
+									{
+										"type": "text",
+										"text": " - Brno, Czechia –  14th to 18th September 2026 – "
+									},
+									{
+										"type": "text",
+										"text": "Computer Vision in Archaeology",
+										"marks": [
+											{
+												"type": "link",
+												"attrs": {
+													"href": "https://arup-cas.github.io/atrium-school-ml/"
+												}
+											},
+											{
+												"type": "bold"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "CLARIN:EL, Greek National Infrastructure for Language Resources & Technologies, ATHENA RC",
+										"marks": [
+											{
+												"type": "link",
+												"attrs": {
+													"href": "https://atrium-research.eu/clarinel-greek-national-infrastructure-for-language-resources-technologies-hosted-by-institute-for-language-and-speech-processing-athena-rc-athens-greece-summerschool"
+												}
+											}
+										]
+									},
+									{
+										"type": "text",
+										"text": " – Athens, Greece – 21st to 25th September 2026 – "
+									},
+									{
+										"type": "text",
+										"text": "Language Technology and Artificial Intelligence for Digital Humanities",
+										"marks": [
+											{
+												"type": "link",
+												"attrs": {
+													"href": "https://atrium-athenarc.github.io/atrium-summer-school-2026/"
+												}
+											},
+											{
+												"type": "bold"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Archaeology Data Service (ADS)",
+										"marks": [
+											{
+												"type": "link",
+												"attrs": {
+													"href": "entry:pages/archaeology-data-service-university-of-york-york-united-kingdom-2026"
+												}
+											}
+										]
+									},
+									{
+										"type": "text",
+										"text": " - York, UK – 12th to 16th October 2026 - "
+									},
+									{
+										"type": "text",
+										"text": "Linked Open Data and Semantic Mapping: Publishing your archaeological data to ARIADNE",
+										"marks": [
+											{
+												"type": "link",
+												"attrs": {
+													"href": "https://nickyjgarland.github.io/tna-training-school-2026/"
+												}
+											},
+											{
+												"type": "bold"
+											}
+										]
+									}
+								]
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 3
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Summer Schools 2025"
+					}
+				]
+			},
+			{
+				"type": "bulletList",
+				"content": [
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Digital Research Infrastructure for Language Technologies, Arts and Humanities (LINDAT/CLARIAH-CZ), Charles University",
+										"marks": [
+											{
+												"type": "link",
+												"attrs": {
+													"href": "entry:pages/digital-research-infrastructure-for-language-technologies-arts-and-humanities-charles-university-prague-czechia-summer-school"
+												}
+											}
+										]
+									},
+									{
+										"type": "text",
+										"text": " - Prague, Czechia – 4th to 15th August 2025 - "
+									},
+									{
+										"type": "text",
+										"text": "Data Literacy with R for Students of Humanities",
+										"marks": [
+											{
+												"type": "bold"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "CREMMA HTR facility at Inria research centre",
+										"marks": [
+											{
+												"type": "link",
+												"attrs": {
+													"href": "entry:pages/cremma-htr-facility-at-inria-research-centre-paris-france-2025"
+												}
+											}
+										]
+									},
+									{
+										"type": "text",
+										"text": " - Lyon, France - 3rd to 5th September 2025 - "
+									},
+									{
+										"type": "text",
+										"text": "TranscriboQuest 2025",
+										"marks": [
+											{
+												"type": "link",
+												"attrs": {
+													"href": "https://transcriboquest.sciencesconf.org/"
+												}
+											},
+											{
+												"type": "bold"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Archaeological Information System of the Czech Republic (AIS CR)",
+										"marks": [
+											{
+												"type": "link",
+												"attrs": {
+													"href": "entry:pages/archaeological-information-system-of-the-czech-republic-institute-of-archaeology-of-the-czech-academy-of-sciences-brno-institute-of-archaeology-of-the-czech-academy-of-sciences-brno-czech-3d"
+												}
+											}
+										]
+									},
+									{
+										"type": "text",
+										"text": " - Brno, Czechia – 15–19 September 2025 – "
+									},
+									{
+										"type": "text",
+										"text": "ATRIUM 3D training school",
+										"marks": [
+											{
+												"type": "link",
+												"attrs": {
+													"href": "https://arup-cas.github.io/atrium-school3d/"
+												}
+											},
+											{
+												"type": "bold"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Archaeology Data Service (ADS)",
+										"marks": [
+											{
+												"type": "link",
+												"attrs": {
+													"href": "entry:pages/archaeology-data-service-university-of-york-york-united-kingdom-2025"
+												}
+											}
+										]
+									},
+									{
+										"type": "text",
+										"text": " - York, UK – 10th to 14th Nov 2025 - "
+									},
+									{
+										"type": "text",
+										"text": "ADS Training School in Data Management and Digital Preservation",
+										"marks": [
+											{
+												"type": "link",
+												"attrs": {
+													"href": "https://nickyjgarland.github.io/tna-training-school-2025/"
+												}
+											},
+											{
+												"type": "bold"
+											}
+										]
+									}
+								]
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 3
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Summer Schools 2024"
+					}
+				]
+			},
+			{
+				"type": "bulletList",
+				"content": [
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "CREMMA HTR facility at Inria research centre",
+										"marks": [
+											{
+												"type": "link",
+												"attrs": {
+													"href": "entry:pages/cremma-htr-facility-at-inria-research-centre-paris-france"
+												}
+											}
+										]
+									},
+									{
+										"type": "text",
+										"text": " - Lyon, France - 11th to 12th September 2024 - "
+									},
+									{
+										"type": "text",
+										"text": "TranscriboQuest 2024",
+										"marks": [
+											{
+												"type": "bold"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Archaeological Information System of the Czech Republic (AIS CR)",
+										"marks": [
+											{
+												"type": "link",
+												"attrs": {
+													"href": "https://atrium-research.eu/archaeological-information-system-of-the-czech-republic-institute-of-archaeology-of-the-czech-academy-of-sciences-brno-institute-of-archaeology-of-the-czech-academy-of-sciences-prague-brno-czech"
+												}
+											}
+										]
+									},
+									{
+										"type": "text",
+										"text": " - Brno, Czechia – 16th to 20th September 2024 – "
+									},
+									{
+										"type": "text",
+										"text": "atRium Training School",
+										"marks": [
+											{
+												"type": "bold"
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Archaeology Data Service (ADS)",
+										"marks": [
+											{
+												"type": "link",
+												"attrs": {
+													"href": "https://atrium-research.eu/archaeology-data-service-university-of-york-york-united-kingdom"
+												}
+											}
+										]
+									},
+									{
+										"type": "text",
+										"text": " - York, UK – 11th to 15th November 2024 - "
+									},
+									{
+										"type": "text",
+										"text": "ADS Training School in Data Stewardship",
+										"marks": [
+											{
+												"type": "bold"
+											}
+										]
+									}
+								]
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "horizontalRule"
+			},
+			{
+				"type": "grid",
+				"attrs": {
+					"layout": "one-two-columns",
+					"alignment": "stretch",
+					"items": [
+						{
+							"alignment": "stretch",
+							"content": {
+								"type": "doc",
+								"content": [
+									{
+										"type": "figure",
+										"attrs": {
+											"image": "screenshot-2024-10-31-at-08-47-56-81229c",
+											"alignment": "stretch",
+											"caption": {
+												"type": "doc",
+												"content": [
+													{
+														"type": "paragraph",
+														"content": [
+															{
+																"type": "text",
+																"text": "atRium Training School in Brno, 16 – 20.09.24"
+															}
+														]
+													}
+												]
+											}
+										}
+									}
+								]
+							}
+						},
+						{
+							"alignment": "center",
+							"content": {
+								"type": "doc",
+								"content": [
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Want to know what a TNA placement looks like? Have a read of testimonials from former TNA recipients through the "
+											},
+											{
+												"type": "text",
+												"text": "TNA blog",
+												"marks": [
+													{
+														"type": "link",
+														"attrs": {
+															"href": "entry:pages/blog"
+														}
+													},
+													{
+														"type": "bold"
+													}
+												]
+											},
+											{
+												"type": "text",
+												"text": "."
+											}
+										]
+									},
+									{
+										"type": "paragraph",
+										"content": [
+											{
+												"type": "text",
+												"text": "Want a more tailored placement and to choose your own timings? Find out more about designing your own research stay through "
+											},
+											{
+												"type": "text",
+												"text": "Individual Access",
+												"marks": [
+													{
+														"type": "link",
+														"attrs": {
+															"href": "https://atrium-research.eu/tna-individual-access/"
+														}
+													}
+												]
+											},
+											{
+												"type": "text",
+												"text": "."
+											}
+										]
+									}
+								]
+							}
+						}
+					]
+				}
+			}
+		]
+	}
+}

@@ -1,0 +1,576 @@
+{
+	"title": "Reusing Bibliographic Content: My Experience at the Institute of Literary Research of the Polish Academy of Sciences and the Digital Research Infrastructure for the Humanities in Poznan",
+	"publicationDate": "2025-01-06",
+	"image": "screenshot-2025-01-06-at-10-19-03-010c1f",
+	"bannerImage": "banner-image-ddd686",
+	"authors": [
+		"Gustavo Candela"
+	],
+	"summary": "ATRIUM's Transnational Access Scheme grants offer fully funded placements across Europe for researchers. It offers the possibility to visit a country and work at a research host institution during a period of 1-2 weeks.",
+	"content": {
+		"type": "doc",
+		"content": [
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Introduction",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "ATRIUM’s Transnational Access Scheme grants offer fully funded placements across Europe for researchers. It offers the possibility to visit a country and work at a research host institution during a period of 1-2 weeks. I found this project by chance and I knew I wanted to try. I think these experiences enrich not only your academic and professional CV but also you as a person since you have the opportunity to know another culture, language and people."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "First of all, I found out about ATRIUM’s TNA on social media when I was finishing my lessons late in April. My background is based on the publication and reuse of bibliographic metadata. I found a host organisation offering this kind of data, the Polish Literary Bibliography/European Literary Bibliography (IBL–PAN) at the Institute of Literary Research of the Polish Academy of Sciences. I also discovered that the code created as part of my work could be hosted and run in cloud infrastructures provided by institutions such as the Digital Research Infrastructure for the Humanities (eHum PSNC), at the Poznan Supercomputing and Networking Center which was also a host institution. I thought this could be an excellent combination of rich data and a cloud environment. In addition, I did not know much about Poland as a country and this could also be an opportunity for networking."
+					}
+				]
+			},
+			{
+				"type": "figure",
+				"attrs": {
+					"image": "screenshot-2025-01-06-at-10-18-04-fbb75c",
+					"alignment": "center",
+					"caption": {
+						"type": "doc",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Polish vehicle"
+									}
+								]
+							}
+						]
+					}
+				}
+			},
+			{
+				"type": "figure",
+				"attrs": {
+					"image": "screenshot-2025-01-06-at-10-18-17-12110d",
+					"alignment": "center",
+					"caption": {
+						"type": "doc",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Tram"
+									}
+								]
+							}
+						]
+					}
+				}
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Day 1",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "We started at the Institute of Literary Research of the Polish Academy of Sciences with an introduction by Tomasz Umerle, Cezary Rosiński and Arek Margraf. The introduction was followed by a presentation by Professor Iwona Kasperska describing her work based on Digital Humanities. Next, I introduced my work concerning the reuse and publication of digital collections suitable for computational use based on the "
+					},
+					{
+						"type": "text",
+						"text": "Collections as data principles",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://collectionsasdata.github.io/"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " and the "
+					},
+					{
+						"type": "text",
+						"text": "International GLAM Labs community",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://glamlabs.io/"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": ". I have to admit that I was excited and the first meeting was very productive and successful!"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Day 2-5",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The following days were devoted to the exchange of knowledge, issues, interfaces, infrastructures, etc. First, the "
+					},
+					{
+						"type": "text",
+						"text": "European Literary Bibliography project",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://literarybibliography.eu/en/"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " was introduced as the main database to be used during my visit. I learned how the database was built, as well how the data could be extracted in order to be reused."
+					}
+				]
+			},
+			{
+				"type": "figure",
+				"attrs": {
+					"image": "screenshot-2025-01-06-at-10-18-33-6e2e17",
+					"alignment": "stretch",
+					"caption": {
+						"type": "doc",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Meeting notes describing the work"
+									}
+								]
+							}
+						]
+					}
+				}
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Arek Margraf introduced the Poznan Supercomputing and Networking Center and how I could use this infrastructure for the output of my visit. I planned to create a "
+					},
+					{
+						"type": "text",
+						"text": "Jupyter Notebook collection",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://gitlab.pcss.pl/dl-team/atrium/tna01/"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " that could be run in cloud services such as the ones provided by PSNC. We noticed that this could be an excellent idea when working with large datasets. I discovered that they had the same issues in terms of metadata, enrichment and reuse that I experienced in my previous work at the "
+					},
+					{
+						"type": "text",
+						"text": "Biblioteca Virtual Miguel de Cervantes",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://data.cervantesvirtual.com/"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": ". I shared with them the knowledge and ideas that I had in order to improve and enhance the project. Several ideas emerged based on Wikidata, Collections as data, "
+					},
+					{
+						"type": "text",
+						"text": "FAIR",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://www.go-fair.org/fair-principles/"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " and "
+					},
+					{
+						"type": "text",
+						"text": "CARE",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://www.gida-global.org/care"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " principles. In parallel, I started to work on the extraction of the datasets and the implementation of the reproducible code."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Day 6-15",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "I started the next 2 weeks at PSNC. Just after lunch we had a tour of the center, specifically the digitisation lab, the digital sound lab and the quantum center. It was amazing to see the quantum computer and the impressive work that they do!"
+					}
+				]
+			},
+			{
+				"type": "figure",
+				"attrs": {
+					"image": "screenshot-2025-01-06-at-10-19-03-010c1f",
+					"alignment": "center",
+					"caption": {
+						"type": "doc",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "PSNC entrance"
+									}
+								]
+							}
+						]
+					}
+				}
+			},
+			{
+				"type": "figure",
+				"attrs": {
+					"image": "screenshot-2025-01-06-at-10-19-15-ae8916",
+					"alignment": "center",
+					"caption": {
+						"type": "doc",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "The Digitisation Lab"
+									}
+								]
+							}
+						]
+					}
+				}
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "During the last part of my visit I focused on the implementation of the Jupyter Notebook collection to show how to transform the extracted datasets as Collections as data. While finalising the work I drafted a "
+					},
+					{
+						"type": "text",
+						"text": "research article describing all the steps",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://doi.org/10.5281/zenodo.14106706"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": ", considering that this could be a nice and valuable output of my visit. In order to assess our results, we had a last meeting with Professor Iwona Kasperska. We presented her all the work that we did in order to check its value for DH researchers. We had a very interesting meeting in which we shaped potential DH research scenarios thanks to her help and knowledge."
+					}
+				]
+			},
+			{
+				"type": "figure",
+				"attrs": {
+					"image": "screenshot-2025-01-06-at-10-19-31-997b06",
+					"alignment": "center",
+					"caption": {
+						"type": "doc",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Digital Humanities research scenarios proposal based on the content provided by the EBL"
+									}
+								]
+							}
+						]
+					}
+				}
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Conclusions",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The ATRIUM TNA Scheme is an excellent opportunity for networking with other professionals. Thanks to the advice of the host institutions, I had the opportunity to visit the "
+					},
+					{
+						"type": "text",
+						"text": "Enigma Cipher Centre",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://csenigma.pl/en/"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": ", the "
+					},
+					{
+						"type": "text",
+						"text": "European Solidarity Centre",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://ecs.gda.pl/en/"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " and several cities in Poland such as Gdansk, Sopot, Torun and Wroclaw. I would like to thank the host institutions for their kindness, time and interest. I really enjoyed the learning and sharing experience!"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Some notable outputs that came out of the TNA scheme were:"
+					}
+				]
+			},
+			{
+				"type": "bulletList",
+				"content": [
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Making GLAM resources more accessible and reusable: a FAIR case study on European Literary Bibliography",
+										"marks": [
+											{
+												"type": "link",
+												"attrs": {
+													"href": "https://transformations.episciences.org/articles/14729"
+												}
+											}
+										]
+									},
+									{
+										"type": "text",
+										"text": ", an article in "
+									},
+									{
+										"type": "text",
+										"text": "Transformations: A DARIAH Journal",
+										"marks": [
+											{
+												"type": "italic"
+											}
+										]
+									},
+									{
+										"type": "text",
+										"text": " by Gustavo Candela, Cezary Rosiński, Arkadiusz Margraf. This study presents a reproducible framework for publishing and reusing bibliographic metadata from GLAM, focusing on the European Literary Bibliography. It emphasizes Linked Open Data transformation, metadata enrichment, and computational reuse via Jupyter Notebooks. Key contributions include a framework, DH research scenarios, and tools enabling scholarly exploration of bibliographic collections."
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "The poster "
+									},
+									{
+										"type": "text",
+										"text": "‘Using Wikidata in the European Literary Bibliography’",
+										"marks": [
+											{
+												"type": "link",
+												"attrs": {
+													"href": "https://commons.wikimedia.org/wiki/File:Using_Wikidata_in_the_European_Literary_Bibliography.pdf"
+												}
+											}
+										]
+									},
+									{
+										"type": "text",
+										"text": ", available on Wikimedia Commons"
+									}
+								]
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "figure",
+				"attrs": {
+					"image": "screenshot-2025-01-06-at-10-19-47-2bb686",
+					"alignment": "center",
+					"caption": {
+						"type": "doc",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "European Solidarity Centre",
+										"marks": [
+											{
+												"type": "link",
+												"attrs": {
+													"href": "https://ecs.gda.pl/en/"
+												}
+											}
+										]
+									}
+								]
+							}
+						]
+					}
+				}
+			},
+			{
+				"type": "figure",
+				"attrs": {
+					"image": "screenshot-2025-01-06-at-10-20-10-9c8961",
+					"alignment": "center",
+					"caption": {
+						"type": "doc",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Enigma Machine"
+									}
+								]
+							}
+						]
+					}
+				}
+			}
+		]
+	}
+}

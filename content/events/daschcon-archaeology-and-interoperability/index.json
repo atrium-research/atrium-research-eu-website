@@ -1,0 +1,116 @@
+{
+	"title": "DaSCHCon: Archaeology & Interoperability",
+	"tags": [
+		"presented-at"
+	],
+	"publicationDate": "2024-08-08",
+	"date": "2024-10-23",
+	"location": "Bern, Switzerland",
+	"image": "daschcon-archaeology-and-interoperabilit-0978a2",
+	"bannerImage": "banner-image-3ef284",
+	"summary": "ATRIUM has the pleasure to be presented at the DaSCHCon 2024, where Émilie Pagé-Perron will present how the ARIADNE Portal is at the heart of the ATRIUM project.",
+	"content": {
+		"type": "doc",
+		"content": [
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "ATRIUM has the pleasure to be presented at the "
+					},
+					{
+						"type": "text",
+						"text": "DaSCHCon 2024",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://www.dasch.swiss/post/daschcon-2024-on-archaeology-interoperability"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": ", dedicated to exploring data interoperability and data quality in archaeology."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Émilie Pagé-Perron (University of York) and Anne Baillot (DARIAH-EU) will present how the "
+					},
+					{
+						"type": "text",
+						"text": "ARIADNE Portal",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://portal.ariadne-infrastructure.eu"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " is at the heart of the ATRIUM project."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The ARIADNE portal, a Linked Open Data powered metadata aggregation platform, is the fruit of 12 years of development, part of the ARIADNE research infrastructure. Through its accessible portal which includes a search engine, map and timeline tools, and powerful filters, researchers and an interested public can discover archaeology-related datasets based on different classification criteria."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Through the ATRIUM project, the ARIADNE knowledge graph will enable further interoperability in archaeological research. As the project will produce workflows that address challenges regarding text, image, 3D, sound, and geospatial data, the portal will be extended to accommodate the discoverability of the related datasets. In practice, users will profit from enriched metadata, greatly increasing the discoverability of the resources concerned, and the possibility of further direct interaction with distant datasets, for example through a IIIF viewer displaying images from various providers side by side."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Authors: Émilie Pagé-Perron (University of York), Julian Richards (University of York), Anne Baillot (DARIAH-EU)"
+					}
+				]
+			},
+			{
+				"type": "linkButton",
+				"attrs": {
+					"label": "Register here",
+					"link": [
+						{
+							"id": "section-1",
+							"type": "url",
+							"data": {
+								"href": "https://docs.google.com/forms/d/e/1FAIpQLScDXs35Fm06Ma2UA7kBZLCOhME0GkLI9IzR3sI3SQX8ojxCSw/viewform"
+							}
+						}
+					]
+				}
+			},
+			{
+				"type": "figure",
+				"attrs": {
+					"image": "daschcon-archaeology-and-interoperabilit-53a4b0",
+					"alignment": "stretch"
+				}
+			}
+		]
+	}
+}

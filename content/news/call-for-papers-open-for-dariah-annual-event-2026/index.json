@@ -1,0 +1,394 @@
+{
+	"title": "Call for Papers Open for DARIAH Annual Event 2026",
+	"publicationDate": "2025-12-04",
+	"image": "dariah-annual-event-2026-banner-f75f27",
+	"bannerImage": "banner-image-0eaf24",
+	"summary": "The DARIAH Annual Event 2026 takes place from 26-29 May 2026 in Rome, Italy. The call for papers is currently open until 22nd December.",
+	"content": {
+		"type": "doc",
+		"content": [
+			{
+				"type": "figure",
+				"attrs": {
+					"image": "dariah-annual-event-2026-banner-f75f27",
+					"alignment": "center"
+				}
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The DARIAH Annual Event 2026 will take place on "
+					},
+					{
+						"type": "text",
+						"text": "May 26th to May 29th",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " in Rome, Italy. The host for this year’s event is "
+					},
+					{
+						"type": "text",
+						"text": "CNR: Consiglio Nazionale delle Ricerche",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://www.cnr.it/en"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": ". May 26th will be a day for DARIAH internal meetings, followed by the main conference on May 27th to May 29th."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "This year’s event will explore the topic of "
+					},
+					{
+						"type": "text",
+						"text": "Digital Arts and Humanities With and For Society: Building Infrastructures of Engagement",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "."
+					}
+				]
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 4
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Call for Papers",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The theme of DARIAH’s 2026 Annual Event is to explore digitally-enabled research through a public and participatory lens, focusing on who research is for, what are its social and public benefits, and how research can serve to create new dialogues within the public sphere. DARIAH seeks to foster exchanges on how digital infrastructures, networks and collaborative methods can enable and sustain forms of scholarship that are open, flexible and socially responsive. A way to frame this is through the concept of hybridity: an intermingling of ‘disciplines, technological and cultural practices’ which embed within them the goal of connectivity. This may be connectivity of the university or memory institutions with society through collaborative and joint engagements, or it might be providing alternative spaces for/where people can connect and interact through a hybrid network of physical and technology-mediated encounters to co-construct knowledge.’"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Whether through scholarly reflections, concrete case studies, theoretical contributions, or policy considerations, this year DARIAH seeks to explore how digital, social and institutional infrastructures can support engaged research, and nurture generosity, participation and shared creativity in the digital arts and humanities."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "DARIAH welcomes contributions on a variety of topics, including but not limited to:"
+					}
+				]
+			},
+			{
+				"type": "bulletList",
+				"content": [
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Infrastructures of engagement: designing open, inclusive, collaborative, and sustainable platforms"
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "New models of collaboration across academia, memory institutions, and society"
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Pedagogies of engagement and public-facing (digital) humanities education"
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Mapping engagement: Evaluating and evidencing public value and impact in digital research"
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Preservation, stewardship, and resilience in digital knowledge infrastructures"
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Co-creation, citizen science, public and participatory humanities, and community-driven, engaged scholarship"
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Policy and governance frameworks for sustaining participatory infrastructures"
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Creative and artistic practices as forms of public engagement and dialogue"
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "The role of digital archives and participatory practices in shaping collective memory and identity"
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Ethical and sustainable approaches to participatory digital-enabled  research"
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Implementing CARE: Designing digital infrastructures that foster trust, diversity, inclusion, and accessibility"
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Intercultural and transnational perspectives on public digital humanities"
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Research infrastructure as critical Infrastructure – strategies to build resilient infrastructure for engagement and public good"
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Policy and governance frameworks for sustaining participatory infrastructures"
+									}
+								]
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 4
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Important dates",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Deadline for Call for Papers: Extended until January 8, 2026.",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "hardBreak"
+					},
+					{
+						"type": "text",
+						"text": "Registration opens: February 15, 2026"
+					},
+					{
+						"type": "hardBreak"
+					},
+					{
+						"type": "text",
+						"text": "Notification of acceptance: Late February, 2026"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Visit the "
+					},
+					{
+						"type": "text",
+						"text": "Annual Event website",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://annualevent.dariah.eu/"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " for more information on the event."
+					}
+				]
+			}
+		]
+	}
+}

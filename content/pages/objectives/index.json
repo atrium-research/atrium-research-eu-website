@@ -1,0 +1,286 @@
+{
+	"title": "Objectives",
+	"image": "image-95e923",
+	"summary": "Objectives",
+	"content": {
+		"type": "doc",
+		"content": [
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 2
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Enhancing Access"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "ATRIUM aims to improve access to leading research infrastructures in the Arts and Humanities by enhancing the quality of metadata in existing catalogues and repositories. This involves developing solutions for metadata quality assessment, curation, and enrichment, as well as creating feedback loops between catalogs and data providers. With a particular focus on archaeology, ATRIUM will expand services such as optical character recognition (OCR), handwritten text recognition (HTR) and automatic speech recognition (ASR)."
+					}
+				]
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 2
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Making Research Widely Available"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "ATRIUM is committed to reaching diverse communities across Europe, with a particular focus on citizen science and people with disabilities. Citizen scientists are encouraged to actively participate in recording and documenting discoveries, such as rock carvings in Sweden and England, the Nuraghe civilization network in Sardinia, and through metal detector field surveys in the UK and Czechia. On top of this, ATRIUM makes tools and services available in several languages while also providing grants for researchers to visit research infrastructures abroad through the six Open Calls of the "
+					},
+					{
+						"type": "text",
+						"text": "Transnational Access scheme",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "entry:pages/travel-grants"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "."
+					}
+				]
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 2
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Research Workflows"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "So that researchers can best learn how to apply digital methods to their work, ATRIUM will create and disseminate clear workflows and demonstrators. These step-by-step guides will describe how to perform a task within the research data lifecycle or around particular topics or data types. ATRIUM workflows will be created using the SSH Open Marketplace templates and hosted there, paying particular attention to:"
+					}
+				]
+			},
+			{
+				"type": "bulletList",
+				"content": [
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "text-based data"
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "image-based data"
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "3D data"
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "sound-based data"
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "2D geospatial data."
+									}
+								]
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 2
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Training"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "ATRIUM will train a new generation of researchers by developing a curriculum and running a number of of training sessions, involving:"
+					}
+				]
+			},
+			{
+				"type": "bulletList",
+				"content": [
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "ATRIUM Skillset Assessment to identify user needs"
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "ATRIUM Bridge which includes stakeholder forums with users and services/data providers"
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "ATRIUM Curriculum which encompasses an integrated and comprehensive set of courses hosted on "
+									},
+									{
+										"type": "text",
+										"text": "DARIAH-Campus.",
+										"marks": [
+											{
+												"type": "link",
+												"attrs": {
+													"href": "https://campus.dariah.eu"
+												}
+											}
+										]
+									}
+								]
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 2
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Establishing the Peer Review Framework"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "ATRIUM fosters cross-disciplinary knowledge sharing by establishing a common research assessment framework. This aims to counter the bias in academia that privileges certain types of research outputs (like journal articles) over others (such as datasets, models, workflows or software). By building community consensus around a peer review framework, ATRIUM aims to incentivise a wide variety of research outputs that are necessary for building and maintaining innovative research infrastructures."
+					}
+				]
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 2
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Strengthening Data Management Practices"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "ATRIUM connects four leading research infrastructures: DARIAH for digital humanities and arts, ARIADNE for archaeology, CLARIN for languages, and OPERAS for social sciences. With the aim of establishing a smooth flow of data across various services, ATRIUM will promote the FAIR principles – making data more Findable, Accessible, Interoperable, and Reusable."
+					}
+				]
+			}
+		]
+	}
+}

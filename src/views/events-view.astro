@@ -1,0 +1,141 @@
+---
+import { assert } from "@acdh-oeaw/lib";
+import { compareDesc } from "date-fns";
+
+import RichContent from "@/components/content/rich-content.astro";
+import Link from "@/components/link.astro";
+import MainContent from "@/components/main-content.astro";
+import MediaImage from "@/components/media-image.astro";
+import PageSection from "@/components/page-section.astro";
+import PageTitle from "@/components/page-title.astro";
+import { defaultLocale as locale } from "@/config/i18n.config";
+import PageLayout from "@/layouts/page-layout.astro";
+import { tags } from "@/lib/event-tags";
+import { getFormatter } from "@/lib/formatter";
+import { createI18n } from "@/lib/i18n";
+
+interface Props {
+	tag: (typeof tags)[number]["value"];
+}
+
+const { tag } = Astro.props;
+
+const page = await Astro.locals.content.entry("pages", "events");
+assert(page, "Missing page `events`.");
+
+const events = await Astro.locals.content.list("events");
+const filteredEvents =
+	tag === "all"
+		? events
+		: events.filter((event) => {
+				return event.data.tags.includes(tag);
+			});
+const sortedEvents = filteredEvents.sort((a, z) => {
+	return compareDesc(new Date(a.data.date), new Date(z.data.date));
+});
+
+const { t } = await createI18n(locale);
+
+const { content, image, title } = page.data;
+const documentTitle = title;
+
+const fullTitle =
+	tag === "all"
+		? title
+		: `${title} (${
+				tags.find((t) => {
+					return t.value === tag;
+				})!.label
+			})`;
+const formatter = getFormatter(locale);
+---
+
+<PageLayout locale={locale} title={documentTitle}>
+	<MainContent>
+		<div class="relative h-56">
+			<MediaImage
+				alt=""
+				class="absolute inset-0 size-full object-cover"
+				loading="eager"
+				id={image}
+			/>
+		</div>
+		<PageSection class="my-4 md:my-12">
+			<PageTitle>{fullTitle}</PageTitle>
+			<div class="prose">
+				<RichContent value={content} />
+			</div>
+			<div>
+				<nav aria-label={t("EventsPage.filters")} class="mb-12">
+					<ul
+						class="flex flex-wrap justify-center gap-x-4 text-lg font-medium text-red-clay"
+						role="list"
+					>
+						{tags.map((t) => {
+							return (
+								<li>
+									<a
+										aria-current={t.value === tag ? "page" : undefined}
+										class="inline-flex rounded-md px-2 py-1 hover:underline focus-visible:outline-red-clay aria-[current]:underline"
+										href={`/events/tag/${t.value}`}
+									>
+										{t.label}
+									</a>
+								</li>
+							);
+						})}
+					</ul>
+				</nav>
+				<ul class="grid grid-fluid-cols-72 gap-8" role="list">
+					{sortedEvents.map((event) => {
+						const { date: startDate, endDate, image, location, title } = event.data;
+						const href = `/events/${event.id}/`;
+
+						return (
+							<li>
+								<article class="grid gap-y-2">
+									<div class="relative mb-2 h-48 overflow-hidden rounded-lg transition hover:bg-granite/50">
+										<Link aria-hidden="true" href={href} tabindex={-1}>
+											<span class="sr-only">{title}</span>
+											<MediaImage
+												alt=""
+												class="absolute inset-0 size-full object-cover transition hover:opacity-75"
+												sizes="620px"
+												id={image}
+												widths={[620]}
+											/>
+										</Link>
+									</div>
+									<h2 class="leading-tight font-medium text-red-clay transition hover:text-inherit">
+										<Link href={href}>{title}</Link>
+									</h2>
+									<dl class="text-sm text-neutral-700">
+										<div class="flex gap-x-2">
+											<dt>Date:</dt>
+											<dd>
+												{endDate != null ? (
+													<span>
+														{formatter.date.formatRange(new Date(startDate), new Date(endDate))}
+													</span>
+												) : (
+													<time datetime={startDate}>
+														{formatter.date.format(new Date(startDate))}
+													</time>
+												)}
+											</dd>
+										</div>
+										<div class="flex gap-x-2">
+											<dt>Location:</dt>
+											<dd>{location}</dd>
+										</div>
+									</dl>
+									{/* <div class="text-sm">{summary}</div> */}
+								</article>
+							</li>
+						);
+					})}
+				</ul>
+			</div>
+		</PageSection>
+	</MainContent>
+</PageLayout>

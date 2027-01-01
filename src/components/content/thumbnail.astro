@@ -1,16 +1,20 @@
 ---
-import Img from "@/components/content/img.astro";
+import type { RichTextDocument } from "@acdh-oeaw/cms/schema";
+
+import RichNodes from "@/components/content/rich-nodes.astro";
+import MediaImage from "@/components/media-image.astro";
 
 interface Props {
-	src: string;
+	content: RichTextDocument;
+	image: string;
 }
 
-const { src } = Astro.props;
+const { content, image } = Astro.props;
 ---
 
 <div class="grid grid-cols-[1fr_4fr] items-center gap-8">
-	<Img alt="" src={src} />
+	<MediaImage alt="" id={image} />
 	<div>
-		<slot />
+		<RichNodes value={content} />
 	</div>
 </div>

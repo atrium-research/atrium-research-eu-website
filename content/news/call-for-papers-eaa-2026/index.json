@@ -1,0 +1,230 @@
+{
+	"title": "Call for Papers: EAA 2026",
+	"publicationDate": "2025-12-19",
+	"image": "call-for-papers-eaa-2026-96a0dd",
+	"bannerImage": "banner-image-0eaf24",
+	"summary": "ATRIUM is pleased to invite submissions to Session 61 titled \"Interlinking the Past: FAIR Metadata for Interdisciplinary Archaeological Research\" at the 32nd EAA Annual Meeting in Athens.",
+	"content": {
+		"type": "doc",
+		"content": [
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Call for papers extended until 9 February 2026",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "hardBreak"
+					},
+					{
+						"type": "text",
+						"text": "Conference: 26 – 29 August 2026 in Athens, Greece"
+					},
+					{
+						"type": "hardBreak"
+					},
+					{
+						"type": "text",
+						"text": "Chairs: Sarah Middle, Émilie Pagé-Perron & David Novák"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "ATRIUM is pleased to invite submissions to Session 61 titled “"
+					},
+					{
+						"type": "text",
+						"text": "Interlinking the Past: FAIR Metadata for Interdisciplinary Archaeological Research",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "” at the "
+					},
+					{
+						"type": "text",
+						"text": "32nd EAA Annual Meeting",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://www.e-a-a.org/EAA/EAA/Events/Future_Annual_Meetings/EAA_2026.aspx"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " in Athens."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "All submissions to be made through the ",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "EAA website.",
+						"marks": [
+							{
+								"type": "bold"
+							},
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://submissions.e-a-a.org/eaa2026/login"
+								}
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 2
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Interlinking the Past: FAIR Metadata for Interdisciplinary Archaeological Research:",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " Session 61 Abstract"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Efforts to improve the Findability, Accessibility, Interoperability, and Reusability (FAIR) of data in archaeology and related domains, such as heritage science, have highlighted the importance of enriching metadata. This work is intrinsically interdisciplinary, bringing together diverse sources, including historical or literary texts and scientific analyses. Connecting these resources using common digital standards, such as shared ontologies and controlled vocabularies, is an important goal that remains difficult to achieve but can provide numerous benefits."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Such enriched metadata can be presented in tailored ways to appeal to multiple audiences, including cultural heritage professionals, researchers and the general public. Examples include (reactive) digital twins constructed on a foundation of richly modelled metadata connecting multiple documentary sources, as well as robust, reproducible research workflows, accompanied by their demonstrators. The former provides exact digital replicas of physical objects, based on a robust foundation of documentation and metadata that can simulate responses to real-world stimuli. The latter enables users to prepare and process complex data (e.g. text, image, 3D, sound, multimedia), thereby increasing the accessibility of, and engagement with, digital tools and methods. Additionally, capacity building can enhance existing skills and expertise, equipping others with the knowledge needed to apply these methods elsewhere. This is all, of course, possible because of our European research infrastructure landscape."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "This session, organised by ATRIUM, ARTEMIS, ARIADNE and participating institutions, including ADS/HSDS and ARUP, invites colleagues from within and outside our projects to share the best practices they are developing in these areas. We are interested in hearing what has (and has not) worked for your projects in the broad area of metadata enrichment, with a particular focus on how these outcomes have promoted compliance with the FAIR principles, created engaging content for user communities, and empowered others in undertaking similar work."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The session will be drawing from the ATRIUM D5.1 deliverable "
+					},
+					{
+						"type": "text",
+						"text": "‘Interim report on Demonstrators’",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://zenodo.org/records/17900562"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "."
+					}
+				]
+			},
+			{
+				"type": "figure",
+				"attrs": {
+					"image": "fig03-grave-481800",
+					"alignment": "stretch",
+					"caption": {
+						"type": "doc",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "An example of semi-annotated archival photograph – documentation photograph of an Early-Medieval grave with skull and bones, sword, spurs and several stones segmented using polygons (original image: ",
+										"marks": [
+											{
+												"type": "italic"
+											}
+										]
+									},
+									{
+										"type": "text",
+										"text": "https://doi.org/10.60585/M-FT-110736000",
+										"marks": [
+											{
+												"type": "italic"
+											},
+											{
+												"type": "link",
+												"attrs": {
+													"href": "https://doi.org/10.60585/M-FT-110736000"
+												}
+											}
+										]
+									},
+									{
+										"type": "text",
+										"text": ")",
+										"marks": [
+											{
+												"type": "italic"
+											}
+										]
+									}
+								]
+							}
+						]
+					}
+				}
+			}
+		]
+	}
+}

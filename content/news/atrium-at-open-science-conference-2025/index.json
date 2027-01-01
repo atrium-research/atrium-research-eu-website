@@ -1,0 +1,194 @@
+{
+	"title": "ATRIUM at Open Science Conference 2025",
+	"publicationDate": "2025-10-10",
+	"image": "atrium-at-open-science-conference-2025-78cb46",
+	"bannerImage": "banner-image-0eaf24",
+	"summary": "ATRIUM had the pleasure of being presented at the Open Science Conference 2025 with the poster 'Enhancing transparency and reusability through Diamond publishing model: Transformations, A DARIAH Journal'.",
+	"content": {
+		"type": "doc",
+		"content": [
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "ATRIUM had the pleasure of being presented at the Open Science Conference 2025 with the poster ‘Enhancing transparency and reusability through Diamond publishing model: Transformations, A DARIAH Journal’."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The "
+					},
+					{
+						"type": "text",
+						"text": "Open Science Conference",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://www.open-science-conference.eu/"
+								}
+							},
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " is an annual international conference dedicated to the Open Science movement that took place October 8 – 9, 2025, in Hamburg, Germany."
+					}
+				]
+			},
+			{
+				"type": "figure",
+				"attrs": {
+					"image": "screenshot-2025-10-10-at-09-56-00-f76bd6",
+					"alignment": "stretch",
+					"caption": {
+						"type": "doc",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Francesco Gelati presenting the poster ‘Enhancing transparency and reusability through Diamond publishing model: "
+									},
+									{
+										"type": "text",
+										"text": "Transformations, A DARIAH Journal’.",
+										"marks": [
+											{
+												"type": "italic"
+											}
+										]
+									}
+								]
+							}
+						]
+					}
+				}
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 3
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Enhancing transparency and reusability through the Diamond publishing model: "
+					},
+					{
+						"type": "text",
+						"text": "Transformations, A DARIAH Journal",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Françoise Gouzi, Francesco Gelati, Anne Baillot, and Toma Tasovac presented ‘Enhancing transparency and reusability through the Diamond publishing model: "
+					},
+					{
+						"type": "text",
+						"text": "Transformations, A DARIAH Journal",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "’, focusing on how "
+					},
+					{
+						"type": "text",
+						"text": "Transformations",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " adopts the ATRIUM Peer Review Framework for open peer-review processes."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The ATRIUM Peer Review Framework are guidelines for a new peer review evaluation framework for crediting non-traditional outputs, such as workflow papers, datasets, data papers, training materials and software developments. It gives practical and concrete advice, methods, and recommendations on how to review non-traditional research outputs."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "These guidelines are adopted in "
+					},
+					{
+						"type": "text",
+						"text": "Transformations: A DARIAH Journal",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " to assess various forms of non-traditional outputs, such as workflows, data sets, data papers, annotation practices, software tools, and training materials, as well as traditional scholarly papers. "
+					},
+					{
+						"type": "text",
+						"text": "Transformations",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " Diamond publishing model helps researchers gain visibility and credit in institutional and journal evaluations for a diversity of research outputs. This creates a more inclusive research environment and wider knowledge sharing."
+					}
+				]
+			},
+			{
+				"type": "linkButton",
+				"attrs": {
+					"label": "Poster on Zenodo",
+					"link": [
+						{
+							"id": "section-1",
+							"type": "url",
+							"data": {
+								"href": "https://zenodo.org/records/16779916"
+							}
+						}
+					]
+				}
+			}
+		]
+	}
+}

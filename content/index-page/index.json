@@ -1,0 +1,161 @@
+{
+	"hero": {
+		"title": "ATRIUM",
+		"leadIn": "Facilitating access to digital research infrastructures and advancing frontier knowledge in the arts and humanities — across disciplines, languages and media.",
+		"images": [
+			"images-18678d",
+			"images-08e3c0",
+			"images-efa45f",
+			"images-544155"
+		]
+	},
+	"main": {
+		"content": {
+			"type": "doc",
+			"content": [
+				{
+					"type": "paragraph",
+					"content": [
+						{
+							"type": "text",
+							"text": "The goal of ATRIUM (Advancing fronTier Research In the arts and hUManities) is to bridge leading research infrastructures in arts and humanities ("
+						},
+						{
+							"type": "text",
+							"text": "DARIAH",
+							"marks": [
+								{
+									"type": "link",
+									"attrs": {
+										"href": "https://www.dariah.eu/"
+									}
+								}
+							]
+						},
+						{
+							"type": "text",
+							"text": "), archaeology ("
+						},
+						{
+							"type": "text",
+							"text": "ARIADNE",
+							"marks": [
+								{
+									"type": "link",
+									"attrs": {
+										"href": "https://www.ariadne-research-infrastructure.eu/"
+									}
+								}
+							]
+						},
+						{
+							"type": "text",
+							"text": "), language technologies ("
+						},
+						{
+							"type": "text",
+							"text": "CLARIN",
+							"marks": [
+								{
+									"type": "link",
+									"attrs": {
+										"href": "https://www.clarin.eu/"
+									}
+								}
+							]
+						},
+						{
+							"type": "text",
+							"text": "), and open scholarly communication ("
+						},
+						{
+							"type": "text",
+							"text": "OPERAS",
+							"marks": [
+								{
+									"type": "link",
+									"attrs": {
+										"href": "https://operas-eu.org/"
+									}
+								}
+							]
+						},
+						{
+							"type": "text",
+							"text": ")."
+						}
+					]
+				},
+				{
+					"type": "paragraph",
+					"content": [
+						{
+							"type": "text",
+							"text": "The Arts and Humanities is a very diverse field, covering a range of disciplines and communities of practice that have different epistemological and methodological foundations: an archaeologist and an art historian studying a Mycenaean fresco will have distinct goals and approaches to describing their objects of research. A literary scholar and a linguist will come to a textual corpus with radically different senses of what a corpus is and what questions can be asked of it. Yet research infrastructures in the Arts and Humanities domain must cater to a very wide range of stakeholders and offer services that cut across discipline-specific boundaries."
+						}
+					]
+				},
+				{
+					"type": "video",
+					"attrs": {
+						"provider": "youtube",
+						"id": "KBE7ws6tQhE"
+					}
+				},
+				{
+					"type": "paragraph",
+					"content": [
+						{
+							"type": "text",
+							"text": "ATRIUM will tackle this heterogeneity within the Arts and Humanities by going deep and wide at the same time: on the one hand, ATRIUM will make a groundbreaking contribution to the consolidation and expansion of services, including data services, specifically in the field of archaeology. On the other hand, ATRIUM facilitates access to a wide array of essential text, image and sound-based services that benefit a number of other disciplines within the Arts and Humanities, and cover all phases of the research data lifecycle (creating, processing, analyzing, preserving, providing access to and reusing)."
+						}
+					]
+				}
+			]
+		}
+	},
+	"videos": {
+		"layout": "two-columns",
+		"items": [
+			{
+				"id": "GxH2mTTvTLs",
+				"caption": "Using IIIF to explore medieval stained glass"
+			},
+			{
+				"id": "lxi5uesaqd0",
+				"caption": "Why Workflows Matter"
+			},
+			{
+				"id": "6_EFmojbhYs",
+				"caption": "Collaborative Map Annotation"
+			},
+			{
+				"id": "BNhy6adHOL8",
+				"caption": "Peer Review Framework"
+			}
+		]
+	},
+	"latest": [
+		{
+			"id": "section-1",
+			"type": "news",
+			"data": {
+				"id": "atrium-in-czech-republic-ai-in-archaeology-archaeo-tag-and-community-outreach"
+			}
+		},
+		{
+			"id": "section-2",
+			"type": "news",
+			"data": {
+				"id": "first-demonstrator-video-released-on-use-of-iiif-in-the-portal"
+			}
+		},
+		{
+			"id": "section-3",
+			"type": "events",
+			"data": {
+				"id": "dariah-annual-event-2027-open-call-for-papers"
+			}
+		}
+	]
+}

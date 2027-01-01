@@ -1,5 +1,6 @@
 import { fileURLToPath } from "node:url";
 
+import { cms } from "@acdh-oeaw/cms/astro";
 import mdx from "@astrojs/mdx";
 import node from "@astrojs/node";
 import react from "@astrojs/react";
@@ -15,14 +16,11 @@ const env = loadEnv(import.meta.env.MODE, process.cwd(), "");
 
 export default defineConfig({
 	adapter: node({
+		/** Uploads in the cms are limited to 20 mb. */
+		bodySizeLimit: 20 * 1024 * 1024,
 		mode: "standalone",
 	}),
 	base: env.PUBLIC_APP_BASE_PATH,
-	/**
-	 * Keep html whitespace handling (astro v6 default), instead of jsx-style whitespace stripping.
-	 * Must match `astro.compressHTML` in `.oxfmtrc.json`.
-	 */
-	compressHTML: true,
 	integrations: [
 		icon({
 			/** @see https://www.astroicon.dev/reference/configuration/#include */
@@ -48,9 +46,7 @@ export default defineConfig({
 		}),
 		/** Only needed to make the astro jsx runtime work correctly. */
 		mdx(),
-		/**
-		 * @see https://github.com/Thinkmill/keystatic/discussions/951
-		 */
+		/** Only needed for the admin ui of the cms. */
 		react({
 			/**
 			 * Restricted to script files: in vite 8 this is also used as `vite:oxc`'s jsx refresh
@@ -58,11 +54,21 @@ export default defineConfig({
 			 * Using regular expressions, because `@vitejs/plugin-react` appends `{?*,}` to globs to
 			 * allow query strings, where `?` is a glob wildcard, so `*.js` would match `*.json`.
 			 */
-			include: [/\/content\/.+\.(?:[jt]sx?|mdx)$/, /\/keystatic\/.+\.[jt]sx?$/],
+			include: [/\/src\/cms\/.+\.[jt]sx?$/],
 		}),
-		sitemap(),
+		cms({
+			brand: { icon: "/icon.svg", logo: "/icon.svg", name: "ATRIUM" },
+			config: "./src/cms/config.ts",
+			server: "./src/cms/server.ts",
+		}),
+		sitemap({
+			/** The sitemap includes all static routes, i.e. also those the cms adds. */
+			filter(page) {
+				return !/^\/admin(?:\/|$)/.test(new URL(page).pathname);
+			},
+		}),
 	],
-	/** Use `@/lib/keystatic/compile-mdx.ts` instead of astro's built-in markdown processor. */
+	/** Use `@/lib/compile-mdx.ts` instead of astro's built-in markdown processor. */
 	// // @ts-expect-error Astro types are incomplete.
 	// markdown: {
 	// 	...(await createMdxConfig()),
@@ -75,12 +81,6 @@ export default defineConfig({
 		prefetchAll: true,
 	},
 	redirects: {
-		"/admin": {
-			destination: env.PUBLIC_APP_BASE_PATH
-				? `${env.PUBLIC_APP_BASE_PATH.replace(/\/$/, "")}/keystatic`
-				: "/keystatic",
-			status: 307,
-		},
 		"/blog/Reusing bibliographic content": {
 			destination: "/blog/reusing-bibliographic-content",
 			status: 301,
@@ -94,16 +94,14 @@ export default defineConfig({
 	security: {
 		/**
 		 * Trust `Host` and `X-Forwarded-*` headers only for the app's own domain. Without this,
-		 * astro uses `localhost` as the request origin, which breaks keystatic's github oauth
-		 * `redirect_uri` and the origin check for form submissions.
+		 * astro uses `localhost` as the request origin, which breaks the origin check for form
+		 * submissions, and for changes in the cms.
 		 */
 		allowedDomains: env.PUBLIC_APP_BASE_URL
 			? [{ hostname: new URL(env.PUBLIC_APP_BASE_URL).hostname }]
 			: [],
 	},
 	server: {
-		/** Required by keystatic. */
-		host: "127.0.0.1",
 		port: 3000,
 	},
 	site: env.PUBLIC_APP_BASE_URL,
@@ -118,8 +116,6 @@ export default defineConfig({
 				"@/": fileURLToPath(new URL("./src/", import.meta.url)),
 				"~/": fileURLToPath(new URL("./", import.meta.url)),
 			},
-			/** `react-tweet` imports css modules, which need to be processed by vite in all environments. */
-			noExternal: ["react-tweet"],
 		},
 	},
 });

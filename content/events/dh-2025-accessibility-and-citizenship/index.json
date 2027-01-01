@@ -1,0 +1,88 @@
+{
+	"title": "DH2025: Accessibility & Citizenship",
+	"tags": [
+		"presented-at",
+		"supported"
+	],
+	"publicationDate": "2025-01-30",
+	"date": "2025-07-14",
+	"endDate": "2025-07-18",
+	"location": "Lisbon, Portugal",
+	"image": "dh-2025-accessibility-and-citizenship-23ecd1",
+	"bannerImage": "banner-image-3ef284",
+	"summary": "The Alliance of Digital Humanities (ADHO) will host its annual International Conference for 2025 at Universidade NOVA de Lisboa (NOVA FCSH) from 14-17th July.",
+	"content": {
+		"type": "doc",
+		"content": [
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The "
+					},
+					{
+						"type": "text",
+						"text": "Alliance of Digital Humanities Organizations",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://adho.org/"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " (ADHO) will host its annual International Conference for 2025 at Universidade NOVA de Lisboa ("
+					},
+					{
+						"type": "text",
+						"text": "NOVA FCSH",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://www.fcsh.unl.pt/en/"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": ")."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "More: "
+					},
+					{
+						"type": "text",
+						"text": "https://dh2025.adho.org/",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://dh2025.adho.org/"
+								}
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "figure",
+				"attrs": {
+					"image": "image-bw-g-r0-rr-2thoh1-2a36d7",
+					"alignment": "stretch"
+				}
+			}
+		]
+	}
+}

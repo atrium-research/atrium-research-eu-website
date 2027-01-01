@@ -1,0 +1,226 @@
+---
+import { assert } from "@acdh-oeaw/lib";
+import { Image } from "astro:assets";
+
+import type { VideoGridLayout } from "@/cms/options";
+import LinkButton from "@/components/content/link-button.astro";
+import RichContent from "@/components/content/rich-content.astro";
+import Tweet from "@/components/content/tweet.astro";
+import Video from "@/components/content/video.astro";
+import Link from "@/components/link.astro";
+import MainContent from "@/components/main-content.astro";
+import MediaImage from "@/components/media-image.astro";
+import PageSection from "@/components/page-section.astro";
+import { defaultLocale as locale } from "@/config/i18n.config";
+import PageLayout from "@/layouts/page-layout.astro";
+import { getFormatter } from "@/lib/formatter";
+import { createI18n } from "@/lib/i18n";
+import logo from "~/public/assets/images/atrium-logo.png";
+import europe from "~/public/assets/images/atrium-map-of-europe.jpg";
+
+const page = await Astro.locals.content.singleton("indexPage");
+assert(page, "Missing home page.");
+
+const { t } = await createI18n(locale);
+
+const documentTitle = t("IndexPage.meta.title");
+const { hero, main, videos, latest } = page;
+
+const formatter = getFormatter(locale);
+
+const videoGridLayouts: Record<VideoGridLayout, string> = {
+	fluid: "grid-fluid-cols-72",
+	"two-columns": "sm:grid-cols-2",
+	"three-columns": "sm:grid-cols-2 md:grid-cols-3",
+	"four-columns": "sm:grid-cols-2 lg:grid-cols-4",
+};
+---
+
+<PageLayout locale={locale} title={documentTitle}>
+	<MainContent class="flex flex-col">
+		<div class="grid bg-sunbleached md:grid-cols-[4fr_6fr]">
+			<div class="relative order-1 grid items-center md:order-none">
+				<Image
+					alt=""
+					class="absolute inset-0 size-full object-cover opacity-15"
+					sizes="(max-width: 480px) 480px, (max-width: 768px) 768px, 100vw"
+					src={logo}
+					widths={[480, 768]}
+				/>
+				<div class="relative p-8 md:py-24">
+					<h1 class="sr-only">{hero.title}</h1>
+					<div class="text-md leading-relaxed font-semibold md:text-xl md:leading-[1.75]">
+						{hero.leadIn}
+					</div>
+				</div>
+			</div>
+			<div class="bg-sunbleached">
+				<MediaImage
+					alt=""
+					class="aspect-video size-full max-h-(--breakpoint-xs) object-cover md:aspect-[2.5]"
+					loading="eager"
+					sizes="(max-width: 480px) 480px, (max-width: 768px) 768px, 100vw"
+					id={hero.images.at(0)!}
+					widths={[480, 768]}
+				/>
+			</div>
+		</div>
+
+		<div class="flex-1 py-8">
+			<PageSection>
+				<div class="prose">
+					<RichContent value={main.content} />
+				</div>
+			</PageSection>
+		</div>
+
+		<div class="border-y border-sunbleached py-8">
+			<PageSection>
+				<h2 class="text-2xl font-semibold text-red-clay">Videos</h2>
+				<div>
+					<ul class:list={["grid gap-8", videoGridLayouts[videos.layout]]} role="list">
+						{videos.items.map((item) => {
+							return (
+								<li>
+									<Video caption={item.caption} id={item.id} provider="youtube" />
+								</li>
+							);
+						})}
+					</ul>
+				</div>
+			</PageSection>
+		</div>
+
+		<div class="bg-sunbleached py-8">
+			<PageSection>
+				<h2 class="text-2xl font-semibold text-red-clay">Latest Events & News</h2>
+				<div>
+					<ul class="grid grid-fluid-cols-72 gap-8" role="list">
+						{latest.map(async (item) => {
+							switch (item.type) {
+								case "events": {
+									const { id } = item.data;
+
+									const event = await Astro.locals.content.entry("events", id);
+									if (event == null) return null;
+
+									const { date, endDate, image, location, title } = event.data;
+									const href = `/events/${id}/`;
+
+									return (
+										<li>
+											<article class="grid gap-y-2">
+												<div class="relative mb-2 h-48 overflow-hidden rounded-lg transition hover:bg-granite/50">
+													<Link aria-hidden="true" href={href} tabindex={-1}>
+														<span class="sr-only">{title}</span>
+														<MediaImage
+															alt=""
+															class="absolute inset-0 size-full object-cover transition hover:opacity-75"
+															sizes="620px"
+															id={image}
+															widths={[620]}
+														/>
+													</Link>
+												</div>
+												<h3 class="leading-tight font-medium text-red-clay transition hover:text-inherit">
+													<Link href={href}>{title}</Link>
+												</h3>
+												<dl class="text-sm">
+													<div class="flex gap-x-2">
+														<dt>Date:</dt>
+														<dd>
+															{endDate != null ? (
+																<span>
+																	{formatter.date.formatRange(new Date(date), new Date(endDate))}
+																</span>
+															) : (
+																<time datetime={date}>{formatter.date.format(new Date(date))}</time>
+															)}
+														</dd>
+													</div>
+													<div class="flex gap-x-2">
+														<dt>Location:</dt>
+														<dd>{location}</dd>
+													</div>
+												</dl>
+											</article>
+										</li>
+									);
+								}
+
+								case "news": {
+									const { id } = item.data;
+
+									const news = await Astro.locals.content.entry("news", id);
+									if (news == null) return null;
+
+									const { image, title } = news.data;
+									const href = `/news/${id}/`;
+
+									return (
+										<li>
+											<article class="grid gap-y-2">
+												<div class="relative mb-2 h-48 overflow-hidden rounded-lg transition hover:bg-granite/50">
+													<Link href={href}>
+														<span class="sr-only">{title}</span>
+														<MediaImage
+															alt=""
+															class="absolute inset-0 size-full object-cover transition hover:opacity-75"
+															sizes="620px"
+															id={image}
+															widths={[620]}
+														/>
+													</Link>
+												</div>
+												<h3 class="leading-tight font-medium text-red-clay transition hover:text-inherit">
+													<Link href={href}>{title}</Link>
+												</h3>
+											</article>
+										</li>
+									);
+								}
+
+								case "tweets": {
+									const { id } = item.data;
+
+									// eslint-disable-next-line tailwindcss/no-custom-classname
+									return (
+										<li class="light">
+											<Tweet id={id} />
+										</li>
+									);
+								}
+							}
+						})}
+					</ul>
+				</div>
+			</PageSection>
+		</div>
+
+		<div class="py-8">
+			<PageSection>
+				<div class="grid gap-8 md:grid-cols-2 md:items-center">
+					<div>
+						<h2 class="text-center text-2xl font-semibold text-red-clay">
+							Transnational Access – Travel Grants
+						</h2>
+						<div class="my-4 prose text-center">
+							ATRIUM will offer researchers and research teams the chance to visit 16 research
+							infrastructures and organisations in the Arts and Humanities abroad.
+						</div>
+						<div>
+							<LinkButton
+								aria-label="More info about travel grants"
+								label="More info"
+								link={[{ type: "pages", data: { id: "travel-grants" } }]}
+							/>
+						</div>
+					</div>
+					<div>
+						<Image alt="" class="rounded-md" sizes="740px" src={europe} widths={[740]} />
+					</div>
+				</div>
+			</PageSection>
+		</div>
+	</MainContent>
+</PageLayout>

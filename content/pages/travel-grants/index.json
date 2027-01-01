@@ -1,0 +1,256 @@
+{
+	"title": "Transnational Access Scheme Grants",
+	"image": "image-7b4052",
+	"summary": "Transnational Access Scheme Grants",
+	"content": {
+		"type": "doc",
+		"content": [
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 2
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Current Status"
+					}
+				]
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 3
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Individual Access placements: Open on a rolling basis.",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "A small number of host organisations are still accepting Individual Access applications. Applications will remain open until each host has reached its target. All placements must be completed by 31 December 2027, so we recommend contacting a host as soon as possible."
+					}
+				]
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 3
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Summer Schools: Applications are now closed.",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The sixth and final call has closed and no further Summer Schools will be offered. Applications for the 2027 Summer Schools are currently being assessed, and applicants will be notified of decisions directly."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Last updated: 3rd December 2026."
+					}
+				]
+			},
+			{
+				"type": "horizontalRule"
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The ATRIUM project is now accepting applications for its Transnational Access (TNA) scheme, offering fully funded placements across Europe for researchers. This initiative is designed to support Arts and Humanities researchers by providing access to expert knowledge, mentorship, and tools from leading data management organisations."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Successful applicants have the opportunity to visit one of 14 different host organisations across Europe, benefiting from direct contact, knowledge sharing and network building. In total the scheme aims to provide 388 weeks of Transnational Access visits during the ATRIUM project, supporting approximately 200 researchers."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "There are two types of TNA applications:"
+					}
+				]
+			},
+			{
+				"type": "bulletList",
+				"content": [
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Individual Access",
+										"marks": [
+											{
+												"type": "bold"
+											}
+										]
+									},
+									{
+										"type": "text",
+										"text": " – Tailored placements based on your own specific research topic that matches the specialisms of a chosen host organisation. Applications are open on a rolling basis."
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Summer School Access",
+										"marks": [
+											{
+												"type": "bold"
+											}
+										]
+									},
+									{
+										"type": "text",
+										"text": " – Fixed group training sessions on predetermined specialised topics that occur at several fixed points during the year. Applications are now closed."
+									}
+								]
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "grid",
+				"attrs": {
+					"layout": "two-columns",
+					"alignment": "stretch",
+					"items": [
+						{
+							"alignment": "stretch",
+							"content": {
+								"type": "doc",
+								"content": [
+									{
+										"type": "linkButton",
+										"attrs": {
+											"label": "More about Individual Access",
+											"link": [
+												{
+													"id": "section-1",
+													"type": "pages",
+													"data": {
+														"id": "tna-individual-access"
+													}
+												}
+											]
+										}
+									}
+								]
+							}
+						},
+						{
+							"alignment": "stretch",
+							"content": {
+								"type": "doc",
+								"content": [
+									{
+										"type": "linkButton",
+										"attrs": {
+											"label": "More about Summer Schools",
+											"link": [
+												{
+													"id": "section-2",
+													"type": "pages",
+													"data": {
+														"id": "tna-summer-schools"
+													}
+												}
+											]
+										}
+									}
+								]
+							}
+						}
+					]
+				}
+			},
+			{
+				"type": "horizontalRule"
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Each ATRIUM organisation involved within the TNA scheme provides a unique offering based on their expertise and current research activities. Successful applicants will be integrated into the host organisation and assigned a local contact, who will work with them to identify the resources, people, outputs and services that best support their project."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "For more information on the application process, including eligibility and evaluation criteria, please see the application process pages for "
+					},
+					{
+						"type": "text",
+						"text": "Individual Access",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://atrium-research.eu/transnational-access-scheme-application-process-indiviudal-access"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " placements."
+					}
+				]
+			}
+		]
+	}
+}

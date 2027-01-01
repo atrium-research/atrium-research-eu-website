@@ -1,5 +1,5 @@
 import type en from "@/messages/en.json";
-import type metadataEn from "~/content/en/metadata/index.json";
+import type metadataEn from "~/content/metadata/index.json";
 
 export const locales = ["en"] as const;
 

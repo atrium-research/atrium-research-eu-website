@@ -1,0 +1,151 @@
+{
+	"title": "CAA 2026 in Vienna, Austria",
+	"tags": [
+		"presented-at"
+	],
+	"publicationDate": "2025-09-16",
+	"date": "2026-03-31",
+	"endDate": "2026-04-04",
+	"location": "Vienna, Austria",
+	"image": "screenshot-2025-09-16-at-10-01-31-14fc4d",
+	"bannerImage": "banner-image-3ef284",
+	"summary": "ATRIUM has the pleasure to again host a session at the annual CAA conference, this time at CAA2026 in Vienna, Austria.",
+	"content": {
+		"type": "doc",
+		"content": [
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "ATRIUM has the pleasure to again host a session at the annual CAA conference, this time at "
+					},
+					{
+						"type": "text",
+						"text": "CAA2026",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://2026.caaconference.org"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " in Vienna, Austria, with the theme ‘It’s all about people’."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "ATRIUM will present "
+					},
+					{
+						"type": "text",
+						"text": "Session 38",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " "
+					},
+					{
+						"type": "text",
+						"text": "End-to-End Reusable Archaeological Data Workflows: Spotlight on the Demonstrator Model",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": ", co-organised by "
+					},
+					{
+						"type": "text",
+						"text": "The Archaeology Data Service",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://archaeologydataservice.ac.uk/"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " and the research infrastructure "
+					},
+					{
+						"type": "text",
+						"text": "ARIADNE",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://www.ariadne-research-infrastructure.eu"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " and chaired by Émilie Pagé-Perron (ADS), Marco Callieri (CNR) & Julian Richards (ADS)."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The goal of the session is to showcase this demonstrator model, exploring the current status and trends of FAIR workflows, tools, and infrastructures. By showcasing existing demonstrators of such research workflows and comparing the outcomes of case studies, this session aims to foster dialogue & best practices, and reflect on issues and facilitators for sustainable data reuse."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Calls for papers are open until 26th October, with more information found "
+					},
+					{
+						"type": "text",
+						"text": "here",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://www.atrium-research.eu/news/caa-2026-call-for-papers/"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "."
+					}
+				]
+			},
+			{
+				"type": "figure",
+				"attrs": {
+					"image": "screenshot-2025-09-16-at-10-01-31-14fc4d",
+					"alignment": "stretch"
+				}
+			}
+		]
+	}
+}

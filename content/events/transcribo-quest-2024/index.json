@@ -1,0 +1,333 @@
+{
+	"title": "TranscriboQuest 2024",
+	"tags": [
+		"organised"
+	],
+	"publicationDate": "2024-09-11",
+	"date": "2024-09-11",
+	"endDate": "2024-09-13",
+	"location": "Lyon, France",
+	"image": "transcribo-quest-2024-ccb68c",
+	"bannerImage": "banner-image-3ef284",
+	"summary": "INRIA hosted a 3-day transcribathon comprising a mix of training sessions and hands-on transcription activities",
+	"content": {
+		"type": "doc",
+		"content": [
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Learn the basics of automatic handwriting recognition, become proficient in the eScriptorium tool, and contribute to the creation of a training dataset now integrated into the HTR-United platform. Hosted by INRIA, the transcribathon spanned three days and was organized by Biblissima+ with the support of the ATRIUM project through the TNA Summer Schools."
+					}
+				]
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 5
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Programme:"
+					}
+				]
+			},
+			{
+				"type": "bulletList",
+				"content": [
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Day 1: Accelerated Training on eScriptorium",
+										"marks": [
+											{
+												"type": "bold"
+											}
+										]
+									},
+									{
+										"type": "text",
+										"text": " – Participants kicked off the event with a half-day training session focused on mastering the eScriptorium platform, a powerful tool for manuscript transcription."
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Days 2 and 3: Transcription Sessions",
+										"marks": [
+											{
+												"type": "bold"
+											}
+										]
+									},
+									{
+										"type": "text",
+										"text": " – The bulk of the event is dedicated to transcribing manuscripts across various languages and time periods. Teams of 4 to 5 individuals, formed based on interests and corpus preferences, collaborate on transcribing documents ranging from medieval Latin manuscripts to modern handwritten texts."
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Day 3: Reflection and Prize Ceremony",
+										"marks": [
+											{
+												"type": "bold"
+											}
+										]
+									},
+									{
+										"type": "text",
+										"text": " – The event concludes with a half-day session for reflecting on the transcription process, followed by a prize ceremony to recognize the best dataset, considering factors such as composition, metadata quality, and overall data accuracy."
+									}
+								]
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 5
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Key Highlights:",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "bulletList",
+				"content": [
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Hands-on experience with historical manuscripts in Latin, Arabic, Greek, and potentially Hebrew scripts."
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Collaboration with expert trainers to refine transcription skills."
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Opportunity to propose documents for transcription, fostering participant engagement and contribution."
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Opportunity to publish an ATR training dataset"
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Access to a dedicated mailing list and Discord channel for seamless communication and support throughout the event."
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Teaching provided in English, with support in French and Spanish."
+									}
+								]
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 5
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Key Takeaways:"
+					}
+				]
+			},
+			{
+				"type": "bulletList",
+				"content": [
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Total number of participants: 33"
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Number of trainers: Enki Baptiste, Julie Bordier, Olivier Brisville, Thibault Clérice, Simon Gabay, Matthias Gille Levenson, Ariane Pinche, Marianne Reboul."
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Organisation committee: Thibault Clérice (Inria) and Ariane Pinche (CNRS)"
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "International audience: 17 countries represented (Germany, Austria, Belgium, Bulgaria, Canada, Denmark, Spain, France, Greece, Italy, Norway, Poland, Portugal, Switzerland, Turkey, UK, USA)"
+									}
+								]
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "More information on the "
+					},
+					{
+						"type": "text",
+						"text": "TranscriboQuest",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://transcriboquest24.sciencesconf.org/resource/page/id/2"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " "
+					},
+					{
+						"type": "text",
+						"text": "website",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://transcriboquest24.sciencesconf.org/resource/page/id/2"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "."
+					}
+				]
+			}
+		]
+	}
+}

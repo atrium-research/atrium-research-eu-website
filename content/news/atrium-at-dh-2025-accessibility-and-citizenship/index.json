@@ -1,0 +1,366 @@
+{
+	"title": "ATRIUM at DH2025 – Accessibility and Citizenship",
+	"publicationDate": "2025-07-15",
+	"image": "screenshot-2025-07-23-at-16-41-53-732a0c",
+	"bannerImage": "banner-image-0eaf24",
+	"summary": "The ATRIUM community will be present at DH2025 through one presentation and two posters.",
+	"content": {
+		"type": "doc",
+		"content": [
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The 2025 edition of the Alliance of Digital Humanities Organization’s (ADHO) annual conference will be held from July 14-18, 2025 at "
+					},
+					{
+						"type": "text",
+						"text": "NOVA-FCSH in Lisbon",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": ". This year’s conference focuses on the theme "
+					},
+					{
+						"type": "text",
+						"text": "‘Building access and accessibility, open science to all citizens’",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://dh2025.adho.org/"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Since the 2002 Budapest Open Access Declaration, the movement for more equitable access to research has grown, evolving into broader frameworks such as Open Science and Open Scholarship. These approaches emphasize not only free access but also ethical and technical considerations related to data, infrastructure, and collaboration. Through international and institutional policies, efforts are being made to enhance transparency, inclusion, and public participation in scientific knowledge."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Within this context, digital humanities play a key role by using digital tools to democratize access, engage communities, and respond to societal challenges."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The full programme is available "
+					},
+					{
+						"type": "text",
+						"text": "here",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://www.conftool.pro/dh2025/sessions.php"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "."
+					}
+				]
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 2
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "ATRIUM at DH2025",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The ATRIUM community will be present at DH2025 through one presentation and two posters. Please consult the "
+					},
+					{
+						"type": "text",
+						"text": "conference programme",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://www.conftool.pro/dh2025/sessions.php"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " for details. "
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "ATRIUM Presentation on Wednesday 16 July"
+					}
+				]
+			},
+			{
+				"type": "bulletList",
+				"content": [
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Presentation on Engaging diverse communities: the ATRIUM project’s participatory research initiatives",
+										"marks": [
+											{
+												"type": "bold"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "bulletList",
+								"content": [
+									{
+										"type": "listItem",
+										"content": [
+											{
+												"type": "paragraph",
+												"content": [
+													{
+														"type": "text",
+														"text": "Ginevra Niccolucci, Claudio Prandoni, Franco Niccolucci, Guntram Geser"
+													}
+												]
+											}
+										]
+									}
+								]
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "figure",
+				"attrs": {
+					"image": "screenshot-2025-07-23-at-16-42-28-a6d2c1",
+					"alignment": "stretch"
+				}
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "ATRIUM Posters on Thursday 17 July"
+					}
+				]
+			},
+			{
+				"type": "bulletList",
+				"content": [
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Engaging Researchers for Improving Services",
+										"marks": [
+											{
+												"type": "bold"
+											}
+										]
+									},
+									{
+										"type": "text",
+										"text": " "
+									},
+									{
+										"type": "text",
+										"text": "and Training: Insights from the ATRIUM Survey and Researcher Forum",
+										"marks": [
+											{
+												"type": "bold"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "bulletList",
+								"content": [
+									{
+										"type": "listItem",
+										"content": [
+											{
+												"type": "paragraph",
+												"content": [
+													{
+														"type": "text",
+														"text": "Tomasz Umerle, Tiziana Lombardo, Iulianna van der Lek, Maria Ilvanidou, Carol Delmazo"
+													}
+												]
+											}
+										]
+									},
+									{
+										"type": "listItem",
+										"content": [
+											{
+												"type": "paragraph",
+												"content": [
+													{
+														"type": "text",
+														"text": "View the Poster on Zenodo.",
+														"marks": [
+															{
+																"type": "link",
+																"attrs": {
+																	"href": "https://zenodo.org/records/16032754"
+																}
+															}
+														]
+													}
+												]
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "listItem",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Building a Peer Review Framework for Non-Traditional Research Outputs",
+										"marks": [
+											{
+												"type": "bold"
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "bulletList",
+								"content": [
+									{
+										"type": "listItem",
+										"content": [
+											{
+												"type": "paragraph",
+												"content": [
+													{
+														"type": "text",
+														"text": "Françoise Gouzi, Anne Baillot, Sarah Bénière, Carol Delmazo, Toma Tasovac"
+													}
+												]
+											}
+										]
+									},
+									{
+										"type": "listItem",
+										"content": [
+											{
+												"type": "paragraph",
+												"content": [
+													{
+														"type": "text",
+														"text": "View the Poster on Zenodo",
+														"marks": [
+															{
+																"type": "link",
+																"attrs": {
+																	"href": "https://zenodo.org/records/15967748"
+																}
+															}
+														]
+													},
+													{
+														"type": "text",
+														"text": "."
+													}
+												]
+											}
+										]
+									}
+								]
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "figure",
+				"attrs": {
+					"image": "screenshot-2025-07-23-at-16-41-53-732a0c",
+					"alignment": "stretch",
+					"caption": {
+						"type": "doc",
+						"content": [
+							{
+								"type": "paragraph",
+								"content": [
+									{
+										"type": "text",
+										"text": "Carol Delmazo, ATRIUM’s WP7 Training Leader, and Francoise Gouzi, ATRIUM’s task leader for building a peer review evaluation framework, present their posters at DH 2025."
+									}
+								]
+							}
+						]
+					}
+				}
+			}
+		]
+	}
+}

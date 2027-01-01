@@ -1,0 +1,103 @@
+{
+	"title": "TNA Showcase 2026 Announced!",
+	"publicationDate": "2026-03-31",
+	"image": "tna-showcase-poster-151968",
+	"bannerImage": "banner-image-97d1f0",
+	"summary": "We are pleased to announce the second annual TNA Showcase + Q&A session is taking place on 14th April at 11:00 CET.",
+	"content": {
+		"type": "doc",
+		"content": [
+			{
+				"type": "figure",
+				"attrs": {
+					"image": "tna-showcase-poster-151968",
+					"alt": "Tna showcase poster",
+					"alignment": "stretch"
+				}
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The second annual TNA Showcase + Q&A session is taking place on 14th April at 11:00 CET."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "TNA participants, prospective applicants, and the wider ATRIUM community are all invited to the session to learn about project outcomes, the different placements available, and to bring any questions they might have about the scheme. "
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "We are excited to feature previous TNA recipients Eric Okoyo (British Institute in Eastern Africa), Martha Mosha (University of Cologne), Daniel Kansaon (Universidade Federal de Minas Gerais) and Dr Nicky Garland (Archaeology Data Service)."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Recordings of the session are made available on the "
+					},
+					{
+						"type": "text",
+						"text": "ATRIUM YouTube channel",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://www.youtube.com/watch?v=fqVc0zA-BsY"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": ". Previous recordings of the 2025 Showcase "
+					},
+					{
+						"type": "text",
+						"text": "are available here",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://atrium-research.eu/news/tna-showcase-q-and-a-session-recordings-available/"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "."
+					}
+				]
+			},
+			{
+				"type": "linkButton",
+				"attrs": {
+					"label": "Watch the Recorded Session",
+					"link": [
+						{
+							"id": "section-1",
+							"type": "url",
+							"data": {
+								"href": "https://www.youtube.com/watch?v=fqVc0zA-BsY"
+							}
+						}
+					]
+				}
+			}
+		]
+	}
+}

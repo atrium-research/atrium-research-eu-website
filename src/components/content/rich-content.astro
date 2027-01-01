@@ -1,0 +1,16 @@
+---
+import type { RichTextDocument } from "@acdh-oeaw/cms/schema";
+
+import RichNodes from "@/components/content/rich-nodes.astro";
+import { prepareRichText } from "@/lib/rich-text";
+
+interface Props {
+	value: RichTextDocument;
+}
+
+const { value } = Astro.props;
+
+const document = prepareRichText(await Astro.locals.content.resolveLinks(value));
+---
+
+<RichNodes value={document} />

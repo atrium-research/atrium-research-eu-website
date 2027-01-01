@@ -1,0 +1,379 @@
+{
+	"title": "ATRIUM First Mutual Learning Exercise",
+	"publicationDate": "2025-05-09",
+	"image": "img-20250429-095127837-hdr-5fb26f",
+	"bannerImage": "banner-image-0eaf24",
+	"summary": "The First ATRIUM Mutual Learning Exercise (MLE) took place in Madrid on 29 April and gave service providers and data providers the opportunity to share knowledge and best practices.",
+	"content": {
+		"type": "doc",
+		"content": [
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 2
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "GoTriple data providers sharing knowledge and best practices"
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Whiteboards, sticky notes, pens, and papers — offline, hands-on collective thinking with colleagues facing similar challenges. The First ATRIUM Mutual Learning Exercise (MLE) took place at the office of the Spanish Foundation for Science and Technology (FECYT) in Madrid on 29 April and gave service providers and data providers the opportunity to share knowledge and best practices on (meta)data management, enrichment, aggregation and interoperability."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The MLE focused on "
+					},
+					{
+						"type": "text",
+						"text": "GoTriple",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://gotriple.eu/es"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": ", an innovative multilingual discovery platform offered by "
+					},
+					{
+						"type": "text",
+						"text": "OPERAS Research Infrastructure",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://operas-eu.org/"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " that is also part of the "
+					},
+					{
+						"type": "text",
+						"text": "ATRIUM Service Catalogue",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://atrium-research.eu/services/"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": ". The event was organised by the ATRIUM project in partnership with FECYT, which leads OPERAS-ES,  the Spanish Node of OPERAS."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The MLE offered a chance to reflect on data quality, explore how GoTriple presents this data, examine the integration process, and address key technical issues. Participants shared experiences and gained insights into how their publications can reach broader audiences, become more discoverable, and support a more connected, accessible research landscape in the social sciences and humanities. Ultimately, the MLE aimed to enhance data delivery and improve service to end users."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "On the service provider side, there were representatives from "
+					},
+					{
+						"type": "text",
+						"text": "OPERAS",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "; "
+					},
+					{
+						"type": "text",
+						"text": "NET7,",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " the Italian IT company that is one of GoTriple’s main developers and maintainers; and "
+					},
+					{
+						"type": "text",
+						"text": "FOXCUB",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": ", a French company specialising in data and AI that is also involved in GoTriple. The Supercomputing and Networking Centre ("
+					},
+					{
+						"type": "text",
+						"text": "PSNC",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": ") and the Institute of Literary Research of the Polish Academy of Sciences ("
+					},
+					{
+						"type": "text",
+						"text": "IBL PAN",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": ") were the other ATRIUM partners involved in the organisation."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The event welcomed representatives from the following institutions as data providers:  "
+					},
+					{
+						"type": "text",
+						"text": "RECYT",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " - the Spanish Science and Technology Repository, a platform for managing, editing and accessing the content of Spanish scientific journals of proven quality; "
+					},
+					{
+						"type": "text",
+						"text": "Ediciones Complutense",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": ", the publication service of "
+					},
+					{
+						"type": "text",
+						"text": "Universidad Complutense de Madrid",
+						"marks": [
+							{
+								"type": "italic"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " which includes dozens of journals, mainly focused on Social Sciences and Humanities; "
+					},
+					{
+						"type": "text",
+						"text": "Biblioteka Nauki",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": ", an open access platform that makes available metadata and full texts of articles published in Polish scientific journals and selected scientific books; and "
+					},
+					{
+						"type": "text",
+						"text": "OAPEN",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " - Open Access Publishing in European Networks, which operates the OAPEN Library, a central repository for hosting and disseminating Open Access books and the DOAB, the Directory of Open Access Books."
+					}
+				]
+			},
+			{
+				"type": "figure",
+				"attrs": {
+					"image": "img-20250429-095127837-hdr-5fb26f",
+					"alignment": "stretch"
+				}
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 2
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Exercises",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The MLE featured three main exercises. The first, titled “Do I know the data I provide?”, focused on participants’ (meta)data quality. They completed a self-assessment checklist, collaborated in sub-groups with other data providers to discuss shared challenges, and joined a full-group discussion to deepen engagement with the service providers."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The second exercise, “The data journey in GoTriple”, focused on key processes such as enrichment, exposition via API, and data visualisation on the discovery platform. New data providers gained insights into these processes, while current providers shared feedback on how their data is represented in GoTriple. In both sub-group and full-group discussions, participants explored challenges and identified opportunities for improvement."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The final exercise, “Future of the GoTriple community”, focused on upcoming developments supported by four European projects, including ATRIUM. Participants were informed about these initiatives. Data providers’ expectations and feedback were gathered, as GoTriple aims to continue delivering added value to its community. A summary of the first MLE and its key outcomes will be compiled in a report to be published by June 2025."
+					}
+				]
+			},
+			{
+				"type": "figure",
+				"attrs": {
+					"image": "mle-ex-1-d-10a17f",
+					"alignment": "stretch"
+				}
+			},
+			{
+				"type": "heading",
+				"attrs": {
+					"level": 2
+				},
+				"content": [
+					{
+						"type": "text",
+						"text": "Historic blackout",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The day before the first ATRIUM MLE, Spain and Portugal suffered a "
+					},
+					{
+						"type": "text",
+						"text": "historic blackout",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://www.euronews.com/my-europe/2025/04/28/spain-portugal-and-parts-of-france-hit-by-massive-power-outage"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " that left both countries without electricity for hours. This affected the MLE: some participants from other parts of Spain were unable to travel to Madrid as trains were cancelled. It also forced some adjustments to the event agenda, though nothing prevented the MLE from happening successfully. The organising team regrets this unfortunate coincidence and looks forward to working soon with the data providers who were unable to attend."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Read the full report on "
+					},
+					{
+						"type": "text",
+						"text": "Zenodo here",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://zenodo.org/records/15728985"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "."
+					}
+				]
+			},
+			{
+				"type": "figure",
+				"attrs": {
+					"image": "img-3888-e667dd",
+					"alignment": "stretch"
+				}
+			}
+		]
+	}
+}

@@ -1,0 +1,76 @@
+{
+	"title": "Lightweight Digital Mapping Tools and Methods Workshop",
+	"tags": [
+		"supported"
+	],
+	"publicationDate": "2024-05-02",
+	"date": "2024-06-11",
+	"location": "London, UK & online",
+	"image": "lightweight-digital-mapping-tools-and-me-eb242a",
+	"bannerImage": "banner-image-3ef284",
+	"summary": "A workshop on digital tools, methods and infrastructure in academia, cultural heritage, and the creative industries.",
+	"content": {
+		"type": "doc",
+		"content": [
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "On Tuesday June 11, 2024, Historic England, The Open University, and The Pelagios Network will be hosting a workshop on digital tools, methods and infrastructure in academia, cultural heritage, and the creative industries. The focus will be on lightweight tools that anybody can use to enrich place data, make maps, and link information to shed new light on texts, objects, and databases."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "In particular, the workshop will be showcasing tools that are community maintained and supported. This will include the launch of new modular Recogito annotation tool, a hands-on tutorial on using Peripleo to build your own maps of things related to place, and a demonstration of Historic England’s implementation of Arches. In addition to exploring real-life use cases in the wild, the workshop will encourage discussion of issues relating to public engagement and citizen science; interoperability and infrastructure; and community development and sustainability."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "A full agenda will be made available shortly and the event will be hybrid with remote participation via Teams. Attendance onsite at Historic England HQ London is limited to 30 persons."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "For more information, please click on the "
+					},
+					{
+						"type": "text",
+						"text": "link here",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://pelagios.org/events/historic-england-open-university/"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "."
+					}
+				]
+			},
+			{
+				"type": "figure",
+				"attrs": {
+					"image": "lightweight-digital-mapping-tools-and-me-eb242a",
+					"alignment": "stretch"
+				}
+			}
+		]
+	}
+}

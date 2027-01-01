@@ -1,0 +1,150 @@
+{
+	"title": "3rd ATRIUM Researcher Forum",
+	"tags": [
+		"organised"
+	],
+	"publicationDate": "2026-10-23",
+	"date": "2027-02-09",
+	"endDate": "2027-02-09",
+	"location": "Berlin, Germany",
+	"image": "atrium-workshop-event-cover-e28695",
+	"bannerImage": "banner-image-3ef284",
+	"summary": "Preparations for the 3rd ATRIUM Researcher Forum are already underway! The event will take place on 09 February 2027, at the DARIAH Coordination Office in Berlin. This edition will focus on testing text-based workflows developed within ATRIUM WP4 using the Galaxy platform.",
+	"content": {
+		"type": "doc",
+		"content": [
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Preparations for the 3rd ATRIUM Researcher Forum are already underway! The event will take place on "
+					},
+					{
+						"type": "text",
+						"text": "09 February 2027",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": ", at the DARIAH Coordination Office in Berlin. This edition will focus on testing text-based workflows developed within ATRIUM WP4 using the Galaxy platform."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "This forum follows two successful editions -  "
+					},
+					{
+						"type": "text",
+						"text": "the first held in Poznań, Poland (2024)",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://atrium-research.eu/news/atrium-first-researcher-forum/"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": ", which explored the OPERAS "
+					},
+					{
+						"type": "text",
+						"text": "GoTriple platform",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://gotriple.eu/"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": ", and "
+					},
+					{
+						"type": "text",
+						"text": "the second in Munich, Germany (2025)",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://atrium-research.eu/news/2nd-atrium-researcher-forum-valuable-user-feedback-and-expert-advice-for-the-clarin-transcription-portal/"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": ", focused on the CLARIN "
+					},
+					{
+						"type": "text",
+						"text": "Transcription Portal",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://discovery.clarin.eu/?entityID=https%3A%2F%2Fclarin.phonetik.uni-muenchen.de&return=https%3A%2F%2Fclarin.phonetik.uni-muenchen.de%2FShibboleth.sso%2FLogin%3FSAMLDS%3D1%26target%3Dss%253Amem%253A09def27bed21f788e9e1fc60cd65892fe3548ed89c771f4c376c8b8fcc17715e"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": ". The ATRIUM Researcher Forum aims at fostering closer interactions between researchers active in and around research infrastructures and service providers. The event serves a dual purpose: users are invited to conduct usability testing to help improve the service, while experts gather to discuss current features and potential future developments."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "For this edition, we will not focus simply on a service, but on combining tools into pipelines - what we call workflows. Workflows are at the core of ATRIUM WP4 work. They encapsulate methodologies dedicated to addressing research questions based on digital information relevant to archaeology in particular and the Humanities at large. For the Researcher Forum, we will concentrate on a workflow combining a number of tools commonly used in Humanities research: including automatic text recognition, and information extraction. This workflow will be tested via the Galaxy platform in which an executable version has been made available."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Galaxy",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://galaxyproject.org/"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " is an open-source scientific workflow system designed to make research accessible, reproducible, and transparent. Originally developed for computational biology, Galaxy is now used across multiple domains and there is an ongoing effort to engage with the social sciences and humanities. New tools can easily be incorporated making it the ideal platform for experimenting with new workflows especially those developed in projects such as ATRIUM where different components may come from different partners."
+					}
+				]
+			},
+			{
+				"type": "figure",
+				"attrs": {
+					"image": "atrium-workshop-event-cover-e28695",
+					"alignment": "center"
+				}
+			}
+		]
+	}
+}

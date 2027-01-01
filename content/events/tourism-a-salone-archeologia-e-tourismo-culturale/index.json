@@ -1,0 +1,99 @@
+{
+	"title": "tourismA: Salone Archeologia e Tourismo Culturale",
+	"tags": [
+		"presented-at"
+	],
+	"publicationDate": "2025-01-30",
+	"date": "2025-02-21",
+	"endDate": "2025-02-23",
+	"location": "Florence, Italy",
+	"image": "tourism-a-salone-archeologia-e-tourismo-a06d0b",
+	"bannerImage": "banner-image-3ef284",
+	"summary": "ATRIUM will be present at the ARIADNE booth along with a panel in the main conference.",
+	"content": {
+		"type": "doc",
+		"content": [
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "tourismA 2025 will take place in "
+					},
+					{
+						"type": "text",
+						"text": "Florence from 23 to 25 February",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": ", in the Palazzo dei Congressi. A moment to "
+					},
+					{
+						"type": "text",
+						"text": "display, disseminate and talk",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": " about all the communication activities of the ancient world and the enhancement of its artefacts."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "The event is aimed at all cultural and economic organizations of the archaeological-artistic-monumental sector: public and private research institutions, parks, museums, tour operators, and all professional categories."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "During the three days the MiC will be present with an institutional exhibition space, curated by Service VI of the General Secretariat, dedicated to the Ministry’s initiatives in the field of archeology and recent discoveries, in particular the Bronzes of San Casciano."
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "More: "
+					},
+					{
+						"type": "text",
+						"text": "https://www.tourisma.it/home/",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://www.tourisma.it/home/"
+								}
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "figure",
+				"attrs": {
+					"image": "image-ckrjs-3s-26-c2-pe-788aa9",
+					"alignment": "stretch"
+				}
+			}
+		]
+	}
+}

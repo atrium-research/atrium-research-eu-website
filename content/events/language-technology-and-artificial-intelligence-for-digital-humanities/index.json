@@ -1,0 +1,60 @@
+{
+	"title": "Language Technology and Artificial Intelligence for Digital Humanities",
+	"tags": [
+		"organised"
+	],
+	"publicationDate": "2026-07-15",
+	"date": "2026-09-21",
+	"endDate": "2026-09-25",
+	"location": "Athens, Greece",
+	"image": "screenshot-2026-07-15-at-17-29-06-78a6c3",
+	"bannerImage": "banner-image-cc0510",
+	"summary": "Summer school organized by CLARIN:EL Infrastructure, Institute for Language Speech Processing / Athena Research Center",
+	"content": {
+		"type": "doc",
+		"content": [
+			{
+				"type": "figure",
+				"attrs": {
+					"image": "screenshot-2026-07-15-at-17-29-06-78a6c3",
+					"alignment": "stretch"
+				}
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "Summer school organized by CLARIN:EL Infrastructure, Institute for Language Speech Processing / Athena Research Center",
+						"marks": [
+							{
+								"type": "bold"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "paragraph",
+				"content": [
+					{
+						"type": "text",
+						"text": "More information: "
+					},
+					{
+						"type": "text",
+						"text": "https://atrium-athenarc.github.io/atrium-summer-school-2026/",
+						"marks": [
+							{
+								"type": "link",
+								"attrs": {
+									"href": "https://atrium-athenarc.github.io/atrium-summer-school-2026/"
+								}
+							}
+						]
+					}
+				]
+			}
+		]
+	}
+}
