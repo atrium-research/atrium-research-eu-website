@@ -56,7 +56,7 @@ RUN pnpm install --frozen-lockfile --offline
 
 ENV NODE_ENV=production
 
-# do not pass secrets here: vite writes them into the server code, and the image is public.
+# secrets are only needed at runtime, so do not pass them here. the image is public.
 RUN pnpm run build
 
 # in the assets cache, so that later builds only resize new images.
