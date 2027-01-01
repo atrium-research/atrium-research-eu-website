@@ -56,9 +56,8 @@ RUN pnpm install --frozen-lockfile --offline
 
 ENV NODE_ENV=production
 
-RUN --mount=type=secret,id=ZENODO_API_ACCESS_TOKEN,uid=1000 \
-			ZENODO_API_ACCESS_TOKEN=$(cat /run/secrets/ZENODO_API_ACCESS_TOKEN) \
-		pnpm run build
+# do not pass secrets here: vite writes them into the server code, and the image is public.
+RUN pnpm run build
 
 # in the assets cache, so that later builds only resize new images.
 RUN node ./scripts/generate-image-variants.ts
