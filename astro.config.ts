@@ -87,7 +87,7 @@ export default defineConfig({
 			status: 301,
 		},
 		"/events": {
-			destination: "/events/tag/all",
+			destination: "/events/tag/all/",
 			status: 307,
 		},
 	},

@@ -1,53 +1,10 @@
 import { createUrl } from "@acdh-oeaw/lib";
 import type { APIContext } from "astro";
 
-import { routePageIds } from "@/cms/config";
-import { tags } from "@/lib/event-tags";
-
-const staticPaths = [
-	"/",
-	"/blog/",
-	"/mailing-list/",
-	"/news/",
-	"/partners/",
-	"/publications/",
-	"/services/",
-	"/success/",
-	"/workflows/",
-];
+import { getPagePaths } from "@/lib/get-page-paths";
 
 export async function GET(context: APIContext) {
-	const { content } = context.locals;
-
-	const [blog, events, news, pages] = await Promise.all([
-		content.list("blog"),
-		content.list("events"),
-		content.list("news"),
-		content.list("pages"),
-	]);
-
-	const paths = [
-		...staticPaths,
-		...tags.map((tag) => {
-			return `/events/tag/${tag.value}/`;
-		}),
-		...blog.map((entry) => {
-			return `/blog/${entry.id}/`;
-		}),
-		...events.map((entry) => {
-			return `/events/${entry.id}/`;
-		}),
-		...news.map((entry) => {
-			return `/news/${entry.id}/`;
-		}),
-		...pages
-			.filter((entry) => {
-				return !routePageIds.has(entry.id);
-			})
-			.map((entry) => {
-				return `/${entry.id}/`;
-			}),
-	];
+	const paths = await getPagePaths(context.locals.content);
 
 	/** Ids only have characters which are safe in xml, and in urls. */
 	const urls = paths.toSorted().map((pathname) => {
