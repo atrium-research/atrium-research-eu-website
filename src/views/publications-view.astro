@@ -1,4 +1,5 @@
 ---
+import { limitMaxAge } from "@acdh-oeaw/cms/astro/cache";
 import { assert, isNonEmptyArray } from "@acdh-oeaw/lib";
 import { Icon } from "astro-icon/components";
 
@@ -18,6 +19,13 @@ assert(page, "Missing page `publications`.");
 const publications = await getPublications().catch(() => {
 	return null;
 });
+
+if (publications == null) {
+	Astro.cache.set(false);
+} else {
+	/** External data changes without anything being published. */
+	limitMaxAge(Astro, 60 * 60, { swr: 7 * 24 * 60 * 60 });
+}
 
 const { content, image, title } = page.data;
 const documentTitle = title;

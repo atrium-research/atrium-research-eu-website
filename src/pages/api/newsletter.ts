@@ -6,8 +6,6 @@ import { defaultLocale as locale } from "@/config/i18n.config";
 import { createNewsletterSubscription } from "@/lib/baserow";
 import { createI18n } from "@/lib/i18n";
 
-export const prerender = false;
-
 const NewsletterFormSchema = v.object({
 	"accept-tos": v.literal("on"),
 	email: v.pipe(v.string(), v.email()),

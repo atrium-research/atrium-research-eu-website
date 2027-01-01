@@ -213,8 +213,6 @@ const navigationPage = block({
 const navigationSeparator = block({ label: "Separator", fields: {} });
 
 export const config = defineConfig({
-	/** Public pages are prerendered, so they have another version in `src/pages/preview`, which shows drafts. */
-	previewPath: "/preview",
 	/** Every push to `main` starts a deployment, which uploads do not need: the cms serves new files itself. */
 	commitMessage({ action, label }) {
 		const message = `content: ${action} ${label}`;

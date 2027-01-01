@@ -1,6 +1,8 @@
 import { defaultLocale } from "@/config/i18n.config";
 import { createI18n } from "@/lib/i18n";
 
+export const prerender = true;
+
 export async function GET() {
 	const locale = defaultLocale;
 

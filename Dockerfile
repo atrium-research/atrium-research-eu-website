@@ -60,8 +60,8 @@ RUN --mount=type=secret,id=ZENODO_API_ACCESS_TOKEN,uid=1000 \
 			ZENODO_API_ACCESS_TOKEN=$(cat /run/secrets/ZENODO_API_ACCESS_TOKEN) \
 		pnpm run build
 
-# originals of optimised images are only needed during the build.
-RUN node ./scripts/prune-assets.ts
+# in the assets cache, so that later builds only resize new images.
+RUN node ./scripts/generate-image-variants.ts
 
 # astro assets cache, exported in ci (`--target astro-cache --output type=local`) to persist it
 # between deployments.
@@ -79,6 +79,7 @@ USER node
 
 COPY --from=base --chown=node:node /app/node_modules ./node_modules
 COPY --from=build --chown=node:node /app/dist ./
+COPY --from=build --chown=node:node /app/node_modules/.astro/media-variants ./media-variants
 
 ENV NODE_ENV=production
 ENV HOST=0.0.0.0

@@ -2,13 +2,13 @@
 import { tags } from "@/lib/event-tags";
 import View from "@/views/events-view.astro";
 
-export function getStaticPaths() {
-	return tags.map((tag) => {
-		return { params: { tag: tag.value }, props: { tag: tag.value } };
-	});
-}
+const tag = tags.find((tag) => {
+	return tag.value === Astro.params.tag;
+});
 
-const { tag } = Astro.props;
+if (tag == null) {
+	return new Response(null, { status: 404 });
+}
 ---
 
-<View tag={tag} />
+<View tag={tag.value} />

@@ -1,24 +1,13 @@
 ---
 import { routePageIds } from "@/cms/config";
-import { cms } from "@/cms/server";
 import View from "@/views/page-view.astro";
 
-export async function getStaticPaths() {
-	const pages = await cms.createReader().list("pages");
+const id = Astro.params.id ?? "";
+const page = routePageIds.has(id) ? undefined : await Astro.locals.content.entry("pages", id);
 
-	return pages
-		.filter((page) => {
-			return !routePageIds.has(page.id);
-		})
-		.map((page) => {
-			return {
-				params: { id: page.id },
-				props: { page },
-			};
-		});
+if (page == null) {
+	return new Response(null, { status: 404 });
 }
-
-const { page } = Astro.props;
 ---
 
 <View page={page} />
