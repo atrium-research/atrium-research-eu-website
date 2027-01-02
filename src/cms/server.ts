@@ -14,12 +14,14 @@ import {
 	createGitHubClient,
 	createGitHubStorage,
 } from "@acdh-oeaw/cms/storage/github";
+import { createGitHubWebhook } from "@acdh-oeaw/cms/webhooks/github";
 import { assert } from "@acdh-oeaw/lib";
 
 import { config } from "@/cms/config";
 import { withLastKnownRevision } from "@/cms/fallback-storage";
 import { createImageService } from "@/cms/images";
 import { loadDocuments } from "@/cms/search";
+import { withShippedContent } from "@/cms/shipped-content";
 import { env } from "@/config/env.config";
 
 function createClient() {
@@ -44,26 +46,41 @@ function createClient() {
 	});
 }
 
+/** Not a default in the schema, because private variables are not validated in docker builds. */
+const branch = env.CMS_GITHUB_BRANCH ?? "main";
+
+function createRemoteStorage(client: ReturnType<typeof createClient>) {
+	return withLastKnownRevision(
+		createGitHubStorage({
+			client: withShippedContent(client),
+			branch,
+			/** Drafts are in branches too, and must not be shared with the public website when testing another branch. */
+			branchPrefix: branch === "main" ? undefined : `cms-${branch.replaceAll("/", "-")}/`,
+		}),
+	);
+}
+
 /**
  * The build reads the files which are checked out, so that it needs no secrets, and always matches the commit it is for.
  * Only the deployed server sets `CMS_STORAGE`, to read, and write, the content repository.
  */
 const client = env.CMS_STORAGE === "github" ? createClient() : undefined;
 
-/** Not a default in the schema, because private variables are not validated in docker builds. */
-const branch = env.CMS_GITHUB_BRANCH ?? "main";
+const remoteStorage = client != null ? createRemoteStorage(client) : undefined;
 
-const storage =
-	client != null
-		? withLastKnownRevision(
-				createGitHubStorage({
-					client,
-					branch,
-					/** Drafts are in branches too, and must not be shared with the public website when testing another branch. */
-					branchPrefix: branch === "main" ? undefined : `cms-${branch.replaceAll("/", "-")}/`,
+/**
+ * Announces changes which were pushed to github directly, instead of published in the admin ui. Without it, these are only
+ * visible after a deployment.
+ */
+const webhooks =
+	remoteStorage != null && env.CMS_GITHUB_WEBHOOK_SECRET != null
+		? {
+				github: createGitHubWebhook({
+					secret: env.CMS_GITHUB_WEBHOOK_SECRET,
+					storage: remoteStorage,
 				}),
-			)
-		: createFilesystemStorage({ root: process.cwd() });
+			}
+		: undefined;
 
 /** Called on first use, so that the build does not need the secrets. */
 function createAuth(): AuthOptions {
@@ -96,8 +113,9 @@ function createAuth(): AuthOptions {
 export const cms = createCms({
 	config,
 	baseUrl: env.PUBLIC_APP_BASE_URL,
-	storage,
+	storage: remoteStorage ?? createFilesystemStorage({ root: process.cwd() }),
 	auth: createAuth,
 	images: createImageService(),
 	search: { backend: createMemorySearchBackend(), loadDocuments },
+	webhooks,
 });

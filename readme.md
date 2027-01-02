@@ -87,7 +87,10 @@ content repository:
 
 - repository permission: "contents: read and write"
 - callback url: `<PUBLIC_APP_BASE_URL>/api/cms/auth/callback`
-- webhook: disabled
+- webhook: active, with the url `<PUBLIC_APP_BASE_URL>/api/webhooks/github`, the content type
+  "application/json", and the secret in `CMS_GITHUB_WEBHOOK_SECRET`. subscribe to the "push" event.
+  this is optional: without it, content which is pushed to github directly, instead of published in
+  the admin ui, is only visible after a deployment.
 - if the `main` branch is protected, the app must be allowed to bypass the rules, because publishing
   pushes to it directly
 
@@ -103,6 +106,7 @@ the server also needs the following environment variables at runtime:
 - `CMS_GITHUB_APP_ID`, `CMS_GITHUB_APP_INSTALLATION_ID`, `CMS_GITHUB_APP_PRIVATE_KEY`. the private
   key is the content of the `.pem` file, including line breaks.
 - `CMS_GITHUB_CLIENT_ID`, `CMS_GITHUB_CLIENT_SECRET`.
+- `CMS_GITHUB_WEBHOOK_SECRET` (optional): at least 32 random characters, see above.
 - `CMS_SESSION_SECRET`: at least 32 random characters.
 
 the deployment passes github actions secrets, and variables, to the server when their name has the
