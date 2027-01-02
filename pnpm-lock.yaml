@@ -300,9 +300,6 @@ importers:
       '@types/hast':
         specifier: ^3.0.5
         version: 3.0.5
-      '@types/mdast':
-        specifier: ^4.0.4
-        version: 4.0.4
       '@types/mdx':
         specifier: ^2.0.14
         version: 2.0.14
@@ -351,15 +348,6 @@ importers:
       oxlint-tsgolint:
         specifier: ^7.0.2008
         version: 7.0.2008
-      remark-gfm:
-        specifier: ^4.0.1
-        version: 4.0.1(supports-color@7.2.0)
-      remark-mdx:
-        specifier: ^3.2.0
-        version: 3.2.0(supports-color@7.2.0)
-      remark-parse:
-        specifier: ^11.0.0
-        version: 11.0.0(supports-color@7.2.0)
       schema-dts:
         specifier: ^2.1.0
         version: 2.1.0
@@ -375,12 +363,6 @@ importers:
       typescript:
         specifier: ^6.0.3
         version: 6.0.3
-      unified:
-        specifier: ^11.0.6
-        version: 11.0.6
-      yaml:
-        specifier: ^2.9.1
-        version: 2.9.1
 
 packages:
 
