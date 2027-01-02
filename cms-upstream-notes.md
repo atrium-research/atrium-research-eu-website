@@ -76,7 +76,7 @@ points about these come from reading the docs and the source.
    has no upload.
 6. **`resolveLinks()` for links in fields,** and in blocks. It only handles link marks in rich text.
 7. **An import for existing files,** since media entries need the dimensions, size, type, and key.
-   We wrote `scripts/migrate-from-keystatic.ts`.
+   We wrote a script for this, which was removed after the migration.
 8. **`base` path.** The routes of the CMS are always at the root. This site has an (unused)
    `PUBLIC_APP_BASE_PATH`.
 9. **Smaller ones:** "today" as default of date fields, typographic quotes, alignment of table
